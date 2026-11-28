@@ -224,6 +224,21 @@
    "quality": 8.833333333333334,
    "privacy": "private",
    "url": "https://youtube.com/shorts/dtXbEx9OjG0"
+  },
+  {
+   "date": "2026-11-29",
+   "slot": 2,
+   "title": "The podcast audio file recorded his breath before he inhaled (Fiction)",
+   "topic": "Delayed Echo",
+   "kind": "fiction",
+   "summary": "An audio engineer cleaning up a podcast recording discovers a solo track with faint breathing that matches his own pacing—recorded three seconds before he actually inhales.",
+   "ids": {
+    "youtube": "qHPwM9cKfsc"
+   },
+   "review": true,
+   "quality": 8.666666666666666,
+   "privacy": "private",
+   "url": "https://youtube.com/shorts/qHPwM9cKfsc"
   }
  ],
  "used_topics": [
@@ -241,7 +256,8 @@
   "The Blue Hour",
   "The Lost Roll",
   "Off the Record",
-  "Unfamiliar Handwriting"
+  "Unfamiliar Handwriting",
+  "Delayed Echo"
  ],
  "topic_pool": [
   {
@@ -251,10 +267,6 @@
   {
    "title": "Subtle Scent",
    "premise": "A minimalist living alone starts buying expensive, unknown colognes because they always arrive pre-sprayed on his favorite armchair. The twist is revealed when his security camera catches no intruder, but rather his own clothes slowly shedding a perfume he hasn't bought since the day his twin brother disappeared."
-  },
-  {
-   "title": "Delayed Echo",
-   "premise": "An audio engineer cleaning up a nature podcast recording notices faint breathing on a solo track that should be completely silent. He isolates the audio file, only to realize the rhythmic breaths match his own pacing in the room—recorded three seconds before he actually inhales."
   },
   {
    "title": "The Green Light",
