@@ -260,6 +260,21 @@
    "quality": 8.666666666666666,
    "privacy": "private",
    "url": "https://youtube.com/shorts/sUXVCCd_Pck"
+  },
+  {
+   "date": "2026-11-29",
+   "slot": 2,
+   "title": "The Ghost Ship Found Sailing Empty",
+   "topic": "Mary Celeste",
+   "kind": "real",
+   "summary": "In 1872, the Mary Celeste was found drifting in the Atlantic in seaworthy condition, but every soul on board had vanished. While officials suspected dark conspiracies, the physical evidence revealed a far stranger reality.",
+   "ids": {
+    "youtube": "iqzwbcE-nw8"
+   },
+   "review": true,
+   "quality": 8.333333333333334,
+   "privacy": "private",
+   "url": "https://youtube.com/shorts/iqzwbcE-nw8"
   }
  ],
  "used_topics": [
@@ -282,14 +297,10 @@
   "Cleveland Torso Murderer",
   "Flight 19",
   "Hinterkaifeck murders",
-  "D. B. Cooper"
+  "D. B. Cooper",
+  "Mary Celeste"
  ],
  "topic_pool": [
-  {
-   "wiki_title": "Mary Celeste",
-   "angle": "An American merchant brig was found drifting completely abandoned in the Atlantic Ocean in perfect sailing condition, with its cargo untouched and the crew's fate remaining a total enigma.",
-   "status": "unsolved"
-  },
   {
    "wiki_title": "Somerton Man",
    "angle": "Recent DNA testing may have finally identified the mysterious man found dead on an Australian beach, yet the true motive behind his elaborate subterfuge remains hidden.",
