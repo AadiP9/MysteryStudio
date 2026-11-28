@@ -167,6 +167,18 @@
    "review": true,
    "quality": 8.666666666666666,
    "privacy": "review-skipped"
+  },
+  {
+   "date": "2026-11-29",
+   "slot": 2,
+   "title": "The Ghost Ship Mystery Where Every Crew Member Was Found Dead",
+   "topic": "Ourang Medan",
+   "kind": "real",
+   "summary": "In 1940, terrifying distress messages from a Dutch freighter reported the entire crew dead. Before the ship could be towed, it exploded and vanished, leaving behind an enduring maritime mystery.",
+   "ids": {},
+   "review": true,
+   "quality": 8.666666666666666,
+   "privacy": "review-skipped"
   }
  ],
  "used_topics": [
@@ -183,7 +195,8 @@
   "Hinterkaifeck murders",
   "Isdal Woman",
   "D. B. Cooper",
-  "Wow! signal"
+  "Wow! signal",
+  "Ourang Medan"
  ],
  "topic_pool": [
   {
@@ -289,11 +302,6 @@
    "wiki_title": "Patrician Clock",
    "angle": "An anomalous 18th-century timepiece kept exact astronomical time even after being completely submerged in saltwater for fifty years.",
    "status": "disputed"
-  },
-  {
-   "wiki_title": "SS Ourang Medan",
-   "angle": "Distress calls from a Dutch freighter reported the entire crew dead with terrified expressions, and the ship exploded before it could be towed into port.",
-   "status": "unsolved"
   }
  ],
  "comments_done": {},
