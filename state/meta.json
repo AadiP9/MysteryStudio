@@ -179,6 +179,18 @@
    "review": true,
    "quality": 8.666666666666666,
    "privacy": "review-skipped"
+  },
+  {
+   "date": "2026-11-29",
+   "slot": 1,
+   "title": "The Microsecond Blackout at Vault 4 (Fiction)",
+   "topic": "Blink",
+   "kind": "fiction",
+   "summary": "Every night at midnight, forty-eight cameras inside a deep subterranean archive go dark for a fraction of a second. When one guard bypasses the blackout with high-speed imaging, he discovers the horrifying truth behind the glitch.",
+   "ids": {},
+   "review": true,
+   "quality": 9.0,
+   "privacy": "review-skipped"
   }
  ],
  "used_topics": [
@@ -196,7 +208,8 @@
   "Isdal Woman",
   "D. B. Cooper",
   "Wow! signal",
-  "Ourang Medan"
+  "Ourang Medan",
+  "Blink"
  ],
  "topic_pool": [
   {
@@ -214,10 +227,6 @@
   {
    "title": "The Castaway Signal",
    "premise": "A solitary radio operator intercepts a distress call from an uninhabited polar island repeating a sequence of prime numbers. When he triangulates the signal, he discovers the transmission is coming from the internal GPS chip of his own handheld radio."
-  },
-  {
-   "title": "Blink",
-   "premise": "A security guard watches live feeds of a high-security archive, noticing that every camera drops signal for one microsecond precisely at midnight. When he syncs a high-speed drone camera to bypass the blackout, he sees that the entire archive room is actually a colossal, shifting eye."
   },
   {
    "title": "The Sleepwalker's Journal",
@@ -297,11 +306,6 @@
    "wiki_title": "Taman Shud Mystery",
    "angle": "The autopsy of an unidentified man revealed unusual physical traits and a rare book connection that baffled Australian police in 1948.",
    "status": "unsolved"
-  },
-  {
-   "wiki_title": "Patrician Clock",
-   "angle": "An anomalous 18th-century timepiece kept exact astronomical time even after being completely submerged in saltwater for fifty years.",
-   "status": "disputed"
   }
  ],
  "comments_done": {},
@@ -455,6 +459,11 @@
    "ts": 1795379273,
    "stage": "production",
    "msg": " topic = picker(llm, state, identity)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/MysteryStudio/MysteryStudio/mysterystudio/research.py\", line 71, in pick_real_topic\n    if state.topic_used(item[\"wiki_title\"]):\n                        ~~~~^^^^^^^^^^^^^^\nKeyError: 'wiki_title'\n"
+  },
+  {
+   "ts": 1795955716,
+   "stage": "quality",
+   "msg": "Script for 'Lord Vetinari' failed quality gate after 3 revisions. Last problems: ['Provide at least 4 claims with exact source_quote values.']"
   }
  ]
 }
