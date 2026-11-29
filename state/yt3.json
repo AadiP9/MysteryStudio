@@ -239,6 +239,21 @@
    "quality": 8.666666666666666,
    "privacy": "private",
    "url": "https://youtube.com/shorts/qHPwM9cKfsc"
+  },
+  {
+   "date": "2026-11-29",
+   "slot": 1,
+   "title": "Dust and Shadows (Fiction)",
+   "topic": "Dust and Shadows",
+   "kind": "fiction",
+   "summary": "A meticulous neat freak makes a terrifying discovery when a mysterious fingerprint on her clean counter turns out to be her own—preserved in dust from before she was born.",
+   "ids": {
+    "youtube": "mi_CyCTW-ls"
+   },
+   "review": true,
+   "quality": 8.666666666666666,
+   "privacy": "private",
+   "url": "https://youtube.com/shorts/mi_CyCTW-ls"
   }
  ],
  "used_topics": [
@@ -257,7 +272,8 @@
   "The Lost Roll",
   "Off the Record",
   "Unfamiliar Handwriting",
-  "Delayed Echo"
+  "Delayed Echo",
+  "Dust and Shadows"
  ],
  "topic_pool": [
   {
@@ -265,16 +281,8 @@
    "premise": "A fitness tracker user notices her daily step count hits 10,000 before she even wakes up. She watches her hallway security footage to catch a sleepwalking intruder, only to see herself endlessly descending basement stairs she doesn't own, with someone whispering her exact waking thoughts from behind."
   },
   {
-   "title": "Subtle Scent",
-   "premise": "A minimalist living alone starts buying expensive, unknown colognes because they always arrive pre-sprayed on his favorite armchair. The twist is revealed when his security camera catches no intruder, but rather his own clothes slowly shedding a perfume he hasn't bought since the day his twin brother disappeared."
-  },
-  {
    "title": "The Green Light",
    "premise": "A night-shift lighthouse keeper grows comforted by a matching green lantern blinking from an abandoned cottage across the rocky cove. When the coast guard visits to inspect the boarded-up ruin, they inform him the cottage hasn't had electricity since the 1970s—and his own lighthouse lamp has been unlit for months."
-  },
-  {
-   "title": "Dust and Shadows",
-   "premise": "A meticulous neat freak becomes obsessed with a single fingerprint smudged on her pristine, newly wiped kitchen counter. She spends hours analyzing who could have touched it, until she licks her thumb to clean it and realizes the print matches her own whorls, perfectly preserved in a layer of dust she laid down before she was born."
   },
   {
    "title": "Reading Between the Lines",
@@ -459,6 +467,11 @@
    "ts": 1795698198,
    "stage": "quality",
    "msg": "black frames 3.3-4.1s; black frames 5.5-6.7s"
+  },
+  {
+   "ts": 1795955543,
+   "stage": "quality",
+   "msg": "black frames 27.3-30.4s"
   }
  ]
 }
