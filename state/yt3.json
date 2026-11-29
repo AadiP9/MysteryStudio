@@ -254,6 +254,21 @@
    "quality": 8.666666666666666,
    "privacy": "private",
    "url": "https://youtube.com/shorts/mi_CyCTW-ls"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": 2,
+   "title": "The stranger in the window across the alley (Fiction)",
+   "topic": "The Neighbor's Window",
+   "kind": "fiction",
+   "summary": "A lonely night-owl finds comfort in watching a quiet reader through the window across the alley. A subtle shift in routine reveals a chilling reality.",
+   "ids": {
+    "youtube": "xaGQEaLXxnc"
+   },
+   "review": true,
+   "quality": 8.5,
+   "privacy": "private",
+   "url": "https://youtube.com/shorts/xaGQEaLXxnc"
   }
  ],
  "used_topics": [
@@ -273,7 +288,8 @@
   "Off the Record",
   "Unfamiliar Handwriting",
   "Delayed Echo",
-  "Dust and Shadows"
+  "Dust and Shadows",
+  "The Neighbor's Window"
  ],
  "topic_pool": [
   {
@@ -315,10 +331,6 @@
   {
    "title": "Static Horizon",
    "premise": "A landscape painter notices the horizon line in her daily sketches slowly tilting downward by a fraction of a millimeter each day. She rushes to the window to check the actual coastline, only to discover the ocean has completely vanished, replaced by an endless grey wall painted with her own childhood sketches."
-  },
-  {
-   "title": "The Neighbor's Window",
-   "premise": "A lonely night-owl passes the time by watching an identical apartment block across the alley, taking comfort in the silhouette of a reader sitting by a lamp. She waves to the figure every night, until she turns off her own desk lamp and watches the silhouette across the alley wave back with the hand she just lowered."
   }
  ],
  "comments_done": {},
