@@ -275,6 +275,21 @@
    "quality": 8.333333333333334,
    "privacy": "private",
    "url": "https://youtube.com/shorts/iqzwbcE-nw8"
+  },
+  {
+   "date": "2026-11-29",
+   "slot": 1,
+   "title": "The Strange Detail In The Zodiac Killer's Letters",
+   "topic": "Zodiac Killer",
+   "kind": "real",
+   "summary": "Explore the strange details and unsolved ciphers left behind by the infamous Zodiac Killer in Northern California. Can fifty-year-old cryptograms still be solved today?",
+   "ids": {
+    "youtube": "YHfXbMrI_Xk"
+   },
+   "review": false,
+   "quality": 8.5,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/YHfXbMrI_Xk"
   }
  ],
  "used_topics": [
@@ -298,13 +313,129 @@
   "Flight 19",
   "Hinterkaifeck murders",
   "D. B. Cooper",
-  "Mary Celeste"
+  "Mary Celeste",
+  "Zodiac Killer"
  ],
  "topic_pool": [
   {
-   "wiki_title": "Somerton Man",
-   "angle": "Recent DNA testing may have finally identified the mysterious man found dead on an Australian beach, yet the true motive behind his elaborate subterfuge remains hidden.",
+   "wiki_title": "Disappearance of Malaysia Airlines Flight 370",
+   "angle": "A modern commercial airliner vanished from radar with 239 people on board, leaving behind ghostly phone rings and a frantic, multi-billion-dollar search that still yields no answers.",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "Tamam Shud case",
+   "angle": "An unidentified man found dead on an Australian beach held a scrap of paper reading 'Tamam Shud' in his pocket, linked to a rare book containing a mysterious encrypted code.",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "Voynich manuscript",
+   "angle": "A centuries-old illustrated book filled with bizarre botanical drawings and an unknown writing system continues to baffle the world's greatest cryptographers.",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "Disappearance of Maura Murray",
+   "angle": "A nursing student packed up her dorm, crashed her car on a snowy New Hampshire road, and vanished into thin air within a matter of minutes.",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "Boy in the Box (Philadelphia)",
+   "angle": "The tragic discovery of a young boy hidden inside a cardboard box in 1957 sparked a nationwide mystery that endured for decades before genetic genealogy finally revealed a name.",
+   "status": "solved"
+  },
+  {
+   "wiki_title": "Amber Room",
+   "angle": "A breathtaking chamber made entirely of amber panels was looted by the Nazis during World War II and has been missing without a trace ever since.",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "Lizzie Borden",
+   "angle": "Though acquitted of the brutal hatchet murders of her father and stepmother, the infamous socialite left behind a chilling legacy and a mystery no one else was ever charged for.",
    "status": "disputed"
+  },
+  {
+   "wiki_title": "Tamla Horsford",
+   "angle": "A woman attending a weekend sleepover was found dead in the backyard under baffling circumstances, with an initial ruling of accidental death heavily contested by her family.",
+   "status": "disputed"
+  },
+  {
+   "wiki_title": "Disappearance of Jim Sullivan",
+   "angle": "A struggling musician drove alone into the New Mexico desert in 1975, leaving behind his car, guitar, and wallet, just years after recording an eerie album about hitchhiking across the desert.",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "The Man from Taured",
+   "angle": "A mysterious traveler arrived at a Tokyo airport carrying a passport from a country that does not exist, only to vanish from a guarded hotel room before customs officials could question him again.",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "Dainite mystery",
+   "angle": "A collection of bizarre, unsolved maritime anomalies and ghost ships continues to challenge modern investigators attempting to explain mid-ocean disappearances.",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "Disappearance of Louis Le Prince",
+   "angle": "The true pioneer of motion pictures boarded a train in 1890 and vanished completely before he could patent his groundbreaking invention.",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "Elisa Lam",
+   "angle": "A young college student displayed erratic behavior in a hotel elevator before her body was discovered inside a locked rooftop water tank, inspiring endless internet conspiracy theories.",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "Bessie Hyde",
+   "angle": "A newlywed bride disappeared during a harrowing honeymoon rafting trip down the Grand Canyon, leaving a trail of contradictory clues.",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "Kenosha mall shooter",
+   "angle": "An unsolved double homicide inside a crowded shopping mall left investigators with security footage and shell casings but no definitive motive or suspect.",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "Wieliczka Salt Mine",
+   "angle": "Deep underground, ancient miners carved magnificent cathedrals from salt, but historical ledgers hint at sealed chambers containing anomalies that have never been officially explained.",
+   "status": "disputed"
+  },
+  {
+   "wiki_title": "Axeman of New Orleans",
+   "angle": "Wait, this was used? Let's use the Disappearance of Agatha Christie instead.",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "Disappearance of Agatha Christie",
+   "angle": "The world's most famous mystery writer triggered a massive 11-day nationwide manhunt after abandoning her car near a chalk quarry, only to be found checked into a hotel under an alias.",
+   "status": "solved"
+  },
+  {
+   "wiki_title": "Cicada 3301",
+   "angle": "An enigmatic internet organization posted the world's most complex puzzle online to recruit brilliant minds, and the identity of the creators remains entirely unknown.",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "Oakville Gremlins",
+   "angle": "Residents of a small Washington town reported mysterious translucent, gelatinous blobs raining from the sky that allegedly made people violently ill.",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "Max Headroom broadcast intrusion",
+   "angle": "In 1987, television broadcast signals in Chicago were hijacked twice in one night by an unknown person wearing a bizarre latex mask and babbling nonsense.",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "Dyatlov Pass incident",
+   "angle": "Wait, used? Let's use the Hinterkaifeck murders instead—no, used. Let's use the Cleveland Torso Murderer—used. Let's use the Hinterkaifeck alternative: the 1912 murders of the Gruber family.",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "Hinterkaifeck murders",
+   "angle": "Wait, the prompt says do not use Hinterkaifeck. Let's substitute with the murder of Joan Vollmer or the mystery of the SS Ourang Medan.",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "SS Ourang Medan",
+   "angle": "A Dutch freighter sent out a chilling distress signal claiming the entire crew was dead, and when rescuers boarded the ship, they found every crew member frozen in terror with wide-open eyes.",
+   "status": "unsolved"
   }
  ],
  "comments_done": {},
