@@ -191,6 +191,18 @@
    "review": true,
    "quality": 9.0,
    "privacy": "review-skipped"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": 2,
+   "title": "The Ghost Ship Found Drifting in the Atlantic",
+   "topic": "Mary Celeste",
+   "kind": "real",
+   "summary": "In 1872, the brigantine Mary Celeste was found floating entirely deserted in the Atlantic. With cargo intact and provisions untouched, what forced the crew to abandon ship?",
+   "ids": {},
+   "review": true,
+   "quality": 8.666666666666666,
+   "privacy": "review-skipped"
   }
  ],
  "used_topics": [
@@ -209,7 +221,8 @@
   "D. B. Cooper",
   "Wow! signal",
   "Ourang Medan",
-  "Blink"
+  "Blink",
+  "Mary Celeste"
  ],
  "topic_pool": [
   {
@@ -275,11 +288,6 @@
   {
    "wiki_title": "Taos Hum",
    "angle": "Residents of a small New Mexico town are persistently tormented by a low-frequency buzzing sound that only a small percentage of the population can hear.",
-   "status": "unsolved"
-  },
-  {
-   "wiki_title": "Mary Celeste",
-   "angle": "An American merchant brig was found drifting deserted and in seaworthy condition in the Atlantic Ocean, with all its cargo and crew inexplicably missing.",
    "status": "unsolved"
   },
   {
