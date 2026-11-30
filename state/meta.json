@@ -203,6 +203,18 @@
    "review": true,
    "quality": 8.666666666666666,
    "privacy": "review-skipped"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": 1,
+   "title": "The cheap apartment that swallowed every sound (Fiction)",
+   "topic": "Acoustic Wallpaper",
+   "kind": "fiction",
+   "summary": "A sound engineer rents a silent apartment and makes a disturbing discovery about the walls.",
+   "ids": {},
+   "review": true,
+   "quality": 8.833333333333334,
+   "privacy": "review-skipped"
   }
  ],
  "used_topics": [
@@ -222,7 +234,8 @@
   "Wow! signal",
   "Ourang Medan",
   "Blink",
-  "Mary Celeste"
+  "Mary Celeste",
+  "Acoustic Wallpaper"
  ],
  "topic_pool": [
   {
@@ -256,10 +269,6 @@
   {
    "title": "The 11:14 Loop",
    "premise": "A commuter realizes every passenger on her train car is performing the exact same micro-gestures in unison. When she breaks the sequence by coughing, the train plunges into darkness and all passengers turn to her with her own voice, demanding to know why she missed her cue."
-  },
-  {
-   "title": "Acoustic Wallpaper",
-   "premise": "A sound engineer rents a cheap minimalist apartment that inexplicably dampens all noise from the outside world. He discovers the walls are woven from millions of human hair strands that are broadcasting the dying whispers of the building's previous tenants."
   },
   {
    "title": "Subway Etiquette",
