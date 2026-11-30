@@ -305,6 +305,21 @@
    "quality": 8.833333333333334,
    "privacy": "public",
    "url": "https://youtube.com/shorts/QSdkTlklQcg"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": 1,
+   "title": "Who hijacked Chicago TV in 1987?",
+   "topic": "Max Headroom signal hijackings",
+   "kind": "real",
+   "summary": "In 1987, two Chicago television broadcasts were hijacked by an unknown person wearing a Max Headroom mask. Despite investigations, the perpetrators were never found.",
+   "ids": {
+    "youtube": "TBpmEEuCuX0"
+   },
+   "review": false,
+   "quality": 8.333333333333334,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/TBpmEEuCuX0"
   }
  ],
  "used_topics": [
@@ -330,7 +345,8 @@
   "D. B. Cooper",
   "Mary Celeste",
   "Zodiac Killer",
-  "Lizzie Borden"
+  "Lizzie Borden",
+  "Max Headroom signal hijackings"
  ],
  "topic_pool": [
   {
@@ -426,11 +442,6 @@
   {
    "wiki_title": "Oakville Gremlins",
    "angle": "Residents of a small Washington town reported mysterious translucent, gelatinous blobs raining from the sky that allegedly made people violently ill.",
-   "status": "unsolved"
-  },
-  {
-   "wiki_title": "Max Headroom broadcast intrusion",
-   "angle": "In 1987, television broadcast signals in Chicago were hijacked twice in one night by an unknown person wearing a bizarre latex mask and babbling nonsense.",
    "status": "unsolved"
   },
   {
