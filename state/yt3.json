@@ -269,6 +269,21 @@
    "quality": 8.5,
    "privacy": "private",
    "url": "https://youtube.com/shorts/xaGQEaLXxnc"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": 1,
+   "title": "The vintage typewriter finished my memoir for me (Fiction)",
+   "topic": "Reading Between the Lines",
+   "kind": "fiction",
+   "summary": "An aspiring novelist finds comfort in a vintage typewriter left in her rental cabin, typing out her memoir sentence by sentence. Her dread grows when the ribbon starts automatically punching keys while she sleeps.",
+   "ids": {
+    "youtube": "DNhnreLzFsE"
+   },
+   "review": true,
+   "quality": 8.333333333333334,
+   "privacy": "private",
+   "url": "https://youtube.com/shorts/DNhnreLzFsE"
   }
  ],
  "used_topics": [
@@ -289,7 +304,8 @@
   "Unfamiliar Handwriting",
   "Delayed Echo",
   "Dust and Shadows",
-  "The Neighbor's Window"
+  "The Neighbor's Window",
+  "Reading Between the Lines"
  ],
  "topic_pool": [
   {
@@ -299,10 +315,6 @@
   {
    "title": "The Green Light",
    "premise": "A night-shift lighthouse keeper grows comforted by a matching green lantern blinking from an abandoned cottage across the rocky cove. When the coast guard visits to inspect the boarded-up ruin, they inform him the cottage hasn't had electricity since the 1970s—and his own lighthouse lamp has been unlit for months."
-  },
-  {
-   "title": "Reading Between the Lines",
-   "premise": "An aspiring novelist finds comfort in a vintage typewriter left in her rental cabin, typing out her memoir sentence by sentence. Her dread grows when the ribbon starts automatically punching keys while she sleeps, finishing the sentences with the exact words her missing roommate used in her final police statement."
   },
   {
    "title": "The Empty Plate",
