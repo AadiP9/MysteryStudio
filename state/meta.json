@@ -215,6 +215,18 @@
    "review": true,
    "quality": 8.833333333333334,
    "privacy": "review-skipped"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": 2,
+   "title": "The most elaborate puzzle of the internet age",
+   "topic": "Cicada 3301",
+   "kind": "real",
+   "summary": "Explore the mystery of Cicada 3301, the most elaborate cryptographic puzzle of the internet age. Discover what researchers found and what remains entirely unknown.",
+   "ids": {},
+   "review": true,
+   "quality": 8.5,
+   "privacy": "review-skipped"
   }
  ],
  "used_topics": [
@@ -235,7 +247,8 @@
   "Ourang Medan",
   "Blink",
   "Mary Celeste",
-  "Acoustic Wallpaper"
+  "Acoustic Wallpaper",
+  "Cicada 3301"
  ],
  "topic_pool": [
   {
@@ -297,11 +310,6 @@
   {
    "wiki_title": "Taos Hum",
    "angle": "Residents of a small New Mexico town are persistently tormented by a low-frequency buzzing sound that only a small percentage of the population can hear.",
-   "status": "unsolved"
-  },
-  {
-   "wiki_title": "Cicada 3301",
-   "angle": "An elite, highly complex internet puzzle surfaced online, recruiting brilliant minds through cryptography, steganography, and hidden physical clues around the globe.",
    "status": "unsolved"
   },
   {
