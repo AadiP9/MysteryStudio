@@ -335,6 +335,21 @@
    "quality": 8.666666666666666,
    "privacy": "public",
    "url": "https://youtube.com/shorts/X1-fZivhaAg"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": 1,
+   "title": "The Flight That Vanished Into Thin Air",
+   "topic": "Malaysia Airlines Flight 370",
+   "kind": "real",
+   "summary": "Follow the timeline of Malaysia Airlines Flight 370, a commercial airliner that vanished from radar in 2014 with 239 people on board.",
+   "ids": {
+    "youtube": "ezZFXUlEPYY"
+   },
+   "review": false,
+   "quality": 8.333333333333334,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/ezZFXUlEPYY"
   }
  ],
  "used_topics": [
@@ -362,14 +377,10 @@
   "Zodiac Killer",
   "Lizzie Borden",
   "Max Headroom signal hijackings",
-  "Disappearance of Agatha Christie"
+  "Disappearance of Agatha Christie",
+  "Malaysia Airlines Flight 370"
  ],
  "topic_pool": [
-  {
-   "wiki_title": "Disappearance of Malaysia Airlines Flight 370",
-   "angle": "A modern commercial airliner vanished from radar with 239 people on board, leaving behind ghostly phone rings and a frantic, multi-billion-dollar search that still yields no answers.",
-   "status": "unsolved"
-  },
   {
    "wiki_title": "Tamam Shud case",
    "angle": "An unidentified man found dead on an Australian beach held a scrap of paper reading 'Tamam Shud' in his pocket, linked to a rare book containing a mysterious encrypted code.",
