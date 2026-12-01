@@ -350,6 +350,21 @@
    "quality": 8.333333333333334,
    "privacy": "public",
    "url": "https://youtube.com/shorts/ezZFXUlEPYY"
+  },
+  {
+   "date": "2026-12-02",
+   "slot": 1,
+   "title": "The Honeymoon Boat Found Drifting Empty in the Grand Canyon",
+   "topic": "Disappearance of Glen and Bessie Hyde",
+   "kind": "real",
+   "summary": "A newlywed couple vanished during a historic 1928 rafting trip through the Grand Canyon, leaving behind an empty boat and decades of haunting questions.",
+   "ids": {
+    "youtube": "agwA0RMpd1k"
+   },
+   "review": false,
+   "quality": 8.666666666666666,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/agwA0RMpd1k"
   }
  ],
  "used_topics": [
@@ -378,7 +393,8 @@
   "Lizzie Borden",
   "Max Headroom signal hijackings",
   "Disappearance of Agatha Christie",
-  "Malaysia Airlines Flight 370"
+  "Malaysia Airlines Flight 370",
+  "Disappearance of Glen and Bessie Hyde"
  ],
  "topic_pool": [
   {
@@ -434,11 +450,6 @@
   {
    "wiki_title": "Elisa Lam",
    "angle": "A young college student displayed erratic behavior in a hotel elevator before her body was discovered inside a locked rooftop water tank, inspiring endless internet conspiracy theories.",
-   "status": "unsolved"
-  },
-  {
-   "wiki_title": "Bessie Hyde",
-   "angle": "A newlywed bride disappeared during a harrowing honeymoon rafting trip down the Grand Canyon, leaving a trail of contradictory clues.",
    "status": "unsolved"
   },
   {
