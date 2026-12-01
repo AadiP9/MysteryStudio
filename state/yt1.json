@@ -320,6 +320,21 @@
    "quality": 8.333333333333334,
    "privacy": "public",
    "url": "https://youtube.com/shorts/TBpmEEuCuX0"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": 2,
+   "title": "When Agatha Christie Vanished For Eleven Days",
+   "topic": "Disappearance of Agatha Christie",
+   "kind": "real",
+   "summary": "When queen of crime Agatha Christie vanished in 1926, it sparked a massive nationwide manhunt before she was discovered under an alias.",
+   "ids": {
+    "youtube": "X1-fZivhaAg"
+   },
+   "review": false,
+   "quality": 8.666666666666666,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/X1-fZivhaAg"
   }
  ],
  "used_topics": [
@@ -346,7 +361,8 @@
   "Mary Celeste",
   "Zodiac Killer",
   "Lizzie Borden",
-  "Max Headroom signal hijackings"
+  "Max Headroom signal hijackings",
+  "Disappearance of Agatha Christie"
  ],
  "topic_pool": [
   {
@@ -428,11 +444,6 @@
    "wiki_title": "Axeman of New Orleans",
    "angle": "Wait, this was used? Let's use the Disappearance of Agatha Christie instead.",
    "status": "unsolved"
-  },
-  {
-   "wiki_title": "Disappearance of Agatha Christie",
-   "angle": "The world's most famous mystery writer triggered a massive 11-day nationwide manhunt after abandoning her car near a chalk quarry, only to be found checked into a hotel under an alias.",
-   "status": "solved"
   },
   {
    "wiki_title": "Cicada 3301",
