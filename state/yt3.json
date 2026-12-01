@@ -299,6 +299,21 @@
    "quality": 8.666666666666666,
    "privacy": "private",
    "url": "https://youtube.com/shorts/O_Pt0fHJH74"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": 1,
+   "title": "The Empty Plate On My Counter (Fiction)",
+   "topic": "The Empty Plate",
+   "kind": "fiction",
+   "summary": "A strict minimalist meal-prepper finds a mysterious half-eaten sandwich on her counter every morning. When she checks her hidden security camera, she discovers something deeply unsettling about her nighttime routine.",
+   "ids": {
+    "youtube": "m45TKS0-JEc"
+   },
+   "review": false,
+   "quality": 8.333333333333334,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/m45TKS0-JEc"
   }
  ],
  "used_topics": [
@@ -321,7 +336,8 @@
   "Dust and Shadows",
   "The Neighbor's Window",
   "Reading Between the Lines",
-  "Static Horizon"
+  "Static Horizon",
+  "The Empty Plate"
  ],
  "topic_pool": [
   {
@@ -331,10 +347,6 @@
   {
    "title": "The Green Light",
    "premise": "A night-shift lighthouse keeper grows comforted by a matching green lantern blinking from an abandoned cottage across the rocky cove. When the coast guard visits to inspect the boarded-up ruin, they inform him the cottage hasn't had electricity since the 1970s—and his own lighthouse lamp has been unlit for months."
-  },
-  {
-   "title": "The Empty Plate",
-   "premise": "A strict minimalist meal-prepper notices a half-eaten sandwich left on her counter every morning, neatly wrapped in wax paper she never bought. She sets up a hidden camera expecting a rodent, only to watch footage of herself sleep-eating while holding a conversation with a person sitting directly across from her in an empty kitchen."
   },
   {
    "title": "Clockwork Silence",
