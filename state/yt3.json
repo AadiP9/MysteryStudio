@@ -284,6 +284,21 @@
    "quality": 8.333333333333334,
    "privacy": "private",
    "url": "https://youtube.com/shorts/DNhnreLzFsE"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": 2,
+   "title": "Static Horizon (Fiction)",
+   "topic": "Static Horizon",
+   "kind": "fiction",
+   "summary": "A landscape painter notices a strange geometric flaw in her daily sketches. When she checks the view outside her window, she uncovers a chilling reality.",
+   "ids": {
+    "youtube": "O_Pt0fHJH74"
+   },
+   "review": true,
+   "quality": 8.666666666666666,
+   "privacy": "private",
+   "url": "https://youtube.com/shorts/O_Pt0fHJH74"
   }
  ],
  "used_topics": [
@@ -305,7 +320,8 @@
   "Delayed Echo",
   "Dust and Shadows",
   "The Neighbor's Window",
-  "Reading Between the Lines"
+  "Reading Between the Lines",
+  "Static Horizon"
  ],
  "topic_pool": [
   {
@@ -339,10 +355,6 @@
   {
    "title": "Numbered Days",
    "premise": "An organized archivist organizes her life by writing dates on small sticky notes and placing them on relevant objects around her studio. Panic sets in when she finds a sticky note dated for tomorrow afternoon stuck to her own forehead while looking in the bathroom mirror."
-  },
-  {
-   "title": "Static Horizon",
-   "premise": "A landscape painter notices the horizon line in her daily sketches slowly tilting downward by a fraction of a millimeter each day. She rushes to the window to check the actual coastline, only to discover the ocean has completely vanished, replaced by an endless grey wall painted with her own childhood sketches."
   }
  ],
  "comments_done": {},
