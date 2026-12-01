@@ -239,6 +239,17 @@
    "review": true,
    "quality": 8.833333333333334,
    "privacy": "review-skipped"
+  },
+  {
+   "date": "2026-12-02",
+   "slot": 1,
+   "title": "The last passenger on the midnight train (Fiction)",
+   "topic": "Subway Etiquette",
+   "kind": "fiction",
+   "summary": "A late-night commuter focuses entirely on her phone, ignoring the strange behavior of the passenger sitting directly opposite her. As the train enters a dark tunnel, a terrifying realization changes everything.",
+   "ids": {},
+   "review": false,
+   "quality": 8.0
   }
  ],
  "used_topics": [
@@ -261,7 +272,8 @@
   "Mary Celeste",
   "Acoustic Wallpaper",
   "Cicada 3301",
-  "Kryptos"
+  "Kryptos",
+  "Subway Etiquette"
  ],
  "topic_pool": [
   {
@@ -295,10 +307,6 @@
   {
    "title": "The 11:14 Loop",
    "premise": "A commuter realizes every passenger on her train car is performing the exact same micro-gestures in unison. When she breaks the sequence by coughing, the train plunges into darkness and all passengers turn to her with her own voice, demanding to know why she missed her cue."
-  },
-  {
-   "title": "Subway Etiquette",
-   "premise": "A late-night commuter plays a silent puzzle game on her phone, completely ignoring a stranger sitting opposite her who is desperately trying to mime a warning. When she finally looks up from her screen, she realizes she is the only living passenger, and the 'stranger' is her own reflection trapped in the tunnel glass."
   },
   {
    "wiki_title": "Voynich manuscript",
@@ -497,6 +505,11 @@
    "ts": 1795955716,
    "stage": "quality",
    "msg": "Script for 'Lord Vetinari' failed quality gate after 3 revisions. Last problems: ['Provide at least 4 claims with exact source_quote values.']"
+  },
+  {
+   "ts": 1796161989,
+   "stage": "publish",
+   "msg": "Meta IG create container: token/permission problem: {'message': 'Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.', 'code': 190, 'type': 'OAuthException', 'error_subcode': 460, 'fbtrace_id': 'AL49bfmR_JN1gYyvfe5479k'}. Re-run scripts/meta_setup.py."
   }
  ]
 }
