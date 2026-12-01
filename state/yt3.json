@@ -314,6 +314,21 @@
    "quality": 8.333333333333334,
    "privacy": "public",
    "url": "https://youtube.com/shorts/m45TKS0-JEc"
+  },
+  {
+   "date": "2026-12-02",
+   "slot": 1,
+   "title": "The key that arrived every Tuesday morning (Fiction)",
+   "topic": "The Stranger's Key",
+   "kind": "fiction",
+   "summary": "A cautious apartment dweller finds a strange brass key on her mat every Tuesday. After weeks of searching for its match, she opens her own door and makes a chilling discovery.",
+   "ids": {
+    "youtube": "y27sFs6VAcE"
+   },
+   "review": false,
+   "quality": 8.666666666666666,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/y27sFs6VAcE"
   }
  ],
  "used_topics": [
@@ -337,7 +352,8 @@
   "The Neighbor's Window",
   "Reading Between the Lines",
   "Static Horizon",
-  "The Empty Plate"
+  "The Empty Plate",
+  "The Stranger's Key"
  ],
  "topic_pool": [
   {
@@ -353,16 +369,8 @@
    "premise": "A ticking grandfather clock in a quiet apartment begins skipping beats, plunging the room into deafening, unnatural silences. The protagonist finally smashes the glass face to fix the pendulum, only to find the gears are made of human teeth that are currently chewing through the winding mechanism."
   },
   {
-   "title": "The Stranger's Key",
-   "premise": "A cautious apartment dweller finds an unfamiliar brass key resting on her welcome mat every single Tuesday morning. She spends weeks trying every lock in the building to find its match, until she opens her own front door from the inside and hears the key sliding into the exterior keyhole."
-  },
-  {
    "title": "Framed Memories",
    "premise": "A woman curating her digital photo frame grows disturbed when unfamiliar strangers keep appearing in the background of her childhood vacation slides. She zooms in on an old beach photo to inspect a smiling man standing behind her parents, realizing the man's face is her own reflection aging backward."
-  },
-  {
-   "title": "The Open Tab",
-   "premise": "A remote worker keeps finding a mysterious browser tab open on her laptop every morning, streaming live audio of heavy traffic and a distant siren. She traces the IP address to her own router, realizing the audio is broadcasting from the microphone of the phone currently pressed against her ear."
   },
   {
    "title": "Numbered Days",
@@ -520,6 +528,11 @@
    "ts": 1795955543,
    "stage": "quality",
    "msg": "black frames 27.3-30.4s"
+  },
+  {
+   "ts": 1796162032,
+   "stage": "quality",
+   "msg": "black frames 19.3-26.4s"
   }
  ]
 }
