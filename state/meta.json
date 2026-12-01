@@ -227,6 +227,18 @@
    "review": true,
    "quality": 8.5,
    "privacy": "review-skipped"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": 1,
+   "title": "The CIA sculpture with one final secret",
+   "topic": "Kryptos",
+   "kind": "real",
+   "summary": "Explore the mystery of Kryptos, a cryptic sculpture at CIA headquarters that has baffled codebreakers for decades.",
+   "ids": {},
+   "review": true,
+   "quality": 8.833333333333334,
+   "privacy": "review-skipped"
   }
  ],
  "used_topics": [
@@ -248,7 +260,8 @@
   "Blink",
   "Mary Celeste",
   "Acoustic Wallpaper",
-  "Cicada 3301"
+  "Cicada 3301",
+  "Kryptos"
  ],
  "topic_pool": [
   {
@@ -321,11 +334,6 @@
    "wiki_title": "Piri Reis map",
    "angle": "A 16th-century Ottoman cartographer drew a world map depicting Antarctic coastlines thousands of years before they were officially discovered, fueling theories of ancient exploration.",
    "status": "disputed"
-  },
-  {
-   "wiki_title": "Kryptos",
-   "angle": "A cryptic sculpture installed at CIA headquarters contains four encrypted messages, and despite decades of work by codebreakers, the final section remains unsolved.",
-   "status": "unsolved"
   },
   {
    "wiki_title": "Taman Shud Mystery",
