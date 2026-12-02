@@ -314,11 +314,6 @@
    "status": "unsolved"
   },
   {
-   "wiki_title": "Antikythera mechanism",
-   "angle": "Discovered in a ship wreck, an ancient Greek hand-powered analog computer predates similar technology by a millennium and accurately tracks astronomical positions.",
-   "status": "solved"
-  },
-  {
    "wiki_title": "Oak Island mystery",
    "angle": "For over two centuries, treasure hunters have excavated a water-logged pit in Nova Scotia filled with complex booby traps, yet the ultimate prize remains hidden.",
    "status": "unsolved"
@@ -334,19 +329,9 @@
    "status": "unsolved"
   },
   {
-   "wiki_title": "Kryos",
-   "angle": "A mysterious whispered audio artifact left behind in an abandoned recording studio revealed strange coordinates leading deep into an Arctic wasteland.",
-   "status": "unsolved"
-  },
-  {
    "wiki_title": "Piri Reis map",
    "angle": "A 16th-century Ottoman cartographer drew a world map depicting Antarctic coastlines thousands of years before they were officially discovered, fueling theories of ancient exploration.",
    "status": "disputed"
-  },
-  {
-   "wiki_title": "Taman Shud Mystery",
-   "angle": "The autopsy of an unidentified man revealed unusual physical traits and a rare book connection that baffled Australian police in 1948.",
-   "status": "unsolved"
   }
  ],
  "comments_done": {},
@@ -510,6 +495,16 @@
    "ts": 1796161989,
    "stage": "publish",
    "msg": "Meta IG create container: token/permission problem: {'message': 'Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.', 'code': 190, 'type': 'OAuthException', 'error_subcode': 460, 'fbtrace_id': 'AL49bfmR_JN1gYyvfe5479k'}. Re-run scripts/meta_setup.py."
+  },
+  {
+   "ts": 1796212903,
+   "stage": "quality",
+   "msg": "Script for 'Antikythera mechanism' failed quality gate after 3 revisions. Last problems: [\"Claim not found in source text: 'This hand-powered orrery was built in the 2nd century BC and could predict astronomical positions and eclipses.'\"]"
+  },
+  {
+   "ts": 1796212923,
+   "stage": "quality",
+   "msg": "Script for 'Kryo' failed quality gate after 3 revisions. Last problems: ['Provide at least 4 claims with exact source_quote values.']"
   }
  ]
 }
