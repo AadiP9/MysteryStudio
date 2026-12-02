@@ -329,6 +329,21 @@
    "quality": 8.666666666666666,
    "privacy": "public",
    "url": "https://youtube.com/shorts/y27sFs6VAcE"
+  },
+  {
+   "date": "2026-12-02",
+   "slot": 2,
+   "title": "The green light across the rocky cove (Fiction)",
+   "topic": "The Green Light",
+   "kind": "fiction",
+   "summary": "A night-shift lighthouse keeper finds comfort in a mysterious green light blinking from an abandoned cottage across the cove. But an unexpected visit from the coast guard reveals a terrifying truth about the signals in the dark.",
+   "ids": {
+    "youtube": "TG-R-NVSRhI"
+   },
+   "review": false,
+   "quality": 8.833333333333334,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/TG-R-NVSRhI"
   }
  ],
  "used_topics": [
@@ -353,16 +368,13 @@
   "Reading Between the Lines",
   "Static Horizon",
   "The Empty Plate",
-  "The Stranger's Key"
+  "The Stranger's Key",
+  "The Green Light"
  ],
  "topic_pool": [
   {
    "title": "The Infinite Staircase",
    "premise": "A fitness tracker user notices her daily step count hits 10,000 before she even wakes up. She watches her hallway security footage to catch a sleepwalking intruder, only to see herself endlessly descending basement stairs she doesn't own, with someone whispering her exact waking thoughts from behind."
-  },
-  {
-   "title": "The Green Light",
-   "premise": "A night-shift lighthouse keeper grows comforted by a matching green lantern blinking from an abandoned cottage across the rocky cove. When the coast guard visits to inspect the boarded-up ruin, they inform him the cottage hasn't had electricity since the 1970s—and his own lighthouse lamp has been unlit for months."
   },
   {
    "title": "Clockwork Silence",
