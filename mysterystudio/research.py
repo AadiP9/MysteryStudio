@@ -5,6 +5,7 @@ import random
 import re
 
 import requests
+from rapidfuzz import fuzz
 
 from .config import USER_AGENT, log
 
@@ -74,6 +75,11 @@ def pick_real_topic(llm, state, identity: dict) -> dict:
             art = wiki_extract(item["wiki_title"])
             if not art:
                 found = wiki_search(item["wiki_title"])
+                # the search can return an unrelated article (e.g. a CPU for a missing case): require a close title match
+                if found and fuzz.token_set_ratio(item["wiki_title"].lower(), found.lower()) < 75:
+                    log.info("Skipping '%s': search returned unrelated article '%s'", item["wiki_title"], found)
+                    state.mark_topic(item["wiki_title"])
+                    continue
                 art = wiki_extract(found) if found else None
             if not art or state.topic_used(art["title"]):
                 continue
