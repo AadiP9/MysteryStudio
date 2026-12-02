@@ -365,6 +365,21 @@
    "quality": 8.666666666666666,
    "privacy": "public",
    "url": "https://youtube.com/shorts/agwA0RMpd1k"
+  },
+  {
+   "date": "2026-12-02",
+   "slot": 2,
+   "title": "The Ghost Ship Where Everyone Was Found Frozen in Shock",
+   "topic": "Ourang Medan",
+   "kind": "real",
+   "summary": "Explore the chilling mystery of the SS Ourang Medan, a ghost ship whose crew was found frozen in terror.",
+   "ids": {
+    "youtube": "TxgNfJSs0OU"
+   },
+   "review": false,
+   "quality": 8.5,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/TxgNfJSs0OU"
   }
  ],
  "used_topics": [
@@ -394,7 +409,8 @@
   "Max Headroom signal hijackings",
   "Disappearance of Agatha Christie",
   "Malaysia Airlines Flight 370",
-  "Disappearance of Glen and Bessie Hyde"
+  "Disappearance of Glen and Bessie Hyde",
+  "Ourang Medan"
  ],
  "topic_pool": [
   {
@@ -430,16 +446,6 @@
   {
    "wiki_title": "Disappearance of Jim Sullivan",
    "angle": "A struggling musician drove alone into the New Mexico desert in 1975, leaving behind his car, guitar, and wallet, just years after recording an eerie album about hitchhiking across the desert.",
-   "status": "unsolved"
-  },
-  {
-   "wiki_title": "The Man from Taured",
-   "angle": "A mysterious traveler arrived at a Tokyo airport carrying a passport from a country that does not exist, only to vanish from a guarded hotel room before customs officials could question him again.",
-   "status": "unsolved"
-  },
-  {
-   "wiki_title": "Dainite mystery",
-   "angle": "A collection of bizarre, unsolved maritime anomalies and ghost ships continues to challenge modern investigators attempting to explain mid-ocean disappearances.",
    "status": "unsolved"
   },
   {
@@ -480,16 +486,6 @@
   {
    "wiki_title": "Dyatlov Pass incident",
    "angle": "Wait, used? Let's use the Hinterkaifeck murders instead—no, used. Let's use the Cleveland Torso Murderer—used. Let's use the Hinterkaifeck alternative: the 1912 murders of the Gruber family.",
-   "status": "unsolved"
-  },
-  {
-   "wiki_title": "Hinterkaifeck murders",
-   "angle": "Wait, the prompt says do not use Hinterkaifeck. Let's substitute with the murder of Joan Vollmer or the mystery of the SS Ourang Medan.",
-   "status": "unsolved"
-  },
-  {
-   "wiki_title": "SS Ourang Medan",
-   "angle": "A Dutch freighter sent out a chilling distress signal claiming the entire crew was dead, and when rescuers boarded the ship, they found every crew member frozen in terror with wide-open eyes.",
    "status": "unsolved"
   }
  ],
