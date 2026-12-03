@@ -359,6 +359,21 @@
    "quality": 8.833333333333334,
    "privacy": "public",
    "url": "https://youtube.com/shorts/uzDj2nOi0-Y"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": 2,
+   "title": "The clockwork that refused to tick (Fiction)",
+   "topic": "Clockwork Silence",
+   "kind": "fiction",
+   "summary": "A quiet apartment holds a terrifying secret inside an antique timepiece. When the gears stop, the true horror begins.",
+   "ids": {
+    "youtube": "CSogySJBu-Q"
+   },
+   "review": false,
+   "quality": 8.166666666666666,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/CSogySJBu-Q"
   }
  ],
  "used_topics": [
@@ -385,16 +400,13 @@
   "The Empty Plate",
   "The Stranger's Key",
   "The Green Light",
-  "Numbered Days"
+  "Numbered Days",
+  "Clockwork Silence"
  ],
  "topic_pool": [
   {
    "title": "The Infinite Staircase",
    "premise": "A fitness tracker user notices her daily step count hits 10,000 before she even wakes up. She watches her hallway security footage to catch a sleepwalking intruder, only to see herself endlessly descending basement stairs she doesn't own, with someone whispering her exact waking thoughts from behind."
-  },
-  {
-   "title": "Clockwork Silence",
-   "premise": "A ticking grandfather clock in a quiet apartment begins skipping beats, plunging the room into deafening, unnatural silences. The protagonist finally smashes the glass face to fix the pendulum, only to find the gears are made of human teeth that are currently chewing through the winding mechanism."
   },
   {
    "title": "Framed Memories",
