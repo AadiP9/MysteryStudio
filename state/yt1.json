@@ -380,6 +380,21 @@
    "quality": 8.5,
    "privacy": "public",
    "url": "https://youtube.com/shorts/TxgNfJSs0OU"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": 1,
+   "title": "The man who invented movies—then vanished before boarding a train",
+   "topic": "Louis Le Prince",
+   "kind": "real",
+   "summary": "Louis Le Prince created early motion pictures before anyone else, but vanished into thin air in 1890 before he could patent his work. Explore the enduring mystery of cinema's lost pioneer.",
+   "ids": {
+    "youtube": "tLwRIaP9jWQ"
+   },
+   "review": false,
+   "quality": 8.333333333333334,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/tLwRIaP9jWQ"
   }
  ],
  "used_topics": [
@@ -410,7 +425,9 @@
   "Disappearance of Agatha Christie",
   "Malaysia Airlines Flight 370",
   "Disappearance of Glen and Bessie Hyde",
-  "Ourang Medan"
+  "Ourang Medan",
+  "Oakville Gremlins",
+  "Louis Le Prince"
  ],
  "topic_pool": [
   {
@@ -449,11 +466,6 @@
    "status": "unsolved"
   },
   {
-   "wiki_title": "Disappearance of Louis Le Prince",
-   "angle": "The true pioneer of motion pictures boarded a train in 1890 and vanished completely before he could patent his groundbreaking invention.",
-   "status": "unsolved"
-  },
-  {
    "wiki_title": "Elisa Lam",
    "angle": "A young college student displayed erratic behavior in a hotel elevator before her body was discovered inside a locked rooftop water tank, inspiring endless internet conspiracy theories.",
    "status": "unsolved"
@@ -476,11 +488,6 @@
   {
    "wiki_title": "Cicada 3301",
    "angle": "An enigmatic internet organization posted the world's most complex puzzle online to recruit brilliant minds, and the identity of the creators remains entirely unknown.",
-   "status": "unsolved"
-  },
-  {
-   "wiki_title": "Oakville Gremlins",
-   "angle": "Residents of a small Washington town reported mysterious translucent, gelatinous blobs raining from the sky that allegedly made people violently ill.",
    "status": "unsolved"
   },
   {
