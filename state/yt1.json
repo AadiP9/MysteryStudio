@@ -395,6 +395,21 @@
    "quality": 8.333333333333334,
    "privacy": "public",
    "url": "https://youtube.com/shorts/tLwRIaP9jWQ"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": 2,
+   "title": "The Boy in the Box: America's Unknown Child",
+   "topic": "Killing of Joseph Augustus Zarelli",
+   "kind": "real",
+   "summary": "For over half a century, a young boy found hidden in a cardboard box remained a heartbreaking mystery in Philadelphia. Explore the decades-long investigation and the genetic breakthrough that finally gave him a name.",
+   "ids": {
+    "youtube": "CSmnR3AvP50"
+   },
+   "review": false,
+   "quality": 8.666666666666666,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/CSmnR3AvP50"
   }
  ],
  "used_topics": [
@@ -427,7 +442,9 @@
   "Disappearance of Glen and Bessie Hyde",
   "Ourang Medan",
   "Oakville Gremlins",
-  "Louis Le Prince"
+  "Louis Le Prince",
+  "Kenosha mall shooter",
+  "Killing of Joseph Augustus Zarelli"
  ],
  "topic_pool": [
   {
@@ -444,11 +461,6 @@
    "wiki_title": "Disappearance of Maura Murray",
    "angle": "A nursing student packed up her dorm, crashed her car on a snowy New Hampshire road, and vanished into thin air within a matter of minutes.",
    "status": "unsolved"
-  },
-  {
-   "wiki_title": "Boy in the Box (Philadelphia)",
-   "angle": "The tragic discovery of a young boy hidden inside a cardboard box in 1957 sparked a nationwide mystery that endured for decades before genetic genealogy finally revealed a name.",
-   "status": "solved"
   },
   {
    "wiki_title": "Amber Room",
@@ -471,11 +483,6 @@
    "status": "unsolved"
   },
   {
-   "wiki_title": "Kenosha mall shooter",
-   "angle": "An unsolved double homicide inside a crowded shopping mall left investigators with security footage and shell casings but no definitive motive or suspect.",
-   "status": "unsolved"
-  },
-  {
    "wiki_title": "Wieliczka Salt Mine",
    "angle": "Deep underground, ancient miners carved magnificent cathedrals from salt, but historical ledgers hint at sealed chambers containing anomalies that have never been officially explained.",
    "status": "disputed"
@@ -483,16 +490,6 @@
   {
    "wiki_title": "Axeman of New Orleans",
    "angle": "Wait, this was used? Let's use the Disappearance of Agatha Christie instead.",
-   "status": "unsolved"
-  },
-  {
-   "wiki_title": "Cicada 3301",
-   "angle": "An enigmatic internet organization posted the world's most complex puzzle online to recruit brilliant minds, and the identity of the creators remains entirely unknown.",
-   "status": "unsolved"
-  },
-  {
-   "wiki_title": "Dyatlov Pass incident",
-   "angle": "Wait, used? Let's use the Hinterkaifeck murders instead—no, used. Let's use the Cleveland Torso Murderer—used. Let's use the Hinterkaifeck alternative: the 1912 murders of the Gruber family.",
    "status": "unsolved"
   }
  ],
@@ -657,6 +654,11 @@
    "ts": 1795732668,
    "stage": "quality",
    "msg": "Script for 'Killing of Joseph Augustus Zarelli' failed quality gate after 3 revisions. Last problems: [\"Claim not found in source text: 'In February 1957, a young boy's body was found inside a cardboard box in Philadelphia.'\", \"Claim not found in source text: 'The child was wrapped in a plaid blanket and showed signs of severe malnourishment.'\", \"Claim not found in source text: 'Police took finger"
+  },
+  {
+   "ts": 1796313859,
+   "stage": "quality",
+   "msg": "black frames 29.3-34.4s"
   }
  ]
 }
