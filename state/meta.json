@@ -250,6 +250,17 @@
    "ids": {},
    "review": false,
    "quality": 8.0
+  },
+  {
+   "date": "2026-12-03",
+   "slot": 1,
+   "title": "The 1513 Map That Drew What Shouldn't Exist",
+   "topic": "Piri Reis map",
+   "kind": "real",
+   "summary": "Explore the mystery of the 1513 Piri Reis map, an Ottoman cartographic artifact containing lost Columbus sources and medieval monsters.",
+   "ids": {},
+   "review": false,
+   "quality": 8.333333333333334
   }
  ],
  "used_topics": [
@@ -273,7 +284,8 @@
   "Acoustic Wallpaper",
   "Cicada 3301",
   "Kryptos",
-  "Subway Etiquette"
+  "Subway Etiquette",
+  "Piri Reis map"
  ],
  "topic_pool": [
   {
@@ -327,11 +339,6 @@
    "wiki_title": "Taos Hum",
    "angle": "Residents of a small New Mexico town are persistently tormented by a low-frequency buzzing sound that only a small percentage of the population can hear.",
    "status": "unsolved"
-  },
-  {
-   "wiki_title": "Piri Reis map",
-   "angle": "A 16th-century Ottoman cartographer drew a world map depicting Antarctic coastlines thousands of years before they were officially discovered, fueling theories of ancient exploration.",
-   "status": "disputed"
   }
  ],
  "comments_done": {},
@@ -505,6 +512,16 @@
    "ts": 1796212923,
    "stage": "quality",
    "msg": "Script for 'Kryo' failed quality gate after 3 revisions. Last problems: ['Provide at least 4 claims with exact source_quote values.']"
+  },
+  {
+   "ts": 1796266813,
+   "stage": "publish-instagram",
+   "msg": "Meta IG upload failed: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
+  },
+  {
+   "ts": 1796266814,
+   "stage": "publish",
+   "msg": "Meta FB reel start: token/permission problem: {'message': '(#200) Subject does not have permission to post videos on this target, due to lack of pages_manage_posts permission.', 'type': 'OAuthException', 'code': 200, 'fbtrace_id': 'ASH-PC17If7_FKbQvk1Kop_'}. Re-run scripts/meta_setup.py."
   }
  ]
 }
