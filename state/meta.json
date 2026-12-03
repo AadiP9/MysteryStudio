@@ -261,6 +261,17 @@
    "ids": {},
    "review": false,
    "quality": 8.333333333333334
+  },
+  {
+   "date": "2026-12-03",
+   "slot": 2,
+   "title": "The commuter who broke the train's perfect sync (Fiction)",
+   "topic": "The 11:14 Loop",
+   "kind": "fiction",
+   "summary": "A late-night commuter notices every passenger on her train is moving in chilling, identical synchronization. When she accidentally breaks the pattern, the consequences turn terrifying.",
+   "ids": {},
+   "review": false,
+   "quality": 8.833333333333334
   }
  ],
  "used_topics": [
@@ -285,7 +296,8 @@
   "Cicada 3301",
   "Kryptos",
   "Subway Etiquette",
-  "Piri Reis map"
+  "Piri Reis map",
+  "The 11:14 Loop"
  ],
  "topic_pool": [
   {
@@ -315,10 +327,6 @@
   {
    "title": "The Last Broadcast",
    "premise": "A podcaster obsessed with dead-air pirate radio stations tracks down a signal that plays only the sound of heavy breathing. He broadcasts it live, only to realize the breathing isn't coming from the tape—it's filling his soundproof booth from the ventilation shaft."
-  },
-  {
-   "title": "The 11:14 Loop",
-   "premise": "A commuter realizes every passenger on her train car is performing the exact same micro-gestures in unison. When she breaks the sequence by coughing, the train plunges into darkness and all passengers turn to her with her own voice, demanding to know why she missed her cue."
   },
   {
    "wiki_title": "Voynich manuscript",
@@ -522,6 +530,16 @@
    "ts": 1796266814,
    "stage": "publish",
    "msg": "Meta FB reel start: token/permission problem: {'message': '(#200) Subject does not have permission to post videos on this target, due to lack of pages_manage_posts permission.', 'type': 'OAuthException', 'code': 200, 'fbtrace_id': 'ASH-PC17If7_FKbQvk1Kop_'}. Re-run scripts/meta_setup.py."
+  },
+  {
+   "ts": 1796313872,
+   "stage": "publish-instagram",
+   "msg": "Meta IG upload failed: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
+  },
+  {
+   "ts": 1796313872,
+   "stage": "publish",
+   "msg": "Meta FB reel start: token/permission problem: {'message': '(#200) Subject does not have permission to post videos on this target, due to lack of pages_manage_posts permission.', 'type': 'OAuthException', 'code': 200, 'fbtrace_id': 'AMvspRPB0yKsawLmWIWprJz'}. Re-run scripts/meta_setup.py."
   }
  ]
 }
