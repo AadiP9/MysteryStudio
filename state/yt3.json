@@ -344,6 +344,21 @@
    "quality": 8.833333333333334,
    "privacy": "public",
    "url": "https://youtube.com/shorts/TG-R-NVSRhI"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": 1,
+   "title": "Numbered Days (Fiction)",
+   "topic": "Numbered Days",
+   "kind": "fiction",
+   "summary": "An organized archivist who meticulously dates her life finds a terrifying note pointing to tomorrow.",
+   "ids": {
+    "youtube": "uzDj2nOi0-Y"
+   },
+   "review": false,
+   "quality": 8.833333333333334,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/uzDj2nOi0-Y"
   }
  ],
  "used_topics": [
@@ -369,7 +384,8 @@
   "Static Horizon",
   "The Empty Plate",
   "The Stranger's Key",
-  "The Green Light"
+  "The Green Light",
+  "Numbered Days"
  ],
  "topic_pool": [
   {
@@ -383,10 +399,6 @@
   {
    "title": "Framed Memories",
    "premise": "A woman curating her digital photo frame grows disturbed when unfamiliar strangers keep appearing in the background of her childhood vacation slides. She zooms in on an old beach photo to inspect a smiling man standing behind her parents, realizing the man's face is her own reflection aging backward."
-  },
-  {
-   "title": "Numbered Days",
-   "premise": "An organized archivist organizes her life by writing dates on small sticky notes and placing them on relevant objects around her studio. Panic sets in when she finds a sticky note dated for tomorrow afternoon stuck to her own forehead while looking in the bathroom mirror."
   }
  ],
  "comments_done": {},
