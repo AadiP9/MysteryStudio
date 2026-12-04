@@ -283,6 +283,17 @@
    "ids": {},
    "review": false,
    "quality": 8.833333333333334
+  },
+  {
+   "date": "2026-12-04",
+   "slot": 2,
+   "title": "The 600-Year-Old Manuscript No One Can Read",
+   "topic": "Voynich manuscript",
+   "kind": "real",
+   "summary": "Explore the enduring mystery of the Voynich manuscript, a 600-year-old illustrated codex written in an undeciphered script that continues to baffle historians and codebreakers.",
+   "ids": {},
+   "review": false,
+   "quality": 8.666666666666666
   }
  ],
  "used_topics": [
@@ -309,7 +320,8 @@
   "Subway Etiquette",
   "Piri Reis map",
   "The 11:14 Loop",
-  "The Hum"
+  "The Hum",
+  "Voynich manuscript"
  ],
  "topic_pool": [
   {
@@ -339,11 +351,6 @@
   {
    "title": "The Last Broadcast",
    "premise": "A podcaster obsessed with dead-air pirate radio stations tracks down a signal that plays only the sound of heavy breathing. He broadcasts it live, only to realize the breathing isn't coming from the tape—it's filling his soundproof booth from the ventilation shaft."
-  },
-  {
-   "wiki_title": "Voynich manuscript",
-   "angle": "An illustrated codex written in an entirely unidentifiable language baffles cryptographers and historians who still cannot determine if it is an elaborate hoax or a lost medieval text.",
-   "status": "unsolved"
   },
   {
    "wiki_title": "Oak Island mystery",
@@ -552,6 +559,11 @@
    "ts": 1796359590,
    "stage": "publish",
    "msg": "Meta IG create container: token/permission problem: {'message': 'Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.', 'code': 190, 'type': 'OAuthException', 'error_subcode': 460, 'fbtrace_id': 'ASpIeO9WmbSedrnfOgTAcyV'}. Re-run scripts/meta_setup.py."
+  },
+  {
+   "ts": 1796376149,
+   "stage": "publish",
+   "msg": "Meta IG create container: token/permission problem: {'message': 'Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.', 'code': 190, 'type': 'OAuthException', 'error_subcode': 460, 'fbtrace_id': 'AFKD4TAHweNr_8Av__gYZPv'}. Re-run scripts/meta_setup.py."
   }
  ]
 }
