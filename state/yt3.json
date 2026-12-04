@@ -404,6 +404,21 @@
    "quality": 8.333333333333334,
    "privacy": "public",
    "url": "https://youtube.com/shorts/bsNernBAADU"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": 2,
+   "title": "They aren't floaters on your eyes (Fiction)",
+   "topic": "Retinal Persistence",
+   "kind": "fiction",
+   "summary": "An optometrist dismisses strange visual disturbances as harmless floaters. But a simple test in a dark room reveals a terrifying reality.",
+   "ids": {
+    "youtube": "qs8CWntO4HU"
+   },
+   "review": false,
+   "quality": 8.833333333333334,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/qs8CWntO4HU"
   }
  ],
  "used_topics": [
@@ -433,9 +448,67 @@
   "Numbered Days",
   "Clockwork Silence",
   "The Infinite Staircase",
-  "Framed Memories"
+  "Framed Memories",
+  "Retinal Persistence"
  ],
- "topic_pool": [],
+ "topic_pool": [
+  {
+   "title": "The Infinite Margin",
+   "premise": "I’ve spent three years meticulously cataloging every stray margin note in my grandmother's massive dictionary, convinced they are a secret cipher. When I finally decode the final sequence, I realize the notes aren't written by her hand at all—they are chronologically dated entries detailing what I am going to write next, right down to this exact sentence."
+  },
+  {
+   "title": "Subtle Frequencies",
+   "premise": "Working the night shift at a sleep laboratory, I monitor a patient whose brain waves flatline precisely at 3:14 AM every night, yet she continues to speak clearly. Tonight, as her voice describes the exact layout of my locked control room, I check the security feeds and realize the bed in her isolation ward has been completely empty for a week."
+  },
+  {
+   "title": "The Corrected Ledger",
+   "premise": "As the new archivist for a remote lighthouse village, I take pride in correcting historical errors in the century-old weather logs. But when I cross-reference today's storm data with yesterday's finalized entries, I find every single historical record is retroactively erasing my own name from the town's founding census."
+  },
+  {
+   "title": "Sleepless Architectures",
+   "premise": "I design brutalist minimalist homes for clients who crave absolute solitude, but my latest commission keeps complaining about a persistent, low-frequency hum in the walls. After tearing down the drywall to locate the vibration, I discover the entire house is constructed around a central, soundproofed chamber that contains my own childhood bedroom."
+  },
+  {
+   "title": "Echoes of Etiquette",
+   "premise": "Living alone in an acoustic echo-chamber apartment, I've grown deeply accustomed to the three-second delay with which my voice bounces back to me from the distant walls. The dread sets in tonight when I clear my throat in the kitchen, and a completely different voice answers me back with a four-second delay."
+  },
+  {
+   "title": "The Palimpsest Portrait",
+   "premise": "Restoring an anonymous 19th-century oil portrait of a stern-faced woman, I use an infrared scanner to reveal what lies beneath the upper layers of paint. The original sketch isn't an earlier draft, but a hyper-realistic, modern-day mugshot of me holding a placard with today's date."
+  },
+  {
+   "title": "Synchronized Decay",
+   "premise": "My grandfather left me his sprawling, analog clock repair shop on the condition that I wind every single timepiece in the building at precisely midnight. Tonight, as the three hundred clocks strike twelve in staggering, asynchronous chaos, I realize they aren't telling the time of day, but the exact countdown until my own pulse stops."
+  },
+  {
+   "title": "The Monotone Choir",
+   "premise": "I record ambient noise for meditation apps, capturing the serene sounds of an abandoned rural valley at dawn. When I amplify the low-end frequencies in my studio, the gentle rustle of wind through the grass resolves into a massive, overlapping choir whispering apologies for what I am about to do."
+  },
+  {
+   "title": "Obsessive Symmetry",
+   "premise": "Every morning, I arrange the fifty porcelain teacups in my antique cabinet into flawless geometric grids based on their color gradients. Today, I return from work to find every cup rearranged into a single, jagged line pointing directly toward my bedroom door—arranged by someone who knew I'd forgotten to lock it."
+  },
+  {
+   "title": "The Blank Photograph",
+   "premise": "Using a vintage Polaroid camera left on my porch, I take daily snapshots of my empty hallway to test its exposure in the dim light. The film develops instantly, but instead of the hallway, each photo shows a progressively closer angle of my sleeping face, taken from a vantage point floating near the ceiling."
+  },
+  {
+   "title": "Unwoven Tapestry",
+   "premise": "Spending my weekends restoring a massive, centuries-old tapestry depicting a peaceful pastoral village, I notice a single black thread weaving wildly out of pattern. When I gently pull the loose thread to straighten it, a distant scream echoes through my apartment, and a real window in the depicted village shatters."
+  },
+  {
+   "title": "The Absent Tenant",
+   "premise": "For six months, I've been leaving polite sticky notes on the door of my reclusive neighbor, urging him to quiet his loud, rhythmic pacing overhead. Today, the building manager hands me my mail and casually mentions that unit has been vacant and sealed by the bank since long before I moved into the building."
+  },
+  {
+   "title": "Cataloging the Void",
+   "premise": "As a curator for a digital museum of forgotten internet phenomena, I spend my days cataloging lost blogs from the early 2000s. Tonight, I stumble upon a personal diary detailing my exact thoughts, typed out in real-time by an author whose last post was made ten minutes before I was born."
+  },
+  {
+   "title": "The Translated Room",
+   "premise": "I pride myself on being a hyper-literal translator, stripping away poetic metaphors to find the purest linguistic truth in ancient texts. While translating a mundane domestic inventory scroll from a collapsed desert civilization, I realize the ancient glyphs don't describe household objects, but are an exact blueprint of the room I am currently sitting in—including the entity hiding behind my chair."
+  }
+ ],
  "comments_done": {},
  "failures": [
   {
