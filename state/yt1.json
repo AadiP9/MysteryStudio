@@ -425,6 +425,21 @@
    "quality": 8.666666666666666,
    "privacy": "public",
    "url": "https://youtube.com/shorts/5_2FR1z1lvg"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": 2,
+   "title": "A nursing student crashed in the snow and vanished in minutes",
+   "topic": "Disappearance of Maura Murray",
+   "kind": "real",
+   "summary": "In 2004, nursing student Maura Murray crashed her vehicle on a snowy New Hampshire road and vanished within minutes. What do you think happened to her?",
+   "ids": {
+    "youtube": "oOvk6ywDeDU"
+   },
+   "review": false,
+   "quality": 9.166666666666666,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/oOvk6ywDeDU"
   }
  ],
  "used_topics": [
@@ -460,7 +475,8 @@
   "Louis Le Prince",
   "Kenosha mall shooter",
   "Killing of Joseph Augustus Zarelli",
-  "Wieliczka Salt Mine"
+  "Wieliczka Salt Mine",
+  "Disappearance of Maura Murray"
  ],
  "topic_pool": [
   {
@@ -471,11 +487,6 @@
   {
    "wiki_title": "Voynich manuscript",
    "angle": "A centuries-old illustrated book filled with bizarre botanical drawings and an unknown writing system continues to baffle the world's greatest cryptographers.",
-   "status": "unsolved"
-  },
-  {
-   "wiki_title": "Disappearance of Maura Murray",
-   "angle": "A nursing student packed up her dorm, crashed her car on a snowy New Hampshire road, and vanished into thin air within a matter of minutes.",
    "status": "unsolved"
   },
   {
