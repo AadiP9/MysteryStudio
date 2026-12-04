@@ -410,6 +410,21 @@
    "quality": 8.666666666666666,
    "privacy": "public",
    "url": "https://youtube.com/shorts/CSmnR3AvP50"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": 1,
+   "title": "The 178-Mile Labyrinth Hidden Beneath Poland",
+   "topic": "Wieliczka Salt Mine",
+   "kind": "real",
+   "summary": "Carved over seven centuries deep beneath Poland, the Wieliczka Salt Mine stretches for hundreds of kilometres underground. While tourists visit its salt cathedrals, the vast majority of the labyrinth remains hidden from public view.",
+   "ids": {
+    "youtube": "5_2FR1z1lvg"
+   },
+   "review": false,
+   "quality": 8.666666666666666,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/5_2FR1z1lvg"
   }
  ],
  "used_topics": [
@@ -444,7 +459,8 @@
   "Oakville Gremlins",
   "Louis Le Prince",
   "Kenosha mall shooter",
-  "Killing of Joseph Augustus Zarelli"
+  "Killing of Joseph Augustus Zarelli",
+  "Wieliczka Salt Mine"
  ],
  "topic_pool": [
   {
@@ -481,11 +497,6 @@
    "wiki_title": "Elisa Lam",
    "angle": "A young college student displayed erratic behavior in a hotel elevator before her body was discovered inside a locked rooftop water tank, inspiring endless internet conspiracy theories.",
    "status": "unsolved"
-  },
-  {
-   "wiki_title": "Wieliczka Salt Mine",
-   "angle": "Deep underground, ancient miners carved magnificent cathedrals from salt, but historical ledgers hint at sealed chambers containing anomalies that have never been officially explained.",
-   "status": "disputed"
   },
   {
    "wiki_title": "Axeman of New Orleans",
