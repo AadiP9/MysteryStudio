@@ -389,6 +389,21 @@
    "quality": 9.333333333333334,
    "privacy": "public",
    "url": "https://youtube.com/shorts/SCi4AzNxmMk"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": 2,
+   "title": "Framed Memories (Fiction)",
+   "topic": "Framed Memories",
+   "kind": "fiction",
+   "summary": "A woman curating her digital photo frame grows disturbed when strangers appear in her childhood slides. A closer look at an old vacation photo reveals an impossible truth waiting in the background.",
+   "ids": {
+    "youtube": "bsNernBAADU"
+   },
+   "review": false,
+   "quality": 8.333333333333334,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/bsNernBAADU"
   }
  ],
  "used_topics": [
@@ -417,14 +432,10 @@
   "The Green Light",
   "Numbered Days",
   "Clockwork Silence",
-  "The Infinite Staircase"
+  "The Infinite Staircase",
+  "Framed Memories"
  ],
- "topic_pool": [
-  {
-   "title": "Framed Memories",
-   "premise": "A woman curating her digital photo frame grows disturbed when unfamiliar strangers keep appearing in the background of her childhood vacation slides. She zooms in on an old beach photo to inspect a smiling man standing behind her parents, realizing the man's face is her own reflection aging backward."
-  }
- ],
+ "topic_pool": [],
  "comments_done": {},
  "failures": [
   {
