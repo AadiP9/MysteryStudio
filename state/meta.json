@@ -294,6 +294,17 @@
    "ids": {},
    "review": false,
    "quality": 8.666666666666666
+  },
+  {
+   "date": "2026-12-05",
+   "slot": 2,
+   "title": "The Signal Coming from Inside the Room (Fiction)",
+   "topic": "The Castaway Signal",
+   "kind": "fiction",
+   "summary": "A solitary radio technician at an isolated polar outpost picks up a repeating mathematical distress call. When he runs the triangulation array, the coordinates reveal something impossible.",
+   "ids": {},
+   "review": false,
+   "quality": 8.666666666666666
   }
  ],
  "used_topics": [
@@ -321,7 +332,8 @@
   "Piri Reis map",
   "The 11:14 Loop",
   "The Hum",
-  "Voynich manuscript"
+  "Voynich manuscript",
+  "The Castaway Signal"
  ],
  "topic_pool": [
   {
@@ -335,10 +347,6 @@
   {
    "title": "Echoes of the Estate",
    "premise": "A professional house-sitter lives in a smart mansion that logs every sound to 'optimize home comfort.' The daily report flags an unauthorized voice whispering inside the walls, but the investigation reveals the voice isn't a trespasser—it's the house predicting what the sitter will say ten minutes before she speaks."
-  },
-  {
-   "title": "The Castaway Signal",
-   "premise": "A solitary radio operator intercepts a distress call from an uninhabited polar island repeating a sequence of prime numbers. When he triangulates the signal, he discovers the transmission is coming from the internal GPS chip of his own handheld radio."
   },
   {
    "title": "The Sleepwalker's Journal",
@@ -564,6 +572,11 @@
    "ts": 1796376149,
    "stage": "publish",
    "msg": "Meta IG create container: token/permission problem: {'message': 'Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.', 'code': 190, 'type': 'OAuthException', 'error_subcode': 460, 'fbtrace_id': 'AFKD4TAHweNr_8Av__gYZPv'}. Re-run scripts/meta_setup.py."
+  },
+  {
+   "ts": 1796420528,
+   "stage": "publish",
+   "msg": "Meta IG create container: token/permission problem: {'message': 'Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.', 'code': 190, 'type': 'OAuthException', 'error_subcode': 460, 'fbtrace_id': 'A0G1MSWCN9gMcELsi-DTMJz'}. Re-run scripts/meta_setup.py."
   }
  ]
 }
