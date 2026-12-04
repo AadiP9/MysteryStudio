@@ -272,6 +272,17 @@
    "ids": {},
    "review": false,
    "quality": 8.833333333333334
+  },
+  {
+   "date": "2026-12-04",
+   "slot": 1,
+   "title": "The Town Tormented by a Sound Only 2% Can Hear",
+   "topic": "The Hum",
+   "kind": "real",
+   "summary": "In the early 1990s, residents of Taos, New Mexico, began complaining of a persistent low-frequency drone that only a fraction of the town could detect. Decades later, researchers are still debating whether the sound comes from the world around us or inside our own ears.",
+   "ids": {},
+   "review": false,
+   "quality": 8.833333333333334
   }
  ],
  "used_topics": [
@@ -297,7 +308,8 @@
   "Kryptos",
   "Subway Etiquette",
   "Piri Reis map",
-  "The 11:14 Loop"
+  "The 11:14 Loop",
+  "The Hum"
  ],
  "topic_pool": [
   {
@@ -341,11 +353,6 @@
   {
    "wiki_title": "Disappearance of the Lead Masks of Vintém Hill",
    "angle": "Two electronic technicians were found dead on a Brazilian hill wearing homemade lead masks and sunglasses, with a notebook containing bizarre, cryptic time instructions.",
-   "status": "unsolved"
-  },
-  {
-   "wiki_title": "Taos Hum",
-   "angle": "Residents of a small New Mexico town are persistently tormented by a low-frequency buzzing sound that only a small percentage of the population can hear.",
    "status": "unsolved"
   }
  ],
@@ -540,6 +547,11 @@
    "ts": 1796313872,
    "stage": "publish",
    "msg": "Meta FB reel start: token/permission problem: {'message': '(#200) Subject does not have permission to post videos on this target, due to lack of pages_manage_posts permission.', 'type': 'OAuthException', 'code': 200, 'fbtrace_id': 'AMvspRPB0yKsawLmWIWprJz'}. Re-run scripts/meta_setup.py."
+  },
+  {
+   "ts": 1796359590,
+   "stage": "publish",
+   "msg": "Meta IG create container: token/permission problem: {'message': 'Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.', 'code': 190, 'type': 'OAuthException', 'error_subcode': 460, 'fbtrace_id': 'ASpIeO9WmbSedrnfOgTAcyV'}. Re-run scripts/meta_setup.py."
   }
  ]
 }
