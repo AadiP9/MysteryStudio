@@ -455,6 +455,21 @@
    "quality": 8.666666666666666,
    "privacy": "public",
    "url": "https://youtube.com/shorts/hTu2z0KxJBk"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": 1,
+   "title": "The mysterious sleepover death of Tamla Horsford",
+   "topic": "Death of Tamla Horsford",
+   "kind": "real",
+   "summary": "A mother of five attended an overnight sleepover in Georgia and was found dead the next morning. While police ruled it an accidental fall, conflicting evidence and strange emergency calls sparked national debate.",
+   "ids": {
+    "youtube": "XqKCiZM11fA"
+   },
+   "review": false,
+   "quality": 8.166666666666666,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/XqKCiZM11fA"
   }
  ],
  "used_topics": [
@@ -492,19 +507,11 @@
   "Killing of Joseph Augustus Zarelli",
   "Wieliczka Salt Mine",
   "Disappearance of Maura Murray",
-  "Amber Room"
+  "Amber Room",
+  "Disappearance of Jim Sullivan",
+  "Death of Tamla Horsford"
  ],
  "topic_pool": [
-  {
-   "wiki_title": "Tamla Horsford",
-   "angle": "A woman attending a weekend sleepover was found dead in the backyard under baffling circumstances, with an initial ruling of accidental death heavily contested by her family.",
-   "status": "disputed"
-  },
-  {
-   "wiki_title": "Disappearance of Jim Sullivan",
-   "angle": "A struggling musician drove alone into the New Mexico desert in 1975, leaving behind his car, guitar, and wallet, just years after recording an eerie album about hitchhiking across the desert.",
-   "status": "unsolved"
-  },
   {
    "wiki_title": "Elisa Lam",
    "angle": "A young college student displayed erratic behavior in a hotel elevator before her body was discovered inside a locked rooftop water tank, inspiring endless internet conspiracy theories.",
