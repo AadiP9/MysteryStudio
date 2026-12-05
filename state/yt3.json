@@ -419,6 +419,21 @@
    "quality": 8.833333333333334,
    "privacy": "public",
    "url": "https://youtube.com/shorts/qs8CWntO4HU"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": 1,
+   "title": "The Three Rules of My Grandfather's Clock Shop (Fiction)",
+   "topic": "Synchronized Decay",
+   "kind": "fiction",
+   "summary": "An inherited clock repair shop comes with strict midnight instructions and a sealed warning. When the gears begin to drift out of sync, the shop's true countdown begins.",
+   "ids": {
+    "youtube": "cfugjYWGvLY"
+   },
+   "review": false,
+   "quality": 8.5,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/cfugjYWGvLY"
   }
  ],
  "used_topics": [
@@ -449,7 +464,8 @@
   "Clockwork Silence",
   "The Infinite Staircase",
   "Framed Memories",
-  "Retinal Persistence"
+  "Retinal Persistence",
+  "Synchronized Decay"
  ],
  "topic_pool": [
   {
@@ -475,10 +491,6 @@
   {
    "title": "The Palimpsest Portrait",
    "premise": "Restoring an anonymous 19th-century oil portrait of a stern-faced woman, I use an infrared scanner to reveal what lies beneath the upper layers of paint. The original sketch isn't an earlier draft, but a hyper-realistic, modern-day mugshot of me holding a placard with today's date."
-  },
-  {
-   "title": "Synchronized Decay",
-   "premise": "My grandfather left me his sprawling, analog clock repair shop on the condition that I wind every single timepiece in the building at precisely midnight. Tonight, as the three hundred clocks strike twelve in staggering, asynchronous chaos, I realize they aren't telling the time of day, but the exact countdown until my own pulse stops."
   },
   {
    "title": "The Monotone Choir",
