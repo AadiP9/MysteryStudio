@@ -470,6 +470,21 @@
    "quality": 8.166666666666666,
    "privacy": "public",
    "url": "https://youtube.com/shorts/XqKCiZM11fA"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": 2,
+   "title": "The Rooftop Mystery of Elisa Lam",
+   "topic": "Death of Elisa Lam",
+   "kind": "real",
+   "summary": "In 2013, Canadian tourist Elisa Lam vanished from downtown Los Angeles's Cecil Hotel after exhibiting strange behavior in an elevator. Weeks later, her body was found in a rooftop water tank.",
+   "ids": {
+    "youtube": "d97rKC1ayb0"
+   },
+   "review": false,
+   "quality": 8.5,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/d97rKC1ayb0"
   }
  ],
  "used_topics": [
@@ -509,14 +524,10 @@
   "Disappearance of Maura Murray",
   "Amber Room",
   "Disappearance of Jim Sullivan",
-  "Death of Tamla Horsford"
+  "Death of Tamla Horsford",
+  "Death of Elisa Lam"
  ],
  "topic_pool": [
-  {
-   "wiki_title": "Elisa Lam",
-   "angle": "A young college student displayed erratic behavior in a hotel elevator before her body was discovered inside a locked rooftop water tank, inspiring endless internet conspiracy theories.",
-   "status": "unsolved"
-  },
   {
    "wiki_title": "Axeman of New Orleans",
    "angle": "Wait, this was used? Let's use the Disappearance of Agatha Christie instead.",
