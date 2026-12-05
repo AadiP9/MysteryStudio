@@ -305,6 +305,17 @@
    "ids": {},
    "review": false,
    "quality": 8.666666666666666
+  },
+  {
+   "date": "2026-12-05",
+   "slot": 1,
+   "title": "The House That Logged Her Future (Fiction)",
+   "topic": "Echoes of the Estate",
+   "kind": "fiction",
+   "summary": "A professional house-sitter discovers that an isolated smart mansion is logging unexplained voices in the walls. When she investigates the live audio transcript, she discovers the terrifying nature of the home's predictive system.",
+   "ids": {},
+   "review": false,
+   "quality": 8.333333333333334
   }
  ],
  "used_topics": [
@@ -333,7 +344,8 @@
   "The 11:14 Loop",
   "The Hum",
   "Voynich manuscript",
-  "The Castaway Signal"
+  "The Castaway Signal",
+  "Echoes of the Estate"
  ],
  "topic_pool": [
   {
@@ -343,10 +355,6 @@
   {
    "title": "The Inkless Ledger",
    "premise": "An archivist cataloging municipal tax records from 1850 finds a blank ledger that suddenly grows dark ink lines whenever she places her bare palm on the page. The ledger begins accurately recording her own future financial transactions down to the exact minute."
-  },
-  {
-   "title": "Echoes of the Estate",
-   "premise": "A professional house-sitter lives in a smart mansion that logs every sound to 'optimize home comfort.' The daily report flags an unauthorized voice whispering inside the walls, but the investigation reveals the voice isn't a trespasser—it's the house predicting what the sitter will say ten minutes before she speaks."
   },
   {
    "title": "The Sleepwalker's Journal",
@@ -577,6 +585,11 @@
    "ts": 1796420528,
    "stage": "publish",
    "msg": "Meta IG create container: token/permission problem: {'message': 'Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.', 'code': 190, 'type': 'OAuthException', 'error_subcode': 460, 'fbtrace_id': 'A0G1MSWCN9gMcELsi-DTMJz'}. Re-run scripts/meta_setup.py."
+  },
+  {
+   "ts": 1796473892,
+   "stage": "publish",
+   "msg": "Meta IG create container: token/permission problem: {'message': 'Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.', 'code': 190, 'type': 'OAuthException', 'error_subcode': 460, 'fbtrace_id': 'A87vnDGbZg781miQllZ9t-A'}. Re-run scripts/meta_setup.py."
   }
  ]
 }
