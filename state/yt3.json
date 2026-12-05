@@ -434,6 +434,21 @@
    "quality": 8.5,
    "privacy": "public",
    "url": "https://youtube.com/shorts/cfugjYWGvLY"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": 2,
+   "title": "The valley recording that whispered apologies (Fiction)",
+   "topic": "The Monotone Choir",
+   "kind": "fiction",
+   "summary": "A field recordist captures ambient nature sounds in an abandoned valley for a meditation app. But boosting the low-end frequencies uncovers an impossible, chilling choir hidden inside the grass.",
+   "ids": {
+    "youtube": "cvO--EBZvsc"
+   },
+   "review": false,
+   "quality": 9.333333333333334,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/cvO--EBZvsc"
   }
  ],
  "used_topics": [
@@ -465,7 +480,8 @@
   "The Infinite Staircase",
   "Framed Memories",
   "Retinal Persistence",
-  "Synchronized Decay"
+  "Synchronized Decay",
+  "The Monotone Choir"
  ],
  "topic_pool": [
   {
@@ -491,14 +507,6 @@
   {
    "title": "The Palimpsest Portrait",
    "premise": "Restoring an anonymous 19th-century oil portrait of a stern-faced woman, I use an infrared scanner to reveal what lies beneath the upper layers of paint. The original sketch isn't an earlier draft, but a hyper-realistic, modern-day mugshot of me holding a placard with today's date."
-  },
-  {
-   "title": "The Monotone Choir",
-   "premise": "I record ambient noise for meditation apps, capturing the serene sounds of an abandoned rural valley at dawn. When I amplify the low-end frequencies in my studio, the gentle rustle of wind through the grass resolves into a massive, overlapping choir whispering apologies for what I am about to do."
-  },
-  {
-   "title": "Obsessive Symmetry",
-   "premise": "Every morning, I arrange the fifty porcelain teacups in my antique cabinet into flawless geometric grids based on their color gradients. Today, I return from work to find every cup rearranged into a single, jagged line pointing directly toward my bedroom door—arranged by someone who knew I'd forgotten to lock it."
   },
   {
    "title": "The Blank Photograph",
@@ -677,6 +685,11 @@
    "ts": 1796162032,
    "stage": "quality",
    "msg": "black frames 19.3-26.4s"
+  },
+  {
+   "ts": 1796506247,
+   "stage": "quality",
+   "msg": "Script for 'Obsessive Symmetry' failed quality gate after 3 revisions. Last problems: [\"Spatial contradiction between Scene 6 ('leading from the dining room, down the hallway, and straight into my bedroom') and Scene 8 ('while cup fifty ended out in the hallway').\", \"Flawed spatial deduction in Scene 9: If the intruder placed cup #1 by the pillow and backed out toward the hallway/front door, they "
   }
  ]
 }
