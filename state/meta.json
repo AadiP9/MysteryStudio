@@ -316,6 +316,17 @@
    "ids": {},
    "review": false,
    "quality": 8.333333333333334
+  },
+  {
+   "date": "2026-12-06",
+   "slot": 2,
+   "title": "The 200-Year Mystery of Oak Island's Money Pit",
+   "topic": "Oak Island mystery",
+   "kind": "real",
+   "summary": "For more than two centuries, treasure hunters have poured fortunes into a mysterious waterlogged pit on Oak Island, Nova Scotia. Despite uncovered platforms, ancient parchment, and sophisticated flood traps, its secrets remain buried.",
+   "ids": {},
+   "review": false,
+   "quality": 8.5
   }
  ],
  "used_topics": [
@@ -345,7 +356,8 @@
   "The Hum",
   "Voynich manuscript",
   "The Castaway Signal",
-  "Echoes of the Estate"
+  "Echoes of the Estate",
+  "Oak Island mystery"
  ],
  "topic_pool": [
   {
@@ -367,11 +379,6 @@
   {
    "title": "The Last Broadcast",
    "premise": "A podcaster obsessed with dead-air pirate radio stations tracks down a signal that plays only the sound of heavy breathing. He broadcasts it live, only to realize the breathing isn't coming from the tape—it's filling his soundproof booth from the ventilation shaft."
-  },
-  {
-   "wiki_title": "Oak Island mystery",
-   "angle": "For over two centuries, treasure hunters have excavated a water-logged pit in Nova Scotia filled with complex booby traps, yet the ultimate prize remains hidden.",
-   "status": "unsolved"
   },
   {
    "wiki_title": "Disappearance of the Lead Masks of Vintém Hill",
@@ -590,6 +597,11 @@
    "ts": 1796473892,
    "stage": "publish",
    "msg": "Meta IG create container: token/permission problem: {'message': 'Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.', 'code': 190, 'type': 'OAuthException', 'error_subcode': 460, 'fbtrace_id': 'A87vnDGbZg781miQllZ9t-A'}. Re-run scripts/meta_setup.py."
+  },
+  {
+   "ts": 1796506271,
+   "stage": "publish",
+   "msg": "Meta IG create container: token/permission problem: {'message': 'Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.', 'code': 190, 'type': 'OAuthException', 'error_subcode': 460, 'fbtrace_id': 'AagxR1K_TsHBINM1mY4JpCq'}. Re-run scripts/meta_setup.py."
   }
  ]
 }
