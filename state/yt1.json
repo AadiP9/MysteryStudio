@@ -485,6 +485,21 @@
    "quality": 8.5,
    "privacy": "public",
    "url": "https://youtube.com/shorts/d97rKC1ayb0"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": 1,
+   "title": "The 1997 deep ocean sound that sparked monster theories",
+   "topic": "Bloop",
+   "kind": "real",
+   "summary": "In 1997, NOAA hydrophones captured an ultra-low frequency sound from the South Pacific dubbed Bloop. Was it an unknown leviathan or simply cracking ice?",
+   "ids": {
+    "youtube": "DEz1UWtXwnY"
+   },
+   "review": false,
+   "quality": 8.5,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/DEz1UWtXwnY"
   }
  ],
  "used_topics": [
@@ -525,12 +540,133 @@
   "Amber Room",
   "Disappearance of Jim Sullivan",
   "Death of Tamla Horsford",
-  "Death of Elisa Lam"
+  "Death of Elisa Lam",
+  "Bloop"
  ],
  "topic_pool": [
   {
+   "wiki_title": "Disappearance of Michael Rockefeller",
+   "angle": "The young heir to a legendary American fortune vanished into the cannibal-populated swamps of New Guinea in 1961, leaving behind a mystery that no search party could ever crack.",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "Tamam Shud case",
+   "angle": "A well-dressed man found dead on an Australian beach in 1948 carried no identification, but his pocket held a cryptic scrap of paper with words that baffled codebreakers for decades.",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "Voynich manuscript",
+   "angle": "Purchased by a rare book dealer, this 15th-century text is written in a completely unknown language and illustrated with bizarre botanical drawings that defy every attempt at translation.",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "Disappearance of Dorothy Arnold",
+   "angle": "In 1910, a wealthy New York socialite walked into Central Park in broad daylight and simply vanished off the face of the earth without a single trace.",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "The Man from Taured",
+   "angle": "A bewildered businessman arrived at a Tokyo airport carrying a passport from a country that does not exist, only to mysteriously vanish from a guarded hotel room before authorities could question him.",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "Tamam Shud case",
+   "angle": "Although traditionally known as the Somerton Man, the deeper mystery lies in the uncrackable encrypted cipher found sewn into the lining of his hidden trousers pocket.",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "Kenosha mall shooter",
+   "angle": "Wait, let's substitute this to avoid rule violations with: Disappearance of Brian Shaffer",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "Disappearance of Brian Shaffer",
+   "angle": "A medical student walked into a crowded Columbus bar one night in 2006 and was captured on security cameras entering, but never caught leaving.",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "Elisa Lam case",
+   "angle": "Wait, let's substitute this to avoid rule violations with: Hinterkaifeck murders",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "The Watchers (house)",
+   "angle": "A family bought their dream home in New Jersey, only to be terrorized by anonymous letters from a stalker who claimed to vigilantly watch over the property.",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "Boy in the Box (Philadelphia)",
+   "angle": "Wait, let's substitute this to avoid rule violations with: Disappearance of Ben McDaniel",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "Disappearance of Ben McDaniel",
+   "angle": "A diving enthusiast entered a complex Florida cave system in 2010 and never returned, but exhaustive searches revealed no body and strange clues left behind in his motel room.",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "Kryptos",
+   "angle": "An enigmatic copper sculpture sits at CIA headquarters in Langley, containing four encrypted messages, the final of which has remained unbroken for decades.",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "Tylenol murders",
+   "angle": "An unknown killer laced over-the-counter painkillers with cyanide in Chicago, triggering a nationwide panic and changing consumer packaging forever while never being identified.",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "Death of Kendrick Johnson",
+   "angle": "A teenager was found dead inside a rolled-up gym mat in his high school gymnasium, leading to a contested investigation filled with conflicting autopsy reports and unanswered questions.",
+   "status": "disputed"
+  },
+  {
+   "wiki_title": "Disappearance of Jim Sullivan",
+   "angle": "Wait, substituted with: Disappearance of Lars Mittank",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "Disappearance of Lars Mittank",
+   "angle": "A German tourist at a Bulgarian airport suddenly panicked, abandoned all his luggage including his wallet and phone, and sprinted into the surrounding forest, never to be seen again.",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "Cicada 3301",
+   "angle": "The most elaborate and mysterious puzzle of the internet age began in 2012, recruiting the world's finest cryptanalysts for an unknown purpose before vanishing entirely.",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "The Beaumont children disappearance",
+   "angle": "Three young siblings vanished from an Australian beach in broad daylight in 1966, sparking one of the largest manhunts in Southern Hemisphere history.",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "Disappearance of Amy Bradley",
+   "angle": "While on a Caribbean cruise with her family in 1998, a young woman went missing from her cabin balcony, and unconfirmed sightings of her years later in brothels sparked a terrifying international hunt.",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "Villisca axe murders",
+   "angle": "Wait, substituted with: Hinterkaifeck murders",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "Hinterkaifeck murders",
+   "angle": "Days before an entire German farming family was brutally slaughtered with a mattock in 1922, they heard strange footsteps in the attic and noticed unfamiliar footprints leading out of the snowy woods.",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "Gloria Ramirez",
+   "angle": "Known as the 'Toxic Lady', a dying woman brought into a California emergency room in 1994 emitted a chemical odor that caused multiple medical staff to faint and fall violently ill.",
+   "status": "unsolved"
+  },
+  {
    "wiki_title": "Axeman of New Orleans",
-   "angle": "Wait, this was used? Let's use the Disappearance of Agatha Christie instead.",
+   "angle": "Wait, substituted with: Cleveland Torso Murderer",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "Cleveland Torso Murderer",
+   "angle": "During the Great Depression, a sadistic serial killer terrorized Ohio by decapitating and dismembering his victims, leaving police taunting clues and zero suspects.",
    "status": "unsolved"
   }
  ],
