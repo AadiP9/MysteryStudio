@@ -327,6 +327,17 @@
    "ids": {},
    "review": false,
    "quality": 8.5
+  },
+  {
+   "date": "2026-12-06",
+   "slot": 1,
+   "title": "The Unsolved Lead Masks Mystery of Vintém Hill",
+   "topic": "Lead masks case",
+   "kind": "real",
+   "summary": "In 1966, two technicians were found dead on a Brazilian hilltop wearing formal suits and homemade lead masks. Beside them lay cryptic instructions detailing capsules, protected metals, and a mysterious signal. Decades later, investigators still cannot explain what happened.",
+   "ids": {},
+   "review": false,
+   "quality": 8.833333333333334
   }
  ],
  "used_topics": [
@@ -357,7 +368,8 @@
   "Voynich manuscript",
   "The Castaway Signal",
   "Echoes of the Estate",
-  "Oak Island mystery"
+  "Oak Island mystery",
+  "Lead masks case"
  ],
  "topic_pool": [
   {
@@ -379,11 +391,6 @@
   {
    "title": "The Last Broadcast",
    "premise": "A podcaster obsessed with dead-air pirate radio stations tracks down a signal that plays only the sound of heavy breathing. He broadcasts it live, only to realize the breathing isn't coming from the tape—it's filling his soundproof booth from the ventilation shaft."
-  },
-  {
-   "wiki_title": "Disappearance of the Lead Masks of Vintém Hill",
-   "angle": "Two electronic technicians were found dead on a Brazilian hill wearing homemade lead masks and sunglasses, with a notebook containing bizarre, cryptic time instructions.",
-   "status": "unsolved"
   }
  ],
  "comments_done": {},
@@ -602,6 +609,11 @@
    "ts": 1796506271,
    "stage": "publish",
    "msg": "Meta IG create container: token/permission problem: {'message': 'Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.', 'code': 190, 'type': 'OAuthException', 'error_subcode': 460, 'fbtrace_id': 'AagxR1K_TsHBINM1mY4JpCq'}. Re-run scripts/meta_setup.py."
+  },
+  {
+   "ts": 1796560270,
+   "stage": "publish",
+   "msg": "Meta IG create container: token/permission problem: {'message': 'Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.', 'code': 190, 'type': 'OAuthException', 'error_subcode': 460, 'fbtrace_id': 'ATiVSHenc6qlq2-8jU5fv0W'}. Re-run scripts/meta_setup.py."
   }
  ]
 }
