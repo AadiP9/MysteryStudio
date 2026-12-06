@@ -464,6 +464,21 @@
    "quality": 8.666666666666666,
    "privacy": "public",
    "url": "https://youtube.com/shorts/g_NqWIr4Y6s"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": 2,
+   "title": "The margins of my grandmother's dictionary predicted tonight (Fiction)",
+   "topic": "The Infinite Margin",
+   "kind": "fiction",
+   "summary": "A meticulous archivist spends three years cataloging the handwritten notes inside an inherited 1954 dictionary. What looks like an old cipher slowly reveals an impossible timeline.",
+   "ids": {
+    "youtube": "psW57tC-j3w"
+   },
+   "review": false,
+   "quality": 9.166666666666666,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/psW57tC-j3w"
   }
  ],
  "used_topics": [
@@ -497,13 +512,10 @@
   "Retinal Persistence",
   "Synchronized Decay",
   "The Monotone Choir",
-  "The Blank Photograph"
+  "The Blank Photograph",
+  "The Infinite Margin"
  ],
  "topic_pool": [
-  {
-   "title": "The Infinite Margin",
-   "premise": "I’ve spent three years meticulously cataloging every stray margin note in my grandmother's massive dictionary, convinced they are a secret cipher. When I finally decode the final sequence, I realize the notes aren't written by her hand at all—they are chronologically dated entries detailing what I am going to write next, right down to this exact sentence."
-  },
   {
    "title": "Subtle Frequencies",
    "premise": "Working the night shift at a sleep laboratory, I monitor a patient whose brain waves flatline precisely at 3:14 AM every night, yet she continues to speak clearly. Tonight, as her voice describes the exact layout of my locked control room, I check the security feeds and realize the bed in her isolation ward has been completely empty for a week."
