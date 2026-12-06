@@ -500,6 +500,21 @@
    "quality": 8.5,
    "privacy": "public",
    "url": "https://youtube.com/shorts/DEz1UWtXwnY"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": 2,
+   "title": "The Cruise Ship Balcony Mystery of Amy Bradley",
+   "topic": "Disappearance of Amy Lynn Bradley",
+   "kind": "real",
+   "summary": "In 1998, 23-year-old Amy Bradley vanished from her cabin balcony aboard a Caribbean cruise ship. Decades later, unverified sightings across the islands continue to haunt investigators.",
+   "ids": {
+    "youtube": "jGY19V_lXzg"
+   },
+   "review": false,
+   "quality": 8.333333333333334,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/jGY19V_lXzg"
   }
  ],
  "used_topics": [
@@ -541,7 +556,8 @@
   "Disappearance of Jim Sullivan",
   "Death of Tamla Horsford",
   "Death of Elisa Lam",
-  "Bloop"
+  "Bloop",
+  "Disappearance of Amy Lynn Bradley"
  ],
  "topic_pool": [
   {
@@ -567,11 +583,6 @@
   {
    "wiki_title": "The Man from Taured",
    "angle": "A bewildered businessman arrived at a Tokyo airport carrying a passport from a country that does not exist, only to mysteriously vanish from a guarded hotel room before authorities could question him.",
-   "status": "unsolved"
-  },
-  {
-   "wiki_title": "Tamam Shud case",
-   "angle": "Although traditionally known as the Somerton Man, the deeper mystery lies in the uncrackable encrypted cipher found sewn into the lining of his hidden trousers pocket.",
    "status": "unsolved"
   },
   {
@@ -637,11 +648,6 @@
   {
    "wiki_title": "The Beaumont children disappearance",
    "angle": "Three young siblings vanished from an Australian beach in broad daylight in 1966, sparking one of the largest manhunts in Southern Hemisphere history.",
-   "status": "unsolved"
-  },
-  {
-   "wiki_title": "Disappearance of Amy Bradley",
-   "angle": "While on a Caribbean cruise with her family in 1998, a young woman went missing from her cabin balcony, and unconfirmed sightings of her years later in brothels sparked a terrifying international hunt.",
    "status": "unsolved"
   },
   {
