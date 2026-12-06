@@ -29,6 +29,38 @@ def _missing_creds(cfg, channel: str) -> list[str]:
     return [n for n in names if not os.getenv(n)]
 
 
+def _meta_token_dead(cfg, channel: str, state) -> bool:
+    """True (after one alert email per day) when Meta rejects the page token, so we skip cleanly
+    instead of burning Gemini quota and failing the job every run."""
+    import os
+    import requests
+    if cfg["channels"][channel]["platform"] != "meta":
+        return False
+    try:
+        r = requests.get(f"https://graph.facebook.com/{cfg['publishing']['meta_graph_version']}/me",
+                         params={"access_token": os.environ["META_PAGE_TOKEN"]}, timeout=30).json()
+    except Exception as e:                      # network blip: do not treat as a dead token
+        log.warning("Meta token preflight inconclusive: %s", str(e)[:120])
+        return False
+    err = r.get("error") or {}
+    if err.get("code") not in (190, 102):
+        return False
+    today = dt.date.today().isoformat()
+    log.warning("%s skipped: Meta token is invalid (%s). Re-run scripts/meta_setup.py and update META_PAGE_TOKEN.",
+                channel, err.get("message", "")[:120])
+    if state.data.get("token_alert_day") != today:
+        state.data["token_alert_day"] = today
+        state.save()
+        notify.send_email("[MysteryStudio] Meta token expired - action needed",
+                          "Meta rejected META_PAGE_TOKEN (password change / app removed / session reset).\n"
+                          "Instagram and Facebook runs are paused until you fix it (you get this email once a day):\n"
+                          "1. python scripts/meta_setup.py APP_ID APP_SECRET \"SHORT_LIVED_TOKEN\" \"Page name\"\n"
+                          "2. Update the META_PAGE_TOKEN (and META_PAGE_ID / META_IG_USER_ID if the app changed) "
+                          "repository secrets.\n3. Run the check-credentials workflow.\n"
+                          f"Meta said: {err.get('message', '')}\nRun: {notify.run_url()}")
+    return True
+
+
 def cmd_run(args) -> int:
     # heavy imports live here so the light 'comments' / 'report' jobs install and start fast
     from . import pipeline, scriptgen
@@ -46,6 +78,8 @@ def cmd_run(args) -> int:
     if missing and not args.dry_run:
         log.warning("%s skipped: secrets not set yet (%s). Add them in GitHub to switch this channel on.",
                     args.channel, ", ".join(missing))
+        return 0
+    if not args.dry_run and _meta_token_dead(cfg, args.channel, state):
         return 0
     review_n = ch.get("review_first_n", cfg["review"]["first_n_videos"])
     review = state.count_published() < review_n
@@ -145,6 +179,8 @@ def cmd_comments(args) -> int:
         log.warning("%s comments skipped: secrets not set yet (%s)", args.channel, ", ".join(missing))
         return 0
     state = State(args.channel)
+    if _meta_token_dead(cfg, args.channel, state):
+        return 0
     llm = LLM(cfg)
     try:
         stats = (comments_mod.run_youtube(cfg, llm, state, ch["secret_prefix"]) if ch["platform"] == "youtube"
