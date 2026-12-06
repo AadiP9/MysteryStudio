@@ -449,6 +449,21 @@
    "quality": 9.333333333333334,
    "privacy": "public",
    "url": "https://youtube.com/shorts/cvO--EBZvsc"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": 1,
+   "title": "The Polaroid on My Porch (Fiction)",
+   "topic": "The Blank Photograph",
+   "kind": "fiction",
+   "summary": "Testing a mysterious vintage camera left on the porch reveals a series of increasingly intimate snapshots taken from the ceiling.",
+   "ids": {
+    "youtube": "g_NqWIr4Y6s"
+   },
+   "review": false,
+   "quality": 8.666666666666666,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/g_NqWIr4Y6s"
   }
  ],
  "used_topics": [
@@ -481,7 +496,8 @@
   "Framed Memories",
   "Retinal Persistence",
   "Synchronized Decay",
-  "The Monotone Choir"
+  "The Monotone Choir",
+  "The Blank Photograph"
  ],
  "topic_pool": [
   {
@@ -507,10 +523,6 @@
   {
    "title": "The Palimpsest Portrait",
    "premise": "Restoring an anonymous 19th-century oil portrait of a stern-faced woman, I use an infrared scanner to reveal what lies beneath the upper layers of paint. The original sketch isn't an earlier draft, but a hyper-realistic, modern-day mugshot of me holding a placard with today's date."
-  },
-  {
-   "title": "The Blank Photograph",
-   "premise": "Using a vintage Polaroid camera left on my porch, I take daily snapshots of my empty hallway to test its exposure in the dim light. The film develops instantly, but instead of the hallway, each photo shows a progressively closer angle of my sleeping face, taken from a vantage point floating near the ceiling."
   },
   {
    "title": "Unwoven Tapestry",
