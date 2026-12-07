@@ -479,6 +479,21 @@
    "quality": 9.166666666666666,
    "privacy": "public",
    "url": "https://youtube.com/shorts/psW57tC-j3w"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": 1,
+   "title": "The neighbor upstairs who never stopped pacing (Fiction)",
+   "topic": "The Absent Tenant",
+   "kind": "fiction",
+   "summary": "A tenant leaves polite notes for a noisy upstairs neighbor, only to discover a chilling truth from the building manager. A short psychological mystery about things that go bump in the night.",
+   "ids": {
+    "youtube": "olfI2bHz2hs"
+   },
+   "review": false,
+   "quality": 9.166666666666666,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/olfI2bHz2hs"
   }
  ],
  "used_topics": [
@@ -513,7 +528,8 @@
   "Synchronized Decay",
   "The Monotone Choir",
   "The Blank Photograph",
-  "The Infinite Margin"
+  "The Infinite Margin",
+  "The Absent Tenant"
  ],
  "topic_pool": [
   {
@@ -539,14 +555,6 @@
   {
    "title": "Unwoven Tapestry",
    "premise": "Spending my weekends restoring a massive, centuries-old tapestry depicting a peaceful pastoral village, I notice a single black thread weaving wildly out of pattern. When I gently pull the loose thread to straighten it, a distant scream echoes through my apartment, and a real window in the depicted village shatters."
-  },
-  {
-   "title": "The Absent Tenant",
-   "premise": "For six months, I've been leaving polite sticky notes on the door of my reclusive neighbor, urging him to quiet his loud, rhythmic pacing overhead. Today, the building manager hands me my mail and casually mentions that unit has been vacant and sealed by the bank since long before I moved into the building."
-  },
-  {
-   "title": "Cataloging the Void",
-   "premise": "As a curator for a digital museum of forgotten internet phenomena, I spend my days cataloging lost blogs from the early 2000s. Tonight, I stumble upon a personal diary detailing my exact thoughts, typed out in real-time by an author whose last post was made ten minutes before I was born."
   },
   {
    "title": "The Translated Room",
@@ -714,6 +722,11 @@
    "ts": 1796506247,
    "stage": "quality",
    "msg": "Script for 'Obsessive Symmetry' failed quality gate after 3 revisions. Last problems: [\"Spatial contradiction between Scene 6 ('leading from the dining room, down the hallway, and straight into my bedroom') and Scene 8 ('while cup fifty ended out in the hallway').\", \"Flawed spatial deduction in Scene 9: If the intruder placed cup #1 by the pillow and backed out toward the hallway/front door, they "
+  },
+  {
+   "ts": 1796652302,
+   "stage": "quality",
+   "msg": "black frames 45.2-46.0s; black frames 47.5-48.6s"
   }
  ]
 }
