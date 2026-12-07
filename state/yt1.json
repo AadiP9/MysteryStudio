@@ -515,6 +515,21 @@
    "quality": 8.333333333333334,
    "privacy": "public",
    "url": "https://youtube.com/shorts/jGY19V_lXzg"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": 1,
+   "title": "Three children walked onto an Australian beach in 1966. Then they vanished.",
+   "topic": "Disappearance of the Beaumont children",
+   "kind": "real",
+   "summary": "Three young siblings vanished from an Australian beach in broad daylight in 1966. More than fifty years later, the disappearance of the Beaumont children remains one of the country's most haunting unsolved mysteries.",
+   "ids": {
+    "youtube": "RnmNI_llH3o"
+   },
+   "review": false,
+   "quality": 8.333333333333334,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/RnmNI_llH3o"
   }
  ],
  "used_topics": [
@@ -557,17 +572,13 @@
   "Death of Tamla Horsford",
   "Death of Elisa Lam",
   "Bloop",
-  "Disappearance of Amy Lynn Bradley"
+  "Disappearance of Amy Lynn Bradley",
+  "Disappearance of the Beaumont children"
  ],
  "topic_pool": [
   {
    "wiki_title": "Disappearance of Michael Rockefeller",
    "angle": "The young heir to a legendary American fortune vanished into the cannibal-populated swamps of New Guinea in 1961, leaving behind a mystery that no search party could ever crack.",
-   "status": "unsolved"
-  },
-  {
-   "wiki_title": "Tamam Shud case",
-   "angle": "A well-dressed man found dead on an Australian beach in 1948 carried no identification, but his pocket held a cryptic scrap of paper with words that baffled codebreakers for decades.",
    "status": "unsolved"
   },
   {
@@ -606,11 +617,6 @@
    "status": "unsolved"
   },
   {
-   "wiki_title": "Boy in the Box (Philadelphia)",
-   "angle": "Wait, let's substitute this to avoid rule violations with: Disappearance of Ben McDaniel",
-   "status": "unsolved"
-  },
-  {
    "wiki_title": "Disappearance of Ben McDaniel",
    "angle": "A diving enthusiast entered a complex Florida cave system in 2010 and never returned, but exhaustive searches revealed no body and strange clues left behind in his motel room.",
    "status": "unsolved"
@@ -646,11 +652,6 @@
    "status": "unsolved"
   },
   {
-   "wiki_title": "The Beaumont children disappearance",
-   "angle": "Three young siblings vanished from an Australian beach in broad daylight in 1966, sparking one of the largest manhunts in Southern Hemisphere history.",
-   "status": "unsolved"
-  },
-  {
    "wiki_title": "Villisca axe murders",
    "angle": "Wait, substituted with: Hinterkaifeck murders",
    "status": "unsolved"
@@ -663,11 +664,6 @@
   {
    "wiki_title": "Gloria Ramirez",
    "angle": "Known as the 'Toxic Lady', a dying woman brought into a California emergency room in 1994 emitted a chemical odor that caused multiple medical staff to faint and fall violently ill.",
-   "status": "unsolved"
-  },
-  {
-   "wiki_title": "Axeman of New Orleans",
-   "angle": "Wait, substituted with: Cleveland Torso Murderer",
    "status": "unsolved"
   },
   {
