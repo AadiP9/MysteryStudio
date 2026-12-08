@@ -530,6 +530,21 @@
    "quality": 8.333333333333334,
    "privacy": "public",
    "url": "https://youtube.com/shorts/RnmNI_llH3o"
+  },
+  {
+   "date": "2026-12-08",
+   "slot": 2,
+   "title": "The internet puzzle that vanished into thin air",
+   "topic": "Cicada 3301",
+   "kind": "real",
+   "summary": "Discover the story of Cicada 3301, the internet's most complex cryptographic puzzle that recruited top minds before disappearing.",
+   "ids": {
+    "youtube": "8WUF2jK05QY"
+   },
+   "review": false,
+   "quality": 8.5,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/8WUF2jK05QY"
   }
  ],
  "used_topics": [
@@ -573,7 +588,8 @@
   "Death of Elisa Lam",
   "Bloop",
   "Disappearance of Amy Lynn Bradley",
-  "Disappearance of the Beaumont children"
+  "Disappearance of the Beaumont children",
+  "Cicada 3301"
  ],
  "topic_pool": [
   {
@@ -647,18 +663,8 @@
    "status": "unsolved"
   },
   {
-   "wiki_title": "Cicada 3301",
-   "angle": "The most elaborate and mysterious puzzle of the internet age began in 2012, recruiting the world's finest cryptanalysts for an unknown purpose before vanishing entirely.",
-   "status": "unsolved"
-  },
-  {
    "wiki_title": "Villisca axe murders",
    "angle": "Wait, substituted with: Hinterkaifeck murders",
-   "status": "unsolved"
-  },
-  {
-   "wiki_title": "Hinterkaifeck murders",
-   "angle": "Days before an entire German farming family was brutally slaughtered with a mattock in 1922, they heard strange footsteps in the attic and noticed unfamiliar footprints leading out of the snowy woods.",
    "status": "unsolved"
   },
   {
