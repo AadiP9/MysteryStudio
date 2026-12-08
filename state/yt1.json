@@ -545,6 +545,21 @@
    "quality": 8.5,
    "privacy": "public",
    "url": "https://youtube.com/shorts/8WUF2jK05QY"
+  },
+  {
+   "date": "2026-12-08",
+   "slot": 1,
+   "title": "The Vanishing of Michael Rockefeller",
+   "topic": "Michael Rockefeller",
+   "kind": "real",
+   "summary": "In 1961, Michael Rockefeller vanished after his boat capsized off the coast of New Guinea. Though official records suggest he drowned, hidden reports from local missionaries tell a vastly different story.",
+   "ids": {
+    "youtube": "EbyeJFrHGfg"
+   },
+   "review": false,
+   "quality": 8.5,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/EbyeJFrHGfg"
   }
  ],
  "used_topics": [
@@ -589,14 +604,10 @@
   "Bloop",
   "Disappearance of Amy Lynn Bradley",
   "Disappearance of the Beaumont children",
-  "Cicada 3301"
+  "Cicada 3301",
+  "Michael Rockefeller"
  ],
  "topic_pool": [
-  {
-   "wiki_title": "Disappearance of Michael Rockefeller",
-   "angle": "The young heir to a legendary American fortune vanished into the cannibal-populated swamps of New Guinea in 1961, leaving behind a mystery that no search party could ever crack.",
-   "status": "unsolved"
-  },
   {
    "wiki_title": "Voynich manuscript",
    "angle": "Purchased by a rare book dealer, this 15th-century text is written in a completely unknown language and illustrated with bizarre botanical drawings that defy every attempt at translation.",
