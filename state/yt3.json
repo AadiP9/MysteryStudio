@@ -494,6 +494,21 @@
    "quality": 9.166666666666666,
    "privacy": "public",
    "url": "https://youtube.com/shorts/olfI2bHz2hs"
+  },
+  {
+   "date": "2026-12-08",
+   "slot": 2,
+   "title": "Her brain flatlines at 3:14 AM. Then she describes my locked (Fiction)",
+   "topic": "Subtle Frequencies",
+   "kind": "fiction",
+   "summary": "Working the night shift at a sleep laboratory, a technician monitors a patient whose brain waves flatline every night at 3:14 AM. But tonight, a chilling discovery turns a routine shift into a nightmare.",
+   "ids": {
+    "youtube": "T8R6bgd1fMI"
+   },
+   "review": false,
+   "quality": 8.666666666666666,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/T8R6bgd1fMI"
   }
  ],
  "used_topics": [
@@ -529,13 +544,10 @@
   "The Monotone Choir",
   "The Blank Photograph",
   "The Infinite Margin",
-  "The Absent Tenant"
+  "The Absent Tenant",
+  "Subtle Frequencies"
  ],
  "topic_pool": [
-  {
-   "title": "Subtle Frequencies",
-   "premise": "Working the night shift at a sleep laboratory, I monitor a patient whose brain waves flatline precisely at 3:14 AM every night, yet she continues to speak clearly. Tonight, as her voice describes the exact layout of my locked control room, I check the security feeds and realize the bed in her isolation ward has been completely empty for a week."
-  },
   {
    "title": "The Corrected Ledger",
    "premise": "As the new archivist for a remote lighthouse village, I take pride in correcting historical errors in the century-old weather logs. But when I cross-reference today's storm data with yesterday's finalized entries, I find every single historical record is retroactively erasing my own name from the town's founding census."
