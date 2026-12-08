@@ -509,6 +509,21 @@
    "quality": 8.666666666666666,
    "privacy": "public",
    "url": "https://youtube.com/shorts/T8R6bgd1fMI"
+  },
+  {
+   "date": "2026-12-08",
+   "slot": 1,
+   "title": "The Palimpsest Portrait (Fiction)",
+   "topic": "The Palimpsest Portrait",
+   "kind": "fiction",
+   "summary": "While restoring an anonymous 19th-century portrait, an art conservator uses an infrared scanner to reveal what lies beneath the paint. What appears on the monitor redefines the limits of time and art.",
+   "ids": {
+    "youtube": "je__YGrbJk4"
+   },
+   "review": false,
+   "quality": 8.833333333333334,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/je__YGrbJk4"
   }
  ],
  "used_topics": [
@@ -545,7 +560,8 @@
   "The Blank Photograph",
   "The Infinite Margin",
   "The Absent Tenant",
-  "Subtle Frequencies"
+  "Subtle Frequencies",
+  "The Palimpsest Portrait"
  ],
  "topic_pool": [
   {
@@ -559,10 +575,6 @@
   {
    "title": "Echoes of Etiquette",
    "premise": "Living alone in an acoustic echo-chamber apartment, I've grown deeply accustomed to the three-second delay with which my voice bounces back to me from the distant walls. The dread sets in tonight when I clear my throat in the kitchen, and a completely different voice answers me back with a four-second delay."
-  },
-  {
-   "title": "The Palimpsest Portrait",
-   "premise": "Restoring an anonymous 19th-century oil portrait of a stern-faced woman, I use an infrared scanner to reveal what lies beneath the upper layers of paint. The original sketch isn't an earlier draft, but a hyper-realistic, modern-day mugshot of me holding a placard with today's date."
   },
   {
    "title": "Unwoven Tapestry",
