@@ -560,6 +560,21 @@
    "quality": 8.5,
    "privacy": "public",
    "url": "https://youtube.com/shorts/EbyeJFrHGfg"
+  },
+  {
+   "date": "2026-12-09",
+   "slot": 2,
+   "title": "The Medical Student Who Never Left the Bar",
+   "topic": "Disappearance of Brian Shaffer",
+   "kind": "real",
+   "summary": "In April 2006, Ohio State medical student Brian Shaffer walked into a crowded second-floor bar and was captured on camera. Despite an exhaustive police review of security footage, he was never seen walking out.",
+   "ids": {
+    "youtube": "UpAqFq811yk"
+   },
+   "review": false,
+   "quality": 9.0,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/UpAqFq811yk"
   }
  ],
  "used_topics": [
@@ -605,7 +620,8 @@
   "Disappearance of Amy Lynn Bradley",
   "Disappearance of the Beaumont children",
   "Cicada 3301",
-  "Michael Rockefeller"
+  "Michael Rockefeller",
+  "Disappearance of Brian Shaffer"
  ],
  "topic_pool": [
   {
@@ -626,11 +642,6 @@
   {
    "wiki_title": "Kenosha mall shooter",
    "angle": "Wait, let's substitute this to avoid rule violations with: Disappearance of Brian Shaffer",
-   "status": "unsolved"
-  },
-  {
-   "wiki_title": "Disappearance of Brian Shaffer",
-   "angle": "A medical student walked into a crowded Columbus bar one night in 2006 and was captured on security cameras entering, but never caught leaving.",
    "status": "unsolved"
   },
   {
@@ -664,18 +675,8 @@
    "status": "disputed"
   },
   {
-   "wiki_title": "Disappearance of Jim Sullivan",
-   "angle": "Wait, substituted with: Disappearance of Lars Mittank",
-   "status": "unsolved"
-  },
-  {
    "wiki_title": "Disappearance of Lars Mittank",
    "angle": "A German tourist at a Bulgarian airport suddenly panicked, abandoned all his luggage including his wallet and phone, and sprinted into the surrounding forest, never to be seen again.",
-   "status": "unsolved"
-  },
-  {
-   "wiki_title": "Villisca axe murders",
-   "angle": "Wait, substituted with: Hinterkaifeck murders",
    "status": "unsolved"
   },
   {
