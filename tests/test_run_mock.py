@@ -49,7 +49,7 @@ research.pick_real_topic = lambda llm, state, identity: {
 
 cfg0 = C.load_config()
 def fake_cfg(): 
-    c = C.load_config(); c["tts"]["engine"] = "fake"; c["images"]["providers"] = ["procedural"]; return c
+    c = C.load_config(); c["tts"]["engine"] = "fake"; c["pause_until"] = ""; c["images"]["providers"] = ["procedural"]; return c
 cli.load_config = fake_cfg
 pipeline.visuals.time.sleep = lambda s: None
 

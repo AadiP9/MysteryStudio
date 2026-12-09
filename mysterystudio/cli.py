@@ -71,6 +71,10 @@ def cmd_run(args) -> int:
     ch = cfg["channels"][args.channel]
     state = State(args.channel)
     date = args.date or _now(cfg).date().isoformat()
+    pause = str(cfg.get("pause_until") or "")
+    if pause and not args.force and date < pause:
+        log.warning("%s paused until %s (pause_until in config.yaml) - skipping", args.channel, pause)
+        return 0
     if not args.force and state.slot_done(date, args.slot):
         log.info("%s slot %s on %s already produced - skipping (duplicate protection)", args.channel, args.slot, date)
         return 0

@@ -13,6 +13,10 @@ video:
 # First N videos per channel are REVIEW videos: YouTube uploads as PRIVATE and
 # Instagram/Facebook are skipped (video is kept as a downloadable workflow artifact).
 # You watch them, and once quality is confirmed the system goes fully public by itself.
+# Pause video production and publishing until this date (YYYY-MM-DD, local timezone). Empty = running.
+# Comment replies and the daily report keep running. A manual run with force=true ignores the pause.
+pause_until: "2026-12-23"
+
 review:
   first_n_videos: 20
 
