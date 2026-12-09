@@ -616,5 +616,5 @@
    "msg": "Meta IG create container: token/permission problem: {'message': 'Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.', 'code': 190, 'type': 'OAuthException', 'error_subcode': 460, 'fbtrace_id': 'ATiVSHenc6qlq2-8jU5fv0W'}. Re-run scripts/meta_setup.py."
   }
  ],
- "token_alert_day": "2026-12-08"
+ "token_alert_day": "2026-12-09"
 }
