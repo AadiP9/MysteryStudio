@@ -524,6 +524,21 @@
    "quality": 8.833333333333334,
    "privacy": "public",
    "url": "https://youtube.com/shorts/je__YGrbJk4"
+  },
+  {
+   "date": "2026-12-09",
+   "slot": 2,
+   "title": "The Loose Thread in the Tapestry (Fiction)",
+   "topic": "Unwoven Tapestry",
+   "kind": "fiction",
+   "summary": "While restoring an antique seventeenth-century tapestry, a conservator notices a single displaced black thread. Pulling it sets off a chain of inexplicable events that blur the boundary of the cloth.",
+   "ids": {
+    "youtube": "vwT4gVZasRs"
+   },
+   "review": false,
+   "quality": 8.166666666666666,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/vwT4gVZasRs"
   }
  ],
  "used_topics": [
@@ -561,7 +576,8 @@
   "The Infinite Margin",
   "The Absent Tenant",
   "Subtle Frequencies",
-  "The Palimpsest Portrait"
+  "The Palimpsest Portrait",
+  "Unwoven Tapestry"
  ],
  "topic_pool": [
   {
@@ -575,10 +591,6 @@
   {
    "title": "Echoes of Etiquette",
    "premise": "Living alone in an acoustic echo-chamber apartment, I've grown deeply accustomed to the three-second delay with which my voice bounces back to me from the distant walls. The dread sets in tonight when I clear my throat in the kitchen, and a completely different voice answers me back with a four-second delay."
-  },
-  {
-   "title": "Unwoven Tapestry",
-   "premise": "Spending my weekends restoring a massive, centuries-old tapestry depicting a peaceful pastoral village, I notice a single black thread weaving wildly out of pattern. When I gently pull the loose thread to straighten it, a distant scream echoes through my apartment, and a real window in the depicted village shatters."
   },
   {
    "title": "The Translated Room",
