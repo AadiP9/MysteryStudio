@@ -1,0 +1,176 @@
+{
+ "published": [],
+ "used_topics": [],
+ "topic_pool": [],
+ "comments_done": {},
+ "failures": [],
+ "series": [
+  {
+   "id": "b96ccaa4",
+   "bible": {
+    "series_title": "The Dial Rule",
+    "logline": "Two friends housesitting an isolated cottage must obey an antique radio's counting rule before mimics breach the doors.",
+    "place": "Lakeside Cottage",
+    "rooms": [
+     "bedroom",
+     "hallway",
+     "kitchen",
+     "living_room",
+     "porch"
+    ],
+    "mood": "dread",
+    "palette": {
+     "wall_a": "#1a1e24",
+     "wall_b": "#12151a",
+     "floor": "#0d0f12",
+     "accent": "#c94a29",
+     "wood": "#2b221b"
+    },
+    "characters": [
+     {
+      "id": "toby",
+      "name": "Toby",
+      "role": "Nervous housesitter trying to follow instructions",
+      "voice_style": "male",
+      "look": {
+       "hair": "short",
+       "glasses": true,
+       "outfit_color": "#38485c",
+       "accessory": "wristband"
+      },
+      "voice": [
+       "am_adam",
+       0.95,
+       "en-US-GuyNeural"
+      ],
+      "cap_color": "4DD8C4"
+     },
+     {
+      "id": "clara",
+      "name": "Clara",
+      "role": "Skeptical friend who came along for company",
+      "voice_style": "female",
+      "look": {
+       "hair": "bun",
+       "glasses": false,
+       "outfit_color": "#8a3e35",
+       "accessory": "scarf"
+      },
+      "voice": [
+       "af_sarah",
+       0.97,
+       "en-US-AriaNeural"
+      ],
+      "cap_color": "FF7A7A"
+     },
+     {
+      "id": "mimic",
+      "name": "The Voice",
+      "role": "Deceptive presence echoing through walls and broadcasts",
+      "voice_style": "entity",
+      "look": {
+       "hair": "none",
+       "glasses": false,
+       "outfit_color": "#08090a",
+       "accessory": "none"
+      },
+      "voice": [
+       "am_onyx",
+       0.85,
+       "en-US-ChristopherNeural"
+      ],
+      "cap_color": "8AB4FF"
+     }
+    ],
+    "protagonist": "toby",
+    "twist": "Setting the dial never warded off entities; each number set granted physical form to another copy.",
+    "parts": [
+     {
+      "n": 1,
+      "title": "Number of Souls",
+      "beats": [
+       "Toby and Clara unpack in the kitchen and find a taped note on an antique radio.",
+       "The note warns to dial the volume to match the exact number of living people inside whenever it turns on.",
+       "At midnight, the radio clicks alive with deafening static.",
+       "As Toby reaches to dial 2, a voice matching Clara's whispers from the dark hallway: 'Set it to 3.'"
+      ],
+      "hook": "Rule one: never ignore the kitchen radio when it turns on.",
+      "cliffhanger": "Clara is right beside him, but her voice came from the hallway.",
+      "poll": {
+       "a": "Turn to 2 (Just them)",
+       "b": "Turn to 3 (Obey voice)"
+      }
+     },
+     {
+      "n": 2,
+      "title": "The Hallway Figure",
+      "beats": [
+       "Toby sets the dial to 2, causing the static to drop into sudden silence.",
+       "From the porch, the doorknob rattles violently as if someone is testing the latch.",
+       "Clara points toward the hallway mirror, where a motionless silhouette stands in shadow.",
+       "Toby's phone buzzes on the counter with a voice memo from Clara's number."
+      ],
+      "hook": "Turning the dial to two did not bring safety; it invited company.",
+      "cliffhanger": "The voicemail plays Clara whispering: 'Run, Toby. That is not me.'",
+      "poll": {
+       "a": "Trust Clara beside him",
+       "b": "Trust the phone message"
+      }
+     },
+     {
+      "n": 3,
+      "title": "Behind the Door",
+      "beats": [
+       "Toby bolts into the bedroom, slamming and locking the heavy door behind him.",
+       "The Clara figure pounds on the bedroom door, begging to be let inside.",
+       "The bedroom speaker clicks on, emitting a slow, rhythmic ticking sound.",
+       "The ticking stops, replaced by Toby's own voice speaking backwards through the vents."
+      ],
+      "hook": "Whichever one was real, Toby locked the wrong one out.",
+      "cliffhanger": "The voice inside his locked closet clears its throat and whispers his name.",
+      "poll": {
+       "a": "Open closet door",
+       "b": "Unlock bedroom door"
+      }
+     },
+     {
+      "n": 4,
+      "title": "The Count Increases",
+      "beats": [
+       "Toby bursts back into the hallway, desperate to reach the kitchen radio.",
+       "He finds real Clara cornered by the porch, clutching a notebook left by past tenants.",
+       "She reveals the radio numbers summon copies instead of keeping the house safe.",
+       "The radio clicks back on with deafening static, and the dial clicks upward on its own."
+      ],
+      "hook": "The rules were never meant to protect anyone inside this house.",
+      "cliffhanger": "The dial clicks to four, and two identical shadows step onto the porch.",
+      "poll": {
+       "a": "Smash the radio dial",
+       "b": "Flee through front porch"
+      }
+     },
+     {
+      "n": 5,
+      "title": "Zero Remaining",
+      "beats": [
+       "Toby and Clara sprint toward the porch as shadows encircle the living room.",
+       "Toby reaches the radio first, determined to test the dial one last time.",
+       "Clara yells that setting it to zero will erase whatever the frequency summoned.",
+       "Toby twists the dial to zero and turns around to find the truth."
+      ],
+      "hook": "Setting the number gives them shape; zero takes everything back.",
+      "cliffhanger": "The house falls dead silent as Toby's own hands fade into static.",
+      "poll": {
+       "a": "Turn dial back up",
+       "b": "Accept the silence"
+      }
+     }
+    ],
+    "n_parts": 5
+   },
+   "parts_done": [],
+   "done": false,
+   "created": 1797105846
+  }
+ ]
+}

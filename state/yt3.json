@@ -539,6 +539,17 @@
    "quality": 8.166666666666666,
    "privacy": "public",
    "url": "https://youtube.com/shorts/vwT4gVZasRs"
+  },
+  {
+   "date": "2026-12-13",
+   "slot": 1,
+   "title": "The Dial Rule - Part 1",
+   "topic": "The Dial Rule - Part 1",
+   "kind": "fiction",
+   "summary": "Housesitting a frozen lakeside cabin seemed easy until Toby and Clara found a taped note on an antique radio. When the radio snaps on at midnight, a chilling voice challenges the count.",
+   "ids": {},
+   "review": false,
+   "quality": null
   }
  ],
  "used_topics": [
@@ -577,7 +588,8 @@
   "The Absent Tenant",
   "Subtle Frequencies",
   "The Palimpsest Portrait",
-  "Unwoven Tapestry"
+  "Unwoven Tapestry",
+  "The Dial Rule - Part 1"
  ],
  "topic_pool": [
   {
