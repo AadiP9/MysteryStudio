@@ -58,6 +58,7 @@ Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
     n = c["words_per_chunk"]
     act, base = _bgr(c["active_color"]), _bgr(c["base_color"])
     for sc, tl in zip(script["scenes"], timeline):
+        act = _bgr(sc.get("cap_active", c["active_color"]))
         wt = word_timings(sc["narration"], tl["start"], tl["speech"])
         chunks = [wt[i:i + n] for i in range(0, len(wt), n)]
         for ch in chunks:

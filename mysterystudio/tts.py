@@ -82,17 +82,17 @@ def synth_scenes(cfg, script: dict, workdir: Path) -> dict:
         try:
             if engine == "kokoro":
                 try:
-                    wav = _kokoro_synth(text, t["kokoro_voice"], t["speed"])
+                    wav = _kokoro_synth(text, sc.get("voice", t["kokoro_voice"]), sc.get("speed", t["speed"]))
                 except Exception:
                     wav = _kokoro_synth(text, "am_michael", 0.93)   # unknown voice -> safe default
             elif engine == "edge":
-                wav = _edge_synth(text, t["edge_voice"], workdir / f"edge_{i}")
+                wav = _edge_synth(text, sc.get("edge_voice", t["edge_voice"]), workdir / f"edge_{i}")
             else:
                 wav = np.zeros(int(len(text.split()) / 2.4 * SR), dtype=np.float32)
         except Exception as e:
             if engine == "kokoro":
                 log.warning("Kokoro failed (%s); falling back to Edge-TTS for scene %d", e, i)
-                wav = _edge_synth(text, t["edge_voice"], workdir / f"edge_{i}")
+                wav = _edge_synth(text, sc.get("edge_voice", t["edge_voice"]), workdir / f"edge_{i}")
             else:
                 raise
         wav = _trim(wav) if engine != "fake" else wav

@@ -112,6 +112,7 @@ identities:
 channels:
   yt1: {platform: youtube, identity: unsolved,      secret_prefix: YT1, label: "YouTube 1 - Unsolved"}
   yt2: {platform: youtube, identity: investigations, secret_prefix: YT2, label: "YouTube 2 - Investigations"}
-  yt3: {platform: youtube, identity: psychological, secret_prefix: YT3, label: "YouTube 3 - Psychological"}
+  # serial: slot 1 each day posts the next part of an animated 5-part horror series; slot 2 stays standard fiction
+  yt3: {platform: youtube, identity: psychological, secret_prefix: YT3, label: "YouTube 3 - Psychological", serial: {slot: 1, parts: 5}}
   meta: {platform: meta,   identity: social,        secret_prefix: META, label: "Instagram + Facebook"}
   # optional per-channel override of the review phase length, e.g.  review_first_n: 6

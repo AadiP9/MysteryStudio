@@ -91,7 +91,12 @@ def cmd_run(args) -> int:
     result, last_err = None, None
     for attempt in (1, 2):
         try:
-            result = pipeline.produce(cfg, llm, state, args.channel, f"{date}_s{args.slot}")
+            scfg = ch.get("serial")
+            if scfg and args.slot == scfg.get("slot", 1):
+                from . import serial
+                result = serial.produce_part(cfg, llm, args.channel, f"{date}_s{args.slot}")
+            else:
+                result = pipeline.produce(cfg, llm, state, args.channel, f"{date}_s{args.slot}")
             break
         except (scriptgen.ScriptRejected, QCError) as e:
             last_err = e
@@ -114,6 +119,9 @@ def cmd_run(args) -> int:
     state.mark_topic(topic["title"])
     state.data["published"].append(rec)      # recorded BEFORE publishing => retries can never double-post
     state.save()
+    if result.get("commit") and not args.dry_run:
+        from . import serial
+        serial.commit(args.channel, result["commit"])     # the next run continues with the next part
     (OUT_DIR / "last_run.json").write_text(json.dumps(
         {"channel": args.channel, "video": str(video), "review": review, "title": meta["title"]}))
 

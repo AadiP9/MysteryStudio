@@ -165,10 +165,10 @@ class Renderer:
 
 
 def render_video(cfg, script, images, timeline, audio: np.ndarray, ass_path: Path, out_path: Path,
-                 workdir: Path) -> Path:
+                 workdir: Path, renderer_cls=None) -> Path:
     wav = workdir / "final_audio.wav"
     sf.write(str(wav), audio, 24000)
-    r = Renderer(cfg, script, images, timeline, workdir)
+    r = (renderer_cls or Renderer)(cfg, script, images, timeline, workdir)
     fonts = ROOT / "assets" / "fonts"
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr24",
            "-s", f"{r.W}x{r.H}", "-r", str(r.fps), "-i", "-", "-i", str(wav),
