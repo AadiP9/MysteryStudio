@@ -1,0 +1,165 @@
+{
+ "working": [
+  "Contradictory hook structures that pair a mundane situation with an impossible vanishing",
+  "Specific, tight geographic or physical constraints (balconies, crashed cars, enclosed spaces)",
+  "Pacing that reveals a bizarre physical artifact or anomaly within the first 3 seconds",
+  "High-tension, non-supernatural framing emphasizing unanswered procedural puzzles",
+  "Single-character focus (student, passenger, child) to create instant emotional stakes",
+  "Concise story arcs maintained strictly around the 45 to 55 second mark"
+ ],
+ "title_formulas": [
+  "[Subject] Disappeared in [Year]... But [Contradictory Clue Remained] (e.g., A Pilot Vanished in 1978... But His Radio Kept Transmitting)",
+  "The [Specific Location] Mystery of [Name/Subject] (e.g., The Locked Lighthouse Mystery of the Flannan Keepers)",
+  "[Subject] [Action] and Vanished in Minutes (e.g., A Solo Hiker Reached the Summit and Vanished in Minutes)",
+  "The Unsolved Mystery of the [Unusual Object/Clue] (e.g., The Unsolved Mystery of the Unopened Cipher Briefcase)",
+  "What Really Happened to [Famous Vehicle/Place/Incident]? (e.g., What Really Happened to Train 402?)"
+ ],
+ "themes_to_try": [
+  "Vanishing within impossible physical confines (locked rooms, moving vehicles, tiny perimeters)",
+  "Bizarre physical clues left behind that defy logic (coded letters, impossible manifests)",
+  "Cold cases solved decades later purely through overlooked forensic details",
+  "Mysterious disappearances at transit hubs (train stations, ports, remote checkpoints)",
+  "Historical intelligence anomalies and unexplained coded broadcasts",
+  "High-stakes nautical or aviation disappearances with sudden telemetry cutoffs"
+ ],
+ "avoid": [
+  "Videos running over 65 seconds, which show sharp drop-offs in daily velocity",
+  "Passive, documentary-style titling that lacks an active tension hook",
+  "Supernatural, ghost, or occult framings that alienate fans of clever mystery logic",
+  "Over-covered celebrity true crime cases that yield low engagement due to saturation",
+  "Vague geographical curiosities without an identifiable human or procedural protagonist"
+ ],
+ "ideal_length_seconds": [
+  45,
+  55
+ ],
+ "our_learnings": [
+  "Puzzles tied to isolated, inescapable settings (balconies, stranded cars) drive our highest views/day",
+  "Overly long scripts (65s+) consistently languish under 100 views/day across our catalog",
+  "Titles using specific narrative action perform significantly better than generic historical titles",
+  "Viewer engagement drops when shifting from individual detective puzzles to abstract architectural oddities"
+ ],
+ "updated": "2026-12-13",
+ "own_top": [
+  {
+   "title": "The Cruise Ship Balcony Mystery of Amy Bradley",
+   "views": 1302,
+   "views_per_day": 205.4,
+   "likes": 12,
+   "comments": 2,
+   "secs": 63,
+   "age_days": 6.3
+  },
+  {
+   "title": "The 1997 deep ocean sound that sparked monster theories",
+   "views": 1088,
+   "views_per_day": 161.9,
+   "likes": 22,
+   "comments": 0,
+   "secs": 53,
+   "age_days": 6.7
+  },
+  {
+   "title": "A nursing student crashed in the snow and vanished in minutes",
+   "views": 1428,
+   "views_per_day": 161.4,
+   "likes": 29,
+   "comments": 0,
+   "secs": 50,
+   "age_days": 8.8
+  },
+  {
+   "title": "Three children walked onto an Australian beach in 1966. Then they vanished.",
+   "views": 728,
+   "views_per_day": 128.7,
+   "likes": 10,
+   "comments": 0,
+   "secs": 43,
+   "age_days": 5.7
+  },
+  {
+   "title": "The Boy in the Box: America's Unknown Child",
+   "views": 1181,
+   "views_per_day": 123.4,
+   "likes": 26,
+   "comments": 0,
+   "secs": 55,
+   "age_days": 9.6
+  }
+ ],
+ "niche_top": [
+  {
+   "title": "I INVESTIGATED THE MYSTERIOUS DISAPPEARANCE OF FARM ANIMALS… BUT FOUND SOMETHING TERRIFYING!",
+   "views": 299711,
+   "views_per_day": 36966.8,
+   "likes": 2028,
+   "comments": 10,
+   "secs": 19,
+   "age_days": 8.1
+  },
+  {
+   "title": "She Disappeared in 1991… But Her Name Was Still on the Attendance List 😨#shorts",
+   "views": 193351,
+   "views_per_day": 36657.5,
+   "likes": 2586,
+   "comments": 85,
+   "secs": 67,
+   "age_days": 5.3
+  },
+  {
+   "title": "Niko Bellic's Mysterious Disappearance Before GTA 6",
+   "views": 811445,
+   "views_per_day": 35903.5,
+   "likes": 28267,
+   "comments": 393,
+   "secs": 53,
+   "age_days": 22.6
+  },
+  {
+   "title": "The mysterious disappearance of Squishy #meoxanh #ohnoteam #cosplay",
+   "views": 636740,
+   "views_per_day": 35768.1,
+   "likes": 3050,
+   "comments": 12,
+   "secs": 27,
+   "age_days": 17.8
+  },
+  {
+   "title": "CASO DA MULHER QUE DESAPARECEU NA APARECIDA DO NORTE",
+   "views": 278817,
+   "views_per_day": 24387.3,
+   "likes": 5285,
+   "comments": 120,
+   "secs": 60,
+   "age_days": 11.4
+  },
+  {
+   "title": "The Mysterious Disappearance of Asha Degree 😨",
+   "views": 121198,
+   "views_per_day": 18661.9,
+   "likes": 12900,
+   "comments": 953,
+   "secs": 40,
+   "age_days": 6.5
+  },
+  {
+   "title": "🧳 The Mysterious Disappearance at the Station #ytshorts #train #railtrack #bollywood #railwaycontent",
+   "views": 53880,
+   "views_per_day": 14662.6,
+   "likes": 598,
+   "comments": 0,
+   "secs": 21,
+   "age_days": 3.7
+  },
+  {
+   "title": "The SADDEST roblox player story😭 (Tiffany123maganda9) #roblox #shorts #sadkid246",
+   "views": 577286,
+   "views_per_day": 14383.3,
+   "likes": 15955,
+   "comments": 1892,
+   "secs": 48,
+   "age_days": 40.1
+  }
+ ],
+ "own_total_views": 10716
+}
