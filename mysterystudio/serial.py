@@ -14,6 +14,7 @@ from pathlib import Path
 import soundfile as sf
 
 from . import captions, music, qc, tts
+from . import insights
 from .config import OUT_DIR, log
 from .scriptgen import GRAPHIC_TERMS, ScriptRejected
 from .state import State
@@ -151,7 +152,7 @@ def plan_series(llm, cfg, channel: str, st: State) -> dict:
     n_parts = int(scfg.get("parts", 5))
     prior = [s["bible"]["series_title"] for s in st.data.get("series", [])][-12:]
     genre = scfg.get("genre")
-    prompt = BIBLE_SPEC.replace("{n_parts}", str(n_parts)) + (f"\nGENRE FOR THIS CHANNEL (stay inside it so each channel feels different): {genre}" if genre else "") + (f"\nDo NOT reuse these earlier series premises/titles: {prior}" if prior else "")
+    prompt = BIBLE_SPEC.replace("{n_parts}", str(n_parts)) + (f"\nGENRE FOR THIS CHANNEL (stay inside it so each channel feels different): {genre}" if genre else "") + (f"\nDo NOT reuse these earlier series premises/titles: {prior}" if prior else "") + insights.hint(channel)
     last = []
     for attempt in range(3):
         extra = ("\nFIX THESE PROBLEMS FROM THE LAST TRY: " + "; ".join(last)) if last else ""

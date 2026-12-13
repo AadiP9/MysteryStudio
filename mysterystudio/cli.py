@@ -210,6 +210,24 @@ def cmd_comments(args) -> int:
     return 0
 
 
+def cmd_insights(args) -> int:
+    from . import insights
+    cfg = load_config()
+    ch = cfg["channels"][args.channel]
+    if ch["platform"] != "youtube" or _missing_creds(cfg, args.channel):
+        log.warning("%s insights skipped (not a configured YouTube channel)", args.channel)
+        return 0
+    try:
+        res = insights.run(cfg, LLM(cfg), args.channel)
+    except Exception:
+        notify.alert_error(args.channel, "insights", traceback.format_exc())
+        return 1
+    notify.send_email(f"[MysteryStudio] Growth insights for {args.channel}",
+                      json.dumps({k: res.get(k) for k in ("working", "themes_to_try", "title_formulas", "avoid", "our_learnings")},
+                                 indent=1, ensure_ascii=False))
+    return 0
+
+
 def cmd_check(args) -> int:
     """Verify every credential WITHOUT posting anything. Run this first after setting secrets."""
     import requests
@@ -287,6 +305,9 @@ def main(argv=None) -> int:
     c = sub.add_parser("comments", help="reply to new comments")
     c.add_argument("--channel", required=True)
     c.set_defaults(fn=cmd_comments)
+    ins = sub.add_parser("insights", help="analyse own + niche performance")
+    ins.add_argument("--channel", required=True)
+    ins.set_defaults(fn=cmd_insights)
     ck = sub.add_parser("check", help="verify all credentials without posting")
     ck.set_defaults(fn=cmd_check)
     rp = sub.add_parser("report", help="email a 24h summary")

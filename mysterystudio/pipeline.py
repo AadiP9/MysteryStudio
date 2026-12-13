@@ -50,7 +50,7 @@ def produce(cfg, llm, state, channel_key: str, slot_tag: str, offline_script: di
         picker = research.pick_fiction_topic if mode == "fiction" else research.pick_real_topic
         topic = picker(llm, state, identity)
         log.info("Topic: %s (%s)", topic["title"], topic["kind"])
-        script = scriptgen.write_script(llm, cfg, topic, identity)
+        script = scriptgen.write_script(llm, cfg, topic, identity, channel_key)
     (work / "script.json").write_text(json.dumps({"topic": {k: v for k, v in topic.items() if k != "source_text"},
                                                   "script": script}, indent=1, ensure_ascii=False), encoding="utf-8")
 
