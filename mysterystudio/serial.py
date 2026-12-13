@@ -84,7 +84,7 @@ THIS PART'S PLAN:
 {plan}
 
 Rules:
-- 150-210 words of narration in total, spread over 14-20 scenes. Every scene is a short beat (3-14 words).
+- {lo}-{hi} words of narration in total, spread over 14-20 scenes. Every scene is a short beat (3-14 words).
 - Scene 1 is the HOOK: a striking line in the middle of the action (never "Today", "Once", "Welcome"). {hook_rule}
 - The LAST scene is the cliffhanger: {cliff}. After your last scene the system adds a vote card, so do not write one.
 - Mix a narrator with the characters' own spoken lines (use "speaker": a character id for dialogue, "narrator" for narration).
@@ -150,7 +150,8 @@ def plan_series(llm, cfg, channel: str, st: State) -> dict:
     scfg = cfg["channels"][channel].get("serial", {})
     n_parts = int(scfg.get("parts", 5))
     prior = [s["bible"]["series_title"] for s in st.data.get("series", [])][-12:]
-    prompt = BIBLE_SPEC.replace("{n_parts}", str(n_parts)) + (f"\nDo NOT reuse these earlier series premises/titles: {prior}" if prior else "")
+    genre = scfg.get("genre")
+    prompt = BIBLE_SPEC.replace("{n_parts}", str(n_parts)) + (f"\nGENRE FOR THIS CHANNEL (stay inside it so each channel feels different): {genre}" if genre else "") + (f"\nDo NOT reuse these earlier series premises/titles: {prior}" if prior else "")
     last = []
     for attempt in range(3):
         extra = ("\nFIX THESE PROBLEMS FROM THE LAST TRY: " + "; ".join(last)) if last else ""
@@ -195,13 +196,14 @@ def commit(channel: str, info: dict) -> None:
 
 
 # ------------------------------------------------------------------ writing a part
-def _check_part(script: dict, bible: dict, n: int) -> list[str]:
+def _check_part(script: dict, bible: dict, n: int, words_rng=(150, 210)) -> list[str]:
     p = []
     sc = script.get("scenes", [])
     ids = {c["id"] for c in bible["characters"]} | {"narrator"}
     words = sum(len(s.get("narration", "").split()) for s in sc)
-    if not 140 <= words <= 235:
-        p.append(f"narration is {words} words; need 150-210")
+    lo, hi = words_rng
+    if not lo - 10 <= words <= hi + 25:
+        p.append(f"narration is {words} words; need {lo}-{hi}")
     if not 13 <= len(sc) <= 22:
         p.append(f"{len(sc)} scenes; need 14-20")
     if sum(1 for s in sc if s.get("impact")) > 3:
@@ -231,7 +233,8 @@ def _check_part(script: dict, bible: dict, n: int) -> list[str]:
     return p[:12]
 
 
-def write_part(llm, cfg, ser: dict, n: int) -> dict:
+def write_part(llm, cfg, ser: dict, n: int, scfg: dict | None = None) -> dict:
+    wr = tuple((scfg or {}).get("words", (150, 210)))
     b = ser["bible"]
     plan = b["parts"][n - 1]
     recap = "\n".join(f"Part {p['n']} - {p['title']}: {p['summary']}" for p in ser["parts_done"]) or "Nothing yet - this is part 1."
@@ -240,7 +243,7 @@ def write_part(llm, cfg, ser: dict, n: int) -> dict:
     brief = {k: b[k] for k in ("series_title", "logline", "place", "characters", "protagonist", "twist")}
     prompt = PART_SPEC.format(n=n, total=b["n_parts"], part_title=plan["title"], bible=json.dumps(brief, ensure_ascii=False),
                               recap=recap, plan=json.dumps(plan, ensure_ascii=False),
-                              hook_rule=hook_rule, cliff=plan["cliffhanger"],
+                              hook_rule=hook_rule, cliff=plan["cliffhanger"], lo=wr[0], hi=wr[1],
                               rooms=b["rooms"], lights=LIGHTS, shots=SHOTS, poses=POSES, emotions=EMOTIONS)
     if n == b["n_parts"]:
         prompt += ("\nThis is the FINAL part: resolve the main mystery with the twist, but keep one unsettling last image."
@@ -248,7 +251,7 @@ def write_part(llm, cfg, ser: dict, n: int) -> dict:
     q = cfg["llm"]
     script = llm.json(prompt, system=PART_SYSTEM, temperature=q["temperature_writer"])
     for rev in range(3):
-        problems = _check_part(script, b, n)
+        problems = _check_part(script, b, n, wr)
         if not problems:
             crit = llm.json(f"BIBLE: {json.dumps(brief)}\nPLAN: {json.dumps(plan)}\nSCRIPT: {json.dumps(script)}",
                             system=CRITIC_SYSTEM, temperature=q["temperature_critic"])
@@ -315,7 +318,7 @@ def produce_part(cfg, llm, channel: str, slot_tag: str, offline: dict | None = N
         ser, n, script = offline["ser"], offline["n"], offline["script"]
     else:
         st, ser, n = current(llm, cfg, channel)
-        script = write_part(llm, cfg, ser, n)
+        script = write_part(llm, cfg, ser, n, cfg["channels"][channel].get("serial"))
     b = ser["bible"]
     script = _decorate(script, ser, n)
     title = f"{b['series_title']} - Part {n}"
