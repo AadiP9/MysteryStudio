@@ -8,7 +8,7 @@ import requests
 from .config import log, secret
 from .errors import AuthError
 
-TRIAGE_SYSTEM = """You manage comments for a documentary-style mystery / true-crime video channel.
+TRIAGE_SYSTEM = """You manage comments for a short-video channel (true-crime documentaries and original fiction/horror stories).
 For EACH comment decide an action:
 - "reply": genuine viewer comment (praise, question, theory, opinion). Write a short, warm, human reply
   (max 200 characters), in the SAME language as the comment, curious and conversational. Emojis sparingly.
@@ -38,32 +38,56 @@ def _recent_videos(cfg, state, key: str, days: int):
 
 # ----------------------------------------------------------------- YouTube
 def run_youtube(cfg, llm, state, prefix: str) -> dict:
+    """Channel-wide: sees comments on ANY video of the channel (pipeline uploads and manual uploads alike),
+    skips threads that already have a reply (including the owner's own manual replies)."""
+    import datetime as dt
+
     from googleapiclient.errors import HttpError
 
     from .publish_youtube import service
     yt = service(prefix)
     me = yt.channels().list(part="id", mine=True).execute()["items"][0]["id"]
-    recs = {p["ids"]["youtube"]: p for p in _recent_videos(cfg, state, "youtube", cfg["comments"]["lookback_days"])
-            if p.get("privacy") == "public"}
-    new = []
+    known = {p["ids"]["youtube"]: p for p in state.data["published"] if p.get("ids", {}).get("youtube")}
+    cutoff = dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=cfg["comments"]["lookback_days"])
+    new, vids = [], {}
     try:
-        for vid, rec in recs.items():
-            r = yt.commentThreads().list(part="snippet", videoId=vid, order="time", maxResults=30,
-                                         textFormat="plainText").execute()
+        page = None
+        for _ in range(3):
+            r = yt.commentThreads().list(part="snippet", allThreadsRelatedToChannelId=me, order="time",
+                                         maxResults=50, textFormat="plainText", pageToken=page).execute()
+            stop = False
             for th in r.get("items", []):
                 top = th["snippet"]["topLevelComment"]
-                cid = top["id"]
                 sn = top["snippet"]
-                if cid in state.data["comments_done"] or th["snippet"].get("totalReplyCount", 0) > 0:
+                cid = top["id"]
+                when = dt.datetime.fromisoformat(sn["publishedAt"].replace("Z", "+00:00"))
+                if when < cutoff:
+                    stop = True
+                    continue
+                if cid in state.data["comments_done"]:
+                    continue
+                if th["snippet"].get("totalReplyCount", 0) > 0 or (sn.get("authorChannelId") or {}).get("value") == me:
                     state.data["comments_done"].setdefault(cid, int(time.time()))
                     continue
-                if (sn.get("authorChannelId") or {}).get("value") == me:
-                    continue
-                new.append({"id": cid, "text": sn["textDisplay"], "video_title": rec["title"],
-                            "summary": rec.get("summary", "")})
+                vid = th["snippet"].get("videoId") or sn.get("videoId")
+                vids[cid] = vid
+                new.append({"id": cid, "text": sn["textDisplay"], "vid": vid})
+            page = r.get("nextPageToken")
+            if stop or not page:
+                break
     except HttpError as e:
         if "commentsDisabled" not in str(e):
             raise
+    info = {}
+    need = sorted({n["vid"] for n in new if n["vid"] not in known})
+    for i in range(0, len(need), 50):
+        for v in yt.videos().list(part="snippet", id=",".join(need[i:i + 50])).execute().get("items", []):
+            info[v["id"]] = {"title": v["snippet"]["title"], "summary": v["snippet"].get("description", "")[:400]}
+    for n in new:
+        k = known.get(n["vid"]) or info.get(n["vid"]) or {}
+        n["video_title"] = k.get("title", "")
+        n["summary"] = k.get("summary", "")
+    log.info("YouTube comments: %d new unanswered comment(s) found", len(new))
     return _answer(cfg, llm, state, new,
                    lambda cid, text: yt.comments().insert(
                        part="snippet", body={"snippet": {"parentId": cid, "textOriginal": text}}).execute())
