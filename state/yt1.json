@@ -690,7 +690,12 @@
    "status": "unsolved"
   }
  ],
- "comments_done": {},
+ "comments_done": {
+  "UgzlmwqSVJ9NU3e-NgZ4AaABAg": 1797140740,
+  "UgzKrP-z1Mo3POm9HL14AaABAg": 1797140767,
+  "UgytDGGbmEQJaWRGxpN4AaABAg": 1797140770,
+  "Ugya4zhZZm17XCnxyYZ4AaABAg": 1797140772
+ },
  "failures": [
   {
    "ts": 1793995220,
