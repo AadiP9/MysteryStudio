@@ -1,0 +1,182 @@
+{
+ "published": [],
+ "used_topics": [],
+ "topic_pool": [],
+ "comments_done": {},
+ "failures": [],
+ "series": [
+  {
+   "id": "97ef1e6c",
+   "bible": {
+    "series_title": "The Locked Door Cipher",
+    "logline": "A junior detective investigating a mentor's impossible vanishing inside a deadbolted cabin uncovers a dangerous game of deception.",
+    "place": "Vance's Lake House",
+    "rooms": [
+     "bedroom",
+     "hallway",
+     "living_room",
+     "porch"
+    ],
+    "mood": "tense",
+    "palette": {
+     "wall_a": "#2d3748",
+     "wall_b": "#1a202c",
+     "floor": "#171923",
+     "accent": "#d69e2e",
+     "wood": "#4a3525"
+    },
+    "characters": [
+     {
+      "id": "julian",
+      "name": "Julian",
+      "role": "Junior investigator following a trail of impossible clues",
+      "voice_style": "male",
+      "look": {
+       "hair": "short",
+       "glasses": true,
+       "outfit_color": "#2b3a4a",
+       "accessory": "wristband"
+      },
+      "voice": [
+       "am_adam",
+       0.95,
+       "en-US-GuyNeural"
+      ],
+      "cap_color": "4DD8C4"
+     },
+     {
+      "id": "trent",
+      "name": "Trent",
+      "role": "Senior partner securing the cabin perimeter",
+      "voice_style": "male",
+      "look": {
+       "hair": "cap",
+       "glasses": false,
+       "outfit_color": "#4a3b32",
+       "accessory": "none"
+      },
+      "voice": [
+       "bm_george",
+       0.95,
+       "en-GB-RyanNeural"
+      ],
+      "cap_color": "FF7A7A"
+     },
+     {
+      "id": "vance",
+      "name": "Vance",
+      "role": "Vanished mentor who left strict procedural recordings",
+      "voice_style": "old_male",
+      "look": {
+       "hair": "none",
+       "glasses": false,
+       "outfit_color": "#555555",
+       "accessory": "scarf"
+      },
+      "voice": [
+       "bm_fable",
+       0.9,
+       "en-GB-RyanNeural"
+      ],
+      "cap_color": "8AB4FF"
+     }
+    ],
+    "protagonist": "julian",
+    "twist": "Vance staged his own locked-room vanishing using a hidden sub-floor exit to trap Trent into a recorded confession on tape.",
+    "parts": [
+     {
+      "n": 1,
+      "title": "The Sealed Deadbolt",
+      "beats": [
+       "Julian inspects the front door and finds both heavy deadbolts thrown from the inside.",
+       "Trent reports Vance walked in twenty minutes ago and never exited past the porch cameras.",
+       "Julian squeezes through the porch transom to find steaming tea on the living room table.",
+       "A tape recorder clicks on with Vance's voice warning never to answer the bedroom phone on three rings.",
+       "Right on cue, the landline in the dark bedroom begins to ring."
+      ],
+      "hook": "A man vanished inside this cabin fifteen minutes ago, deadbolted from within.",
+      "cliffhanger": "Vance's phone buzzes on the nightstand for the third consecutive time.",
+      "poll": {
+       "a": "Answer on ring three",
+       "b": "Let it ring four times"
+      }
+     },
+     {
+      "n": 2,
+      "title": "The Fourth Chime",
+      "beats": [
+       "Julian waits through the agonizing third ring and picks up the handset on the fourth chime.",
+       "The audio feed relays heavy breathing synced with Trent's movements right outside on the porch.",
+       "Peeking through bedroom blinds, Julian watches Trent quietly cut the cabin's electrical lines.",
+       "Vance's recorded answering machine plays a whispered rule: pull the hallway floor runner back."
+      ],
+      "hook": "The call connected, but the voice on the line was breathing right outside.",
+      "cliffhanger": "The lights cut out completely as Trent's boots step into the hallway.",
+      "poll": {
+       "a": "Confront Trent directly",
+       "b": "Hide in the bedroom"
+      }
+     },
+     {
+      "n": 3,
+      "title": "Under the Runner",
+      "beats": [
+       "Julian slips into the hallway shadows as Trent sweeps the living room with a flashlight.",
+       "Trent bypasses personal effects and uses a pry tool directly on Vance's floor safe.",
+       "Julian silently rolls back the runner rug and uncovers a handwritten evidence manifest.",
+       "The manifest lists stolen case files that point directly to Trent as the saboteur."
+      ],
+      "hook": "Trent wasn't searching for a missing man; he was hunting for evidence.",
+      "cliffhanger": "Julian's foot squeaks against the loose floorboard, freezing Trent in his tracks.",
+      "poll": {
+       "a": "Tackle Trent immediately",
+       "b": "Bluff with the manifest"
+      }
+     },
+     {
+      "n": 4,
+      "title": "The Staged Trap",
+      "beats": [
+       "Julian steps forward and confronts Trent with the stolen manifest in hand.",
+       "Trent sneers, revealing he staged the cabin lock to frame Julian for Vance's murder.",
+       "Trent explains Julian's prints are all over the forced transom and tea cup.",
+       "A red surveillance receiver blinks silently inside the living room chimney mantel."
+      ],
+      "hook": "Trent stepped into the light, holding a master key that shouldn't exist.",
+      "cliffhanger": "A loudspeaker suddenly crackles to life from the ceiling with Vance's calm voice.",
+      "poll": {
+       "a": "Disarm Trent now",
+       "b": "Listen to the broadcast"
+      }
+     },
+     {
+      "n": 5,
+      "title": "The Final Recording",
+      "beats": [
+       "Vance's voice informs Trent that every word of his confession was transmitted directly to patrol dispatch.",
+       "Vance reveals the locked door was an illusion, created by slipping through a sub-floor hatch hours earlier.",
+       "Julian realizes every rule was engineered to keep him safe while baiting Trent into the room.",
+       "Red and blue sirens illuminate the porch glass as state police surround the property."
+      ],
+      "hook": "The vanished man was never inside the room—he was operating the trap.",
+      "cliffhanger": "Vance enters through the unbolted porch, holding the missing file with a smile.",
+      "poll": {
+       "a": "Julian was right to trust",
+       "b": "Vance went too far"
+      }
+     }
+    ],
+    "n_parts": 5
+   },
+   "parts_done": [
+    {
+     "n": 1,
+     "title": "The Sealed Deadbolt",
+     "summary": "Julian and Trent arrive at Vance's lake house to find both heavy deadbolts locked from the inside with no exterior exit. After squeezing inside through a transom window, Julian discovers steaming tea and a tape player left by Vance warning him never to answer the bedroom phone on the third ring. The phone begins to ring in the darkness."
+    }
+   ],
+   "done": false,
+   "created": 1797185682
+  }
+ ]
+}

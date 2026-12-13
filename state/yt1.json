@@ -575,6 +575,21 @@
    "quality": 9.0,
    "privacy": "public",
    "url": "https://youtube.com/shorts/UpAqFq811yk"
+  },
+  {
+   "date": "2026-12-13",
+   "slot": 1,
+   "title": "The Locked Door Cipher - Part 1",
+   "topic": "The Locked Door Cipher - Part 1",
+   "kind": "fiction",
+   "summary": "Detective Julian investigates the impossible disappearance of his mentor inside a locked lakeside cabin. A recorded tape issues a terrifying instruction about the ringing phone down the hall.",
+   "ids": {
+    "youtube": "yUIhxvrqhI8"
+   },
+   "review": false,
+   "quality": null,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/yUIhxvrqhI8"
   }
  ],
  "used_topics": [
@@ -621,7 +636,8 @@
   "Disappearance of the Beaumont children",
   "Cicada 3301",
   "Michael Rockefeller",
-  "Disappearance of Brian Shaffer"
+  "Disappearance of Brian Shaffer",
+  "The Locked Door Cipher - Part 1"
  ],
  "topic_pool": [
   {
