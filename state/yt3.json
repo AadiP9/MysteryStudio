@@ -593,16 +593,8 @@
  ],
  "topic_pool": [
   {
-   "title": "The Corrected Ledger",
-   "premise": "As the new archivist for a remote lighthouse village, I take pride in correcting historical errors in the century-old weather logs. But when I cross-reference today's storm data with yesterday's finalized entries, I find every single historical record is retroactively erasing my own name from the town's founding census."
-  },
-  {
    "title": "Sleepless Architectures",
    "premise": "I design brutalist minimalist homes for clients who crave absolute solitude, but my latest commission keeps complaining about a persistent, low-frequency hum in the walls. After tearing down the drywall to locate the vibration, I discover the entire house is constructed around a central, soundproofed chamber that contains my own childhood bedroom."
-  },
-  {
-   "title": "Echoes of Etiquette",
-   "premise": "Living alone in an acoustic echo-chamber apartment, I've grown deeply accustomed to the three-second delay with which my voice bounces back to me from the distant walls. The dread sets in tonight when I clear my throat in the kitchen, and a completely different voice answers me back with a four-second delay."
   },
   {
    "title": "The Translated Room",
@@ -775,6 +767,16 @@
    "ts": 1796652302,
    "stage": "quality",
    "msg": "black frames 45.2-46.0s; black frames 47.5-48.6s"
+  },
+  {
+   "ts": 1797222877,
+   "stage": "quality",
+   "msg": "Script for 'The Corrected Ledger' failed quality gate after 3 revisions. Last problems: ['Spatial whiplash in scenes 5–7: in scene 4 the narrator is at the desk watching ink dissolve, in scene 6 he is suddenly down at the harbor docks, and by scene 7 he is immediately running back up the lighthouse stairs.', \"Document drift: the text conflates 'weather logs' (scene 2), 'census' (scenes 1, 4), 'hom"
+  },
+  {
+   "ts": 1797223055,
+   "stage": "quality",
+   "msg": "black frames 24.9-28.9s"
   }
  ]
 }
