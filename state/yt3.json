@@ -550,6 +550,21 @@
    "ids": {},
    "review": false,
    "quality": null
+  },
+  {
+   "date": "2026-12-15",
+   "slot": 1,
+   "title": "The Dial Rule - Part 1",
+   "topic": "The Dial Rule - Part 1",
+   "kind": "fiction",
+   "summary": "Housesitting a quiet lakeside cottage turns terrifying when an antique radio roars to life at midnight. Toby and Clara must obey the taped instructions, but someone else is already counting.",
+   "ids": {
+    "youtube": "lLiZT4FI5d4"
+   },
+   "review": false,
+   "quality": null,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/lLiZT4FI5d4"
   }
  ],
  "used_topics": [
@@ -589,6 +604,7 @@
   "Subtle Frequencies",
   "The Palimpsest Portrait",
   "Unwoven Tapestry",
+  "The Dial Rule - Part 1",
   "The Dial Rule - Part 1"
  ],
  "topic_pool": [
