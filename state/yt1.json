@@ -605,6 +605,21 @@
    "quality": 8.833333333333334,
    "privacy": "public",
    "url": "https://youtube.com/shorts/XSMxi3O1twg"
+  },
+  {
+   "date": "2026-12-15",
+   "slot": 1,
+   "title": "The Locked Door Cipher - Part 2",
+   "topic": "The Locked Door Cipher - Part 2",
+   "kind": "fiction",
+   "summary": "Julian answers the bedroom telephone only to hear breathing that sounds terrifyingly close. Outside the window, his partner Trent isn't securing the perimeter at all.",
+   "ids": {
+    "youtube": "17XDitKdmHA"
+   },
+   "review": false,
+   "quality": null,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/17XDitKdmHA"
   }
  ],
  "used_topics": [
@@ -653,7 +668,8 @@
   "Michael Rockefeller",
   "Disappearance of Brian Shaffer",
   "The Locked Door Cipher - Part 1",
-  "Disappearance of Ben McDaniel"
+  "Disappearance of Ben McDaniel",
+  "The Locked Door Cipher - Part 2"
  ],
  "topic_pool": [
   {
