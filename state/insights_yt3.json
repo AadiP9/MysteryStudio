@@ -1,163 +1,164 @@
 {
  "working": [
-  "Immediate uncanny paradox hooks presented in the first sentence (e.g., being in two places at once, impossible activity metrics)",
-  "Doppelganger and mimic tropes where trusted figures or family members behave abnormally",
-  "Subverting everyday technology or bodily sensations (smartwatches, eye floaters, phones)",
-  "Visually dynamic micro-narratives with high visual pacing every 2-3 seconds to prevent swipe-away",
-  "High-tension scenarios with clear, simple stakes rather than abstract poetic concepts"
+  "High-concept, uncanny everyday anomalies (smartwatches logging steps before waking, floating visual artifacts, suspicious neighbors)",
+  "First-person or close intimate narration style creating immediate psychological tension",
+  "Pacing that builds minor unsettling realizations rather than sudden loud jumpscares",
+  "Titling with direct, bizarre declarative statements that provoke immediate curiosity",
+  "Focusing on domestic spaces and normal routines corrupted by wrongness",
+  "Subtle dread based on sensory triggers and micro-glitches in reality"
  ],
  "title_formulas": [
-  "[Familiar Item/Person] Did [Impossible Creepy Action] Before [Normal Event] (e.g., 'My Fitness Tracker Logged 5 Miles While I Was Paralyzed')",
-  "They Aren't [Harmless Normal Thing] (e.g., 'They Aren't Dust Motes In The Sunlight')",
-  "[Trusted Person] Is [Location A], But Also [Location B] (e.g., 'Mom Is Knocking At The Front Door, But She Is Sitting Right Beside Me')",
-  "The [Unsettling Rule/Behavior] of [Ordinary Setting] (e.g., 'The Three Rules for Working the Night Shift Alone')",
-  "That One [Relatable Social Persona] Who [Disturbing Truth] (e.g., 'That One Neighbor Who Never Turns Off Their Lights')"
+  "The [Ordinary Object/Routine] That [Impossible/Unsettling Action]",
+  "They Aren't [Normal Phenomenon]: What Is Really Happening",
+  "The [Family Member/Neighbor] Who [Uncanny Behavior]",
+  "My [Device/App] Just Recorded [Disturbing Secret]",
+  "The Rules of [Ordinary Location] That You Must Never Break"
  ],
  "themes_to_try": [
-  "Doppelganger/Mimic in the house: Seeing the same family member in two rooms at once",
-  "Digital dread: Smart devices recording movements, sounds, or photos when nobody is home",
-  "Glitch in the body: Mild bodily anomalies (tinnitus, peripheral blurs, muscle spasms) carrying sinister explanations",
-  "Nightshift/Solitary rules: Creepy workplace protocols that forbid looking back or answering knocks",
-  "Impossible architecture: Rooms or corridors that appear only at certain times of night",
-  "Found physical media: Unsettling Polaroid photos or handwritten notes warning about the viewer"
+  "Corrupted everyday technology tracking impossible movements or messages",
+  "Home anomalies where a familiar room or furniture piece is slightly wrong",
+  "Bizarre personal biological glitches like waking up exhausted or physiological tracking errors",
+  "Strict domestic rules or urban folklore tied to safe spaces",
+  "Uncanny neighbor behaviors observed through thin walls or windows",
+  "Childhood memories or inherited items containing hidden predictive warnings"
  ],
  "avoid": [
-  "Adding '(Fiction)' to the visible title, which breaks immersion and hurts click/retention rates",
-  "Abstract or poetic titles ('Numbered Days', 'The Loose Thread') that fail to promise an immediate horror hook",
-  "Mid-sentence cutoffs in titles that lose context on mobile viewports",
-  "Slow-burn literary openings without a visual or narrative disruption within the first 2 seconds",
-  "Overly convoluted backstories that cannot be resolved or twisted within 45 seconds"
+  "Static text with zero visual variation or purely atmospheric reading without narrative momentum",
+  "Extremely long-form introductions exceeding 5 seconds before the core hook drops",
+  "Overly broad creepypasta tropes that lack personal, grounded stakes",
+  "Writing titles that sound clinical instead of intensely curious and narrative-driven",
+  "Completely silent or low-energy voice delivery that fails to command attention"
  ],
  "ideal_length_seconds": [
-  30,
-  45
+  35,
+  55
  ],
  "our_learnings": [
-  "Titles centered on high-concept, relatable paradoxes ('10,000 steps before waking up', 'They aren't floaters') outperform vague metaphors ('The Loose Thread', 'The Quiet Room')",
-  "Appending '(Fiction)' to titles is likely depressing click-through rates by ruining tension and wasting valuable headline space",
-  "Videos between 40-53 seconds are generating the highest current traction, aligning well with the niche's story-driven sweet spot",
-  "Zero-view Shorts suffer from weak algorithmic indexing caused by low keyword clarity and lack of immediate scroll-stopping curiosity"
+  "Our top performing concepts leverage physical tech and body data anomalies (steps, eyes, memories) outperforming abstract or historical ideas.",
+  "Videos with near-zero views indicate that overly vague titles or missing immediate curiosity hooks fail to clear initial impressions.",
+  "Shorter runtime around 35-45 seconds tends to retain better metrics than slower-paced pieces nearing the 60-second mark.",
+  "The channel suffers from low overall distribution, suggesting a need to tighten the first 2-second visual and auditory hook."
  ],
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "own_top": [
   {
    "title": "Framed Memories (Fiction)",
    "views": 122,
-   "views_per_day": 13.8,
+   "views_per_day": 11.9,
    "likes": 2,
    "comments": 0,
    "secs": 43,
-   "age_days": 8.9
+   "age_days": 10.3
   },
   {
    "title": "Her Watch Logged 10,000 Steps Before She Woke Up (Fiction)",
    "views": 123,
-   "views_per_day": 13.6,
+   "views_per_day": 11.8,
    "likes": 2,
    "comments": 0,
    "secs": 53,
-   "age_days": 9.0
-  },
-  {
-   "title": "The neighbor upstairs who never stopped pacing (Fiction)",
-   "views": 44,
-   "views_per_day": 7.8,
-   "likes": 0,
-   "comments": 0,
-   "secs": 37,
-   "age_days": 5.7
+   "age_days": 10.5
   },
   {
    "title": "They aren't floaters on your eyes (Fiction)",
    "views": 63,
-   "views_per_day": 7.6,
+   "views_per_day": 6.5,
    "likes": 2,
    "comments": 0,
    "secs": 51,
-   "age_days": 8.3
+   "age_days": 9.8
+  },
+  {
+   "title": "The neighbor upstairs who never stopped pacing (Fiction)",
+   "views": 44,
+   "views_per_day": 6.2,
+   "likes": 0,
+   "comments": 0,
+   "secs": 37,
+   "age_days": 7.1
   },
   {
    "title": "The Polaroid on My Porch (Fiction)",
    "views": 42,
-   "views_per_day": 6.2,
+   "views_per_day": 5.2,
    "likes": 0,
    "comments": 0,
    "secs": 42,
-   "age_days": 6.7
+   "age_days": 8.1
   }
  ],
  "niche_top": [
   {
    "title": "Bhutiya Bell🔕Bhoot Wala👹 #shorts #bhoot #bhootwala #bhootwalacartoon #youtubeshorts #ytshorts",
-   "views": 10609946,
-   "views_per_day": 637059.6,
-   "likes": 54624,
-   "comments": 40,
+   "views": 11820753,
+   "views_per_day": 654017.8,
+   "likes": 60206,
+   "comments": 41,
    "secs": 13,
-   "age_days": 16.7
+   "age_days": 18.1
   },
   {
    "title": "Hindi horror shorts part 1 || horror cartoon animation ||",
-   "views": 5424615,
-   "views_per_day": 515010.5,
-   "likes": 32757,
-   "comments": 117,
+   "views": 5749525,
+   "views_per_day": 481030.5,
+   "likes": 34809,
+   "comments": 133,
    "secs": 41,
-   "age_days": 10.5
+   "age_days": 12.0
   },
   {
    "title": "Bhutiya Grandmother | Horror Stories In Hindi | Khooni Monday | Scary Pumpkin | Horrorstories",
-   "views": 14620632,
-   "views_per_day": 433513.5,
-   "likes": 137047,
-   "comments": 582,
+   "views": 15123412,
+   "views_per_day": 430309.9,
+   "likes": 141691,
+   "comments": 607,
    "secs": 42,
-   "age_days": 33.7
+   "age_days": 35.1
   },
   {
    "title": "अमावस्या की रात छत से उल्टी लटकी चुड़ैल!",
-   "views": 14962261,
-   "views_per_day": 367585.7,
-   "likes": 105578,
+   "views": 15029046,
+   "views_per_day": 356784.1,
+   "likes": 105903,
    "comments": 69,
    "secs": 39,
-   "age_days": 40.7
+   "age_days": 42.1
   },
   {
    "title": "Ghost Video Bhoot #bhoot bhoot wala cartoon 👹 bhoot vala video #bhoot #shorts #bhootwala #bhootbhoot",
-   "views": 6730204,
-   "views_per_day": 342104.3,
-   "likes": 27814,
-   "comments": 40,
+   "views": 7418149,
+   "views_per_day": 351696.8,
+   "likes": 30602,
+   "comments": 43,
    "secs": 6,
-   "age_days": 19.7
-  },
-  {
-   "title": "😱True Horror Story | bhoot wala | bhoot wala cartoon | bhutiya cartoon | Horror cartoon story Hindi",
-   "views": 2288586,
-   "views_per_day": 279730.0,
-   "likes": 13409,
-   "comments": 8,
-   "secs": 31,
-   "age_days": 8.2
+   "age_days": 21.1
   },
   {
    "title": "Haunted Pita Ke Roop Me Bhoot Haunted Story Horror Story Bhoot Wali Kahani",
-   "views": 6897765,
-   "views_per_day": 279429.5,
-   "likes": 54812,
+   "views": 6898316,
+   "views_per_day": 264256.0,
+   "likes": 54765,
    "comments": 22,
    "secs": 49,
-   "age_days": 24.7
+   "age_days": 26.1
   },
   {
    "title": "😱True Horror Story | bhoot wala | bhoot wala cartoon | bhutiya cartoon | Horror cartoon story Hindi",
-   "views": 2061151,
-   "views_per_day": 266869.7,
-   "likes": 12459,
-   "comments": 5,
+   "views": 2289904,
+   "views_per_day": 238509.1,
+   "likes": 13417,
+   "comments": 8,
    "secs": 31,
-   "age_days": 7.7
+   "age_days": 9.6
+  },
+  {
+   "title": "Bhoot Wala Video👹#shorts #bhoot #bhootwala #bhootwalacartoon #youtubeshorts #ytshorts #shortsfeed",
+   "views": 4401355,
+   "views_per_day": 230714.8,
+   "likes": 22207,
+   "comments": 19,
+   "secs": 16,
+   "age_days": 19.1
   }
  ],
  "own_total_views": 506
