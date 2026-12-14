@@ -590,6 +590,21 @@
    "quality": null,
    "privacy": "public",
    "url": "https://youtube.com/shorts/yUIhxvrqhI8"
+  },
+  {
+   "date": "2026-12-14",
+   "slot": 2,
+   "title": "A Diver Entered a Submerged Cave in 2010... But Never Exited",
+   "topic": "Disappearance of Ben McDaniel",
+   "kind": "real",
+   "summary": "On August 18, 2010, Ben McDaniel vanished into an underwater cave system at Vortex Spring, Florida. Despite exhaustive searches by world-class cave divers, no trace of him was ever found.",
+   "ids": {
+    "youtube": "XSMxi3O1twg"
+   },
+   "review": false,
+   "quality": 8.833333333333334,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/XSMxi3O1twg"
   }
  ],
  "used_topics": [
@@ -637,7 +652,8 @@
   "Cicada 3301",
   "Michael Rockefeller",
   "Disappearance of Brian Shaffer",
-  "The Locked Door Cipher - Part 1"
+  "The Locked Door Cipher - Part 1",
+  "Disappearance of Ben McDaniel"
  ],
  "topic_pool": [
   {
@@ -661,18 +677,8 @@
    "status": "unsolved"
   },
   {
-   "wiki_title": "Elisa Lam case",
-   "angle": "Wait, let's substitute this to avoid rule violations with: Hinterkaifeck murders",
-   "status": "unsolved"
-  },
-  {
    "wiki_title": "The Watchers (house)",
    "angle": "A family bought their dream home in New Jersey, only to be terrorized by anonymous letters from a stalker who claimed to vigilantly watch over the property.",
-   "status": "unsolved"
-  },
-  {
-   "wiki_title": "Disappearance of Ben McDaniel",
-   "angle": "A diving enthusiast entered a complex Florida cave system in 2010 and never returned, but exhaustive searches revealed no body and strange clues left behind in his motel room.",
    "status": "unsolved"
   },
   {
