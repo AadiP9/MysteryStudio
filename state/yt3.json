@@ -580,6 +580,21 @@
    "quality": 8.833333333333334,
    "privacy": "public",
    "url": "https://youtube.com/shorts/FVEae3XfyFs"
+  },
+  {
+   "date": "2026-12-16",
+   "slot": 1,
+   "title": "The Dial Rule - Part 2",
+   "topic": "The Dial Rule - Part 2",
+   "kind": "fiction",
+   "summary": "Toby obeys the radio rules while a terrifying duplicate waits in the shadows. A chilling message changes everything.",
+   "ids": {
+    "youtube": "eyAvM2_1Eew"
+   },
+   "review": false,
+   "quality": null,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/eyAvM2_1Eew"
   }
  ],
  "used_topics": [
@@ -621,7 +636,8 @@
   "Unwoven Tapestry",
   "The Dial Rule - Part 1",
   "The Dial Rule - Part 1",
-  "The Translated Room"
+  "The Translated Room",
+  "The Dial Rule - Part 2"
  ],
  "topic_pool": [
   {
@@ -805,6 +821,11 @@
    "ts": 1797223055,
    "stage": "quality",
    "msg": "black frames 24.9-28.9s"
+  },
+  {
+   "ts": 1797378275,
+   "stage": "quality",
+   "msg": "Part 2 of 'The Dial Rule' failed the quality gate: [\"graphic wording not allowed: ['suffocating']\"]"
   }
  ]
 }
