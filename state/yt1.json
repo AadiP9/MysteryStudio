@@ -635,6 +635,21 @@
    "quality": 8.5,
    "privacy": "public",
    "url": "https://youtube.com/shorts/8xtXHNBfALA"
+  },
+  {
+   "date": "2026-12-16",
+   "slot": 1,
+   "title": "The Locked Door Cipher - Part 3",
+   "topic": "The Locked Door Cipher - Part 3",
+   "kind": "fiction",
+   "summary": "Trent enters the cabin armed with burglary tools instead of search gear. Hiding in the dark hallway, Julian uncovers what his senior partner is truly desperate to find.",
+   "ids": {
+    "youtube": "k-JxgXmidl4"
+   },
+   "review": false,
+   "quality": null,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/k-JxgXmidl4"
   }
  ],
  "used_topics": [
@@ -685,7 +700,8 @@
   "The Locked Door Cipher - Part 1",
   "Disappearance of Ben McDaniel",
   "The Locked Door Cipher - Part 2",
-  "Chicago Tylenol murders"
+  "Chicago Tylenol murders",
+  "The Locked Door Cipher - Part 3"
  ],
  "topic_pool": [
   {
