@@ -620,6 +620,21 @@
    "quality": null,
    "privacy": "public",
    "url": "https://youtube.com/shorts/17XDitKdmHA"
+  },
+  {
+   "date": "2026-12-15",
+   "slot": 2,
+   "title": "The Unsolved 1982 Chicago Poisonings",
+   "topic": "Chicago Tylenol murders",
+   "kind": "real",
+   "summary": "In the autumn of 1982, seven people in the Chicago area died after taking store-bought pain capsules. The nationwide panic transformed consumer safety forever, yet the perpetrator was never caught.",
+   "ids": {
+    "youtube": "8xtXHNBfALA"
+   },
+   "review": false,
+   "quality": 8.5,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/8xtXHNBfALA"
   }
  ],
  "used_topics": [
@@ -669,7 +684,8 @@
   "Disappearance of Brian Shaffer",
   "The Locked Door Cipher - Part 1",
   "Disappearance of Ben McDaniel",
-  "The Locked Door Cipher - Part 2"
+  "The Locked Door Cipher - Part 2",
+  "Chicago Tylenol murders"
  ],
  "topic_pool": [
   {
@@ -700,11 +716,6 @@
   {
    "wiki_title": "Kryptos",
    "angle": "An enigmatic copper sculpture sits at CIA headquarters in Langley, containing four encrypted messages, the final of which has remained unbroken for decades.",
-   "status": "unsolved"
-  },
-  {
-   "wiki_title": "Tylenol murders",
-   "angle": "An unknown killer laced over-the-counter painkillers with cyanide in Chicago, triggering a nationwide panic and changing consumer packaging forever while never being identified.",
    "status": "unsolved"
   },
   {
