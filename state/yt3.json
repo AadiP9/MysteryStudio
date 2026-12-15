@@ -565,6 +565,21 @@
    "quality": null,
    "privacy": "public",
    "url": "https://youtube.com/shorts/lLiZT4FI5d4"
+  },
+  {
+   "date": "2026-12-15",
+   "slot": 2,
+   "title": "The Ancient Scroll That Mapped My Room (Fiction)",
+   "topic": "The Translated Room",
+   "kind": "fiction",
+   "summary": "A meticulous translator working late on a newly discovered desert artifact realizes the inventory isn't ancient history—it's recording the room in real time.",
+   "ids": {
+    "youtube": "FVEae3XfyFs"
+   },
+   "review": false,
+   "quality": 8.833333333333334,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/FVEae3XfyFs"
   }
  ],
  "used_topics": [
@@ -605,16 +620,13 @@
   "The Palimpsest Portrait",
   "Unwoven Tapestry",
   "The Dial Rule - Part 1",
-  "The Dial Rule - Part 1"
+  "The Dial Rule - Part 1",
+  "The Translated Room"
  ],
  "topic_pool": [
   {
    "title": "Sleepless Architectures",
    "premise": "I design brutalist minimalist homes for clients who crave absolute solitude, but my latest commission keeps complaining about a persistent, low-frequency hum in the walls. After tearing down the drywall to locate the vibration, I discover the entire house is constructed around a central, soundproofed chamber that contains my own childhood bedroom."
-  },
-  {
-   "title": "The Translated Room",
-   "premise": "I pride myself on being a hyper-literal translator, stripping away poetic metaphors to find the purest linguistic truth in ancient texts. While translating a mundane domestic inventory scroll from a collapsed desert civilization, I realize the ancient glyphs don't describe household objects, but are an exact blueprint of the room I am currently sitting in—including the entity hiding behind my chair."
   }
  ],
  "comments_done": {},
