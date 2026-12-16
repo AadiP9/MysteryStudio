@@ -665,6 +665,21 @@
    "quality": 8.833333333333334,
    "privacy": "public",
    "url": "https://youtube.com/shorts/Jhy_w-pAdRc"
+  },
+  {
+   "date": "2026-12-17",
+   "slot": 2,
+   "title": "The Gym Mat Mystery of Kendrick Johnson",
+   "topic": "Death of Kendrick Johnson",
+   "kind": "real",
+   "summary": "In 2013, seventeen-year-old Kendrick Johnson was found dead inside a rolled-up gym mat in Valdosta, Georgia. Despite official rulings of an accidental fall, conflicting autopsies and missing camera angles left lingering questions.",
+   "ids": {
+    "youtube": "QVpc_8JAdVU"
+   },
+   "review": false,
+   "quality": 8.333333333333334,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/QVpc_8JAdVU"
   }
  ],
  "used_topics": [
@@ -719,7 +734,8 @@
   "The Locked Door Cipher - Part 3",
   "The Watchers (house)",
   "The Man from Taured",
-  "Disappearance of Lars Mittank"
+  "Disappearance of Lars Mittank",
+  "Death of Kendrick Johnson"
  ],
  "topic_pool": [
   {
@@ -731,11 +747,6 @@
    "wiki_title": "Kryptos",
    "angle": "An enigmatic copper sculpture sits at CIA headquarters in Langley, containing four encrypted messages, the final of which has remained unbroken for decades.",
    "status": "unsolved"
-  },
-  {
-   "wiki_title": "Death of Kendrick Johnson",
-   "angle": "A teenager was found dead inside a rolled-up gym mat in his high school gymnasium, leading to a contested investigation filled with conflicting autopsy reports and unanswered questions.",
-   "status": "disputed"
   }
  ],
  "comments_done": {
