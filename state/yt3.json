@@ -595,6 +595,21 @@
    "quality": null,
    "privacy": "public",
    "url": "https://youtube.com/shorts/eyAvM2_1Eew"
+  },
+  {
+   "date": "2026-12-16",
+   "slot": 2,
+   "title": "My Minimalist House Was Built Around My Childhood Bedroom (Fiction)",
+   "topic": "Sleepless Architectures",
+   "kind": "fiction",
+   "summary": "An architect investigating a client's complaint about a strange wall vibration makes a terrifying discovery about the house's foundation.",
+   "ids": {
+    "youtube": "ha_iVKuK9A4"
+   },
+   "review": false,
+   "quality": 8.666666666666666,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/ha_iVKuK9A4"
   }
  ],
  "used_topics": [
@@ -637,14 +652,10 @@
   "The Dial Rule - Part 1",
   "The Dial Rule - Part 1",
   "The Translated Room",
-  "The Dial Rule - Part 2"
+  "The Dial Rule - Part 2",
+  "Sleepless Architectures"
  ],
- "topic_pool": [
-  {
-   "title": "Sleepless Architectures",
-   "premise": "I design brutalist minimalist homes for clients who crave absolute solitude, but my latest commission keeps complaining about a persistent, low-frequency hum in the walls. After tearing down the drywall to locate the vibration, I discover the entire house is constructed around a central, soundproofed chamber that contains my own childhood bedroom."
-  }
- ],
+ "topic_pool": [],
  "comments_done": {},
  "failures": [
   {
