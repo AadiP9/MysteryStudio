@@ -650,6 +650,21 @@
    "quality": null,
    "privacy": "public",
    "url": "https://youtube.com/shorts/k-JxgXmidl4"
+  },
+  {
+   "date": "2026-12-16",
+   "slot": 2,
+   "title": "The German Tourist Who Vanished From an Airport",
+   "topic": "Disappearance of Lars Mittank",
+   "kind": "real",
+   "summary": "In July 2014, German tourist Lars Mittank suddenly panicked inside a Bulgarian airport, abandoned all his personal belongings, and fled into the woods. Over a decade later, his disappearance remains one of the internet's most baffling cold cases.",
+   "ids": {
+    "youtube": "Jhy_w-pAdRc"
+   },
+   "review": false,
+   "quality": 8.833333333333334,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/Jhy_w-pAdRc"
   }
  ],
  "used_topics": [
@@ -701,32 +716,15 @@
   "Disappearance of Ben McDaniel",
   "The Locked Door Cipher - Part 2",
   "Chicago Tylenol murders",
-  "The Locked Door Cipher - Part 3"
+  "The Locked Door Cipher - Part 3",
+  "The Watchers (house)",
+  "The Man from Taured",
+  "Disappearance of Lars Mittank"
  ],
  "topic_pool": [
   {
-   "wiki_title": "Voynich manuscript",
-   "angle": "Purchased by a rare book dealer, this 15th-century text is written in a completely unknown language and illustrated with bizarre botanical drawings that defy every attempt at translation.",
-   "status": "unsolved"
-  },
-  {
    "wiki_title": "Disappearance of Dorothy Arnold",
    "angle": "In 1910, a wealthy New York socialite walked into Central Park in broad daylight and simply vanished off the face of the earth without a single trace.",
-   "status": "unsolved"
-  },
-  {
-   "wiki_title": "The Man from Taured",
-   "angle": "A bewildered businessman arrived at a Tokyo airport carrying a passport from a country that does not exist, only to mysteriously vanish from a guarded hotel room before authorities could question him.",
-   "status": "unsolved"
-  },
-  {
-   "wiki_title": "Kenosha mall shooter",
-   "angle": "Wait, let's substitute this to avoid rule violations with: Disappearance of Brian Shaffer",
-   "status": "unsolved"
-  },
-  {
-   "wiki_title": "The Watchers (house)",
-   "angle": "A family bought their dream home in New Jersey, only to be terrorized by anonymous letters from a stalker who claimed to vigilantly watch over the property.",
    "status": "unsolved"
   },
   {
@@ -738,21 +736,6 @@
    "wiki_title": "Death of Kendrick Johnson",
    "angle": "A teenager was found dead inside a rolled-up gym mat in his high school gymnasium, leading to a contested investigation filled with conflicting autopsy reports and unanswered questions.",
    "status": "disputed"
-  },
-  {
-   "wiki_title": "Disappearance of Lars Mittank",
-   "angle": "A German tourist at a Bulgarian airport suddenly panicked, abandoned all his luggage including his wallet and phone, and sprinted into the surrounding forest, never to be seen again.",
-   "status": "unsolved"
-  },
-  {
-   "wiki_title": "Gloria Ramirez",
-   "angle": "Known as the 'Toxic Lady', a dying woman brought into a California emergency room in 1994 emitted a chemical odor that caused multiple medical staff to faint and fall violently ill.",
-   "status": "unsolved"
-  },
-  {
-   "wiki_title": "Cleveland Torso Murderer",
-   "angle": "During the Great Depression, a sadistic serial killer terrorized Ohio by decapitating and dismembering his victims, leaving police taunting clues and zero suspects.",
-   "status": "unsolved"
   }
  ],
  "comments_done": {
@@ -926,6 +909,11 @@
    "ts": 1796313859,
    "stage": "quality",
    "msg": "black frames 29.3-34.4s"
+  },
+  {
+   "ts": 1797403486,
+   "stage": "quality",
+   "msg": "Script for 'Death of Gloria Ramirez' failed quality gate after 3 revisions. Last problems: [\"Title: 'The Dying Patient Whose Touch Made Doctors Faint' claims her touch made doctors faint, which is contradicted by the source text; staff fell ill due to airborne exposure to fumes and drawn blood, not touch.\", \"Scene 1: 'only to collapse unconscious the moment they got close to her body' overstates a"
   }
  ]
 }
