@@ -610,6 +610,21 @@
    "quality": 8.666666666666666,
    "privacy": "public",
    "url": "https://youtube.com/shorts/ha_iVKuK9A4"
+  },
+  {
+   "date": "2026-12-17",
+   "slot": 2,
+   "title": "The Clock That Only Ticked When I Moved (Fiction)",
+   "topic": "The Escapement",
+   "kind": "fiction",
+   "summary": "An antique clock restorer discovers an unauthorized gear inside an 18th-century clock that only moves when he steps on a specific floorboard. Prying open the floor reveals a terrifying truth.",
+   "ids": {
+    "youtube": "vs2br4ubuI0"
+   },
+   "review": false,
+   "quality": 8.0,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/vs2br4ubuI0"
   }
  ],
  "used_topics": [
@@ -653,9 +668,67 @@
   "The Dial Rule - Part 1",
   "The Translated Room",
   "The Dial Rule - Part 2",
-  "Sleepless Architectures"
+  "Sleepless Architectures",
+  "The Escapement"
  ],
- "topic_pool": [],
+ "topic_pool": [
+  {
+   "title": "Sleep Hygiene",
+   "premise": "A freelance audio editor notices a rhythmic scratching buried beneath the standard white noise track he loops every night to treat his chronic insomnia. When he isolates and amplifies the frequency, he hears a calm voice dictating an itemized list of his daily actions hours before he performs them. The twist reveals the file is not a sleep aid, but the auditory programming log used by his clinical trial monitors to reset his memory each morning."
+  },
+  {
+   "title": "The Survey Grid",
+   "premise": "A municipal surveyor mapping expansion fissures along a quiet suburban cul-de-sac notices the numbered marker stakes shifting several inches closer to his front lawn every dawn. His panic escalates when the shrinking perimeter begins mirroring the blueprint of a maximum-security isolation cell. The final measurement confirms the road outside does not exist, and his entire domestic life is a sensory baseline test conducted in a containment facility."
+  },
+  {
+   "title": "Due Date Protocol",
+   "premise": "An archivist cataloging rare manuscripts in a private library discovers that the checkout slips inside several obscure volumes are signed with the names of people who vanished decades ago. When she cross-references the check-in timestamps with security logs, she realizes the handwriting on every slip belongs to her. The archive is not a repository of books, but a fabricated paper trail she compulsively creates to invent identities for the people she dreams about."
+  },
+  {
+   "title": "Thermal Leak",
+   "premise": "A retired engineer monitors his smart thermostat, which consistently logs a sudden five-degree temperature drop in his hallway precisely at 3:17 AM. After mounting a thermal camera to locate the cold air draft, he captures an infrared human silhouette sitting motionless in his living room armchair. The feed reveals the silhouette matches his own thermal profile from ten minutes in the future, warning him that he is recording his own terminal hypothermia."
+  },
+  {
+   "title": "Lint Filter",
+   "premise": "A woman living alone begins finding folded men's linen handkerchiefs trapped in her dryer drum after every wash cycle. As the pile of unfamiliar fabric grows and the scent of unfamiliar cologne fills her home, she installs a camera pointed at the laundry room to catch an intruder. The footage reveals she spends hours every night methodically pressing and folding the laundry of an imaginary spouse she invented to deter local census workers."
+  },
+  {
+   "title": "Dead Reckoning",
+   "premise": "A late-night delivery driver relies on an outdated offline GPS that repeatedly reroutes him down unpaved, unmarked roads omitted from modern maps. Following the persistent turn-by-turn directions into an overgrown quarry, the voice prompt announces he has reached his final destination. The coordinates mark the exact location where he hid a pedestrian he struck five years ago, programmed into the device by his own guilt-ridden subconscious."
+  },
+  {
+   "title": "Phototropism",
+   "premise": "An urban botanist realizes the indoor houseplant in her windowless apartment is growing away from the high-powered grow lamp and twisting toward an empty corner of the ceiling. When time-lapse footage reveals the leaves actively breathing in sync with invisible exhalations, she inspects the plaster above the corner. She discovers the plant is sustained by carbon dioxide leaking through a hidden microphone vent connecting her flat to an observation room."
+  },
+  {
+   "title": "Off-Record Cadence",
+   "premise": "A court stenographer reviewing high-profile murder trial transcripts notices a recurring rhythmic typo in her notes that spells out the layout of her childhood bedroom. Believing an outside party is hacking her machine's firmware, she brings the raw physical steno rolls to an independent technician. He reveals the transcript is from her own competency hearing, and the testimony she has been typing is the prosecution's case against her."
+  },
+  {
+   "title": "Baker's Dozen",
+   "premise": "A pastry chef finds meticulous pencil annotations inside an antique recipe book that accurately adjust baking temperatures based on sudden drops in local atmospheric pressure. The notes begin predicting catastrophic barometric shifts hours before severe weather strikes her coastal town. When she tests the paper's age, she finds the annotations were written on paper manufactured yesterday using her favorite discontinued ink."
+  },
+  {
+   "title": "Interlock Safety",
+   "premise": "An overnight security guard in an empty office complex watches elevator cab three repeatedly register phantom weight and stop at a locked mechanical mezzanine. Forcing the doors open to confront what he assumes is a trespasser, he finds an empty, identical security desk with monitors running in real-time. The screen shows him standing at the mezzanine doors, but the figure on the display turns around while he remains facing forward."
+  },
+  {
+   "title": "The False Fit",
+   "premise": "A restoration artist piecing together a Victorian jigsaw puzzle discovers a surplus piece that does not belong to the pastoral landscape on the box. As she completes the sky, the extra piece slots perfectly into the center, depicting her own face staring through a barred window. She realizes the puzzle is an intake diagnostic test, and she is the inmate piecing together her memory of the institution."
+  },
+  {
+   "title": "Motion Trigger",
+   "premise": "A remote worker receives motion-activated notifications from his front porch camera showing empty street footage in the dead of night. After inspecting the video's underlying metadata, he notices the background clouds and streetlamp flickers are identical five-second loops running on a server. His front porch does not face a street; his entire home is an enclosed stage set, and the notifications are automated pings to keep him from opening the door."
+  },
+  {
+   "title": "Hex Code Fading",
+   "premise": "An interior decorator hired to repaint a reclusive client's windowless study is given precise instructions to match the walls to a paint chip labeled 'retinal grey.' As she applies the coats, the pigment seems to absorb room light, making the corners look completely flat and non-dimensional. When she reads the chemical label on the custom paint, she realizes it is a sensory-deprivation coating used to condition subjects who are about to lose their sight."
+  },
+  {
+   "title": "Platform Transfer",
+   "premise": "A daily commuter notices the automated voice on her morning train subtly mispronounces the stop names, twisting the phonemes closer to her childhood address with each passing station. When the train fails to stop at the central terminal and barrels into a darkened switchyard, the display boards light up with her personal medical chart. The train is an emergency mobile stroke evaluation unit, and the commute was a simulation to gauge her remaining verbal comprehension."
+  }
+ ],
  "comments_done": {},
  "failures": [
   {
