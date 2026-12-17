@@ -680,6 +680,21 @@
    "quality": 8.333333333333334,
    "privacy": "public",
    "url": "https://youtube.com/shorts/QVpc_8JAdVU"
+  },
+  {
+   "date": "2026-12-17",
+   "slot": 1,
+   "title": "The Locked Door Cipher - Part 4",
+   "topic": "The Locked Door Cipher - Part 4",
+   "kind": "fiction",
+   "summary": "Confronted in the dark hallway, Trent reveals the horrifying truth behind the deadbolted cabin. But an unseen observer might have anticipated every single step.",
+   "ids": {
+    "youtube": "TDYp55A30qw"
+   },
+   "review": false,
+   "quality": null,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/TDYp55A30qw"
   }
  ],
  "used_topics": [
@@ -735,7 +750,8 @@
   "The Watchers (house)",
   "The Man from Taured",
   "Disappearance of Lars Mittank",
-  "Death of Kendrick Johnson"
+  "Death of Kendrick Johnson",
+  "The Locked Door Cipher - Part 4"
  ],
  "topic_pool": [
   {
