@@ -695,6 +695,21 @@
    "quality": null,
    "privacy": "public",
    "url": "https://youtube.com/shorts/TDYp55A30qw"
+  },
+  {
+   "date": "2026-12-18",
+   "slot": 2,
+   "title": "The Unsolved Secret Carved Outside CIA Headquarters",
+   "topic": "Kryptos",
+   "kind": "real",
+   "summary": "On the grounds of CIA headquarters in Langley sits Kryptos, an encrypted copper sculpture that has defied cryptanalysts for decades. While three passages were solved by human ingenuity and computers, its final passage remains one of the world's greatest cryptographic puzzles.",
+   "ids": {
+    "youtube": "an8_dP4ufiA"
+   },
+   "review": false,
+   "quality": 8.0,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/an8_dP4ufiA"
   }
  ],
  "used_topics": [
@@ -751,17 +766,13 @@
   "The Man from Taured",
   "Disappearance of Lars Mittank",
   "Death of Kendrick Johnson",
-  "The Locked Door Cipher - Part 4"
+  "The Locked Door Cipher - Part 4",
+  "Kryptos"
  ],
  "topic_pool": [
   {
    "wiki_title": "Disappearance of Dorothy Arnold",
    "angle": "In 1910, a wealthy New York socialite walked into Central Park in broad daylight and simply vanished off the face of the earth without a single trace.",
-   "status": "unsolved"
-  },
-  {
-   "wiki_title": "Kryptos",
-   "angle": "An enigmatic copper sculpture sits at CIA headquarters in Langley, containing four encrypted messages, the final of which has remained unbroken for decades.",
    "status": "unsolved"
   }
  ],
