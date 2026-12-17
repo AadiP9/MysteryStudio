@@ -640,6 +640,21 @@
    "quality": null,
    "privacy": "public",
    "url": "https://youtube.com/shorts/V9SIQhpWDzo"
+  },
+  {
+   "date": "2026-12-18",
+   "slot": 2,
+   "title": "The 500-Piece Restoration Test (Fiction)",
+   "topic": "The False Fit",
+   "kind": "fiction",
+   "summary": "A puzzle restorer carefully follows three strict handwritten instructions left beside an antique Victorian jigsaw. But when an impossible surplus piece locks into the sky, the true purpose of the assignment comes to light.",
+   "ids": {
+    "youtube": "Sxe-v84lGAQ"
+   },
+   "review": false,
+   "quality": 8.666666666666666,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/Sxe-v84lGAQ"
   }
  ],
  "used_topics": [
@@ -685,7 +700,8 @@
   "The Dial Rule - Part 2",
   "Sleepless Architectures",
   "The Escapement",
-  "The Dial Rule - Part 3"
+  "The Dial Rule - Part 3",
+  "The False Fit"
  ],
  "topic_pool": [
   {
@@ -727,10 +743,6 @@
   {
    "title": "Interlock Safety",
    "premise": "An overnight security guard in an empty office complex watches elevator cab three repeatedly register phantom weight and stop at a locked mechanical mezzanine. Forcing the doors open to confront what he assumes is a trespasser, he finds an empty, identical security desk with monitors running in real-time. The screen shows him standing at the mezzanine doors, but the figure on the display turns around while he remains facing forward."
-  },
-  {
-   "title": "The False Fit",
-   "premise": "A restoration artist piecing together a Victorian jigsaw puzzle discovers a surplus piece that does not belong to the pastoral landscape on the box. As she completes the sky, the extra piece slots perfectly into the center, depicting her own face staring through a barred window. She realizes the puzzle is an intake diagnostic test, and she is the inmate piecing together her memory of the institution."
   },
   {
    "title": "Motion Trigger",
