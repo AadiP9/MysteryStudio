@@ -625,6 +625,21 @@
    "quality": 8.0,
    "privacy": "public",
    "url": "https://youtube.com/shorts/vs2br4ubuI0"
+  },
+  {
+   "date": "2026-12-17",
+   "slot": 1,
+   "title": "The Dial Rule - Part 3",
+   "topic": "The Dial Rule - Part 3",
+   "kind": "fiction",
+   "summary": "Trapped inside the bedroom, Toby desperately tries to bar whatever was mimicking his friend in the hall. But when the vents begin echoing his own backward voice, he realizes the bedroom was never safe.",
+   "ids": {
+    "youtube": "V9SIQhpWDzo"
+   },
+   "review": false,
+   "quality": null,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/V9SIQhpWDzo"
   }
  ],
  "used_topics": [
@@ -669,7 +684,8 @@
   "The Translated Room",
   "The Dial Rule - Part 2",
   "Sleepless Architectures",
-  "The Escapement"
+  "The Escapement",
+  "The Dial Rule - Part 3"
  ],
  "topic_pool": [
   {
