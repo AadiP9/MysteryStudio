@@ -952,6 +952,16 @@
    "ts": 1797403486,
    "stage": "quality",
    "msg": "Script for 'Death of Gloria Ramirez' failed quality gate after 3 revisions. Last problems: [\"Title: 'The Dying Patient Whose Touch Made Doctors Faint' claims her touch made doctors faint, which is contradicted by the source text; staff fell ill due to airborne exposure to fumes and drawn blood, not touch.\", \"Scene 1: 'only to collapse unconscious the moment they got close to her body' overstates a"
+  },
+  {
+   "ts": 1797588015,
+   "stage": "quality",
+   "msg": "black frames 40.4-44.7s; black frames 50.9-54.7s"
+  },
+  {
+   "ts": 1797589093,
+   "stage": "quality",
+   "msg": "Part 5 of 'The Locked Door Cipher' failed the quality gate: [\"Scene 16 repeats Scene 13 verbatim ('Vance enters through the unbolted porch...'), creating a glaring continuity glitch where Vance enters the room twice after already speaking to Julian.\", \"The actual climax/twist (Julian seeing his own dossier labeled 'Subject Two') happens in Scene 15, but gets deflated by the redundant Scene 16 outr"
   }
  ]
 }
