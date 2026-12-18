@@ -710,6 +710,21 @@
    "quality": 8.0,
    "privacy": "public",
    "url": "https://youtube.com/shorts/an8_dP4ufiA"
+  },
+  {
+   "date": "2026-12-19",
+   "slot": 2,
+   "title": "The Central Park Vanishing of Dorothy Arnold",
+   "topic": "Disappearance of Dorothy Arnold",
+   "kind": "real",
+   "summary": "In broad daylight on December 12, 1910, wealthy Manhattan socialite Dorothy Arnold vanished after a walk toward Central Park. Despite private investigators and nationwide headlines, her fate remains one of New York's oldest cold cases.",
+   "ids": {
+    "youtube": "DdIZww3rkKA"
+   },
+   "review": false,
+   "quality": 8.5,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/DdIZww3rkKA"
   }
  ],
  "used_topics": [
@@ -767,15 +782,10 @@
   "Disappearance of Lars Mittank",
   "Death of Kendrick Johnson",
   "The Locked Door Cipher - Part 4",
-  "Kryptos"
+  "Kryptos",
+  "Disappearance of Dorothy Arnold"
  ],
- "topic_pool": [
-  {
-   "wiki_title": "Disappearance of Dorothy Arnold",
-   "angle": "In 1910, a wealthy New York socialite walked into Central Park in broad daylight and simply vanished off the face of the earth without a single trace.",
-   "status": "unsolved"
-  }
- ],
+ "topic_pool": [],
  "comments_done": {
   "UgzlmwqSVJ9NU3e-NgZ4AaABAg": 1797140740,
   "UgzKrP-z1Mo3POm9HL14AaABAg": 1797140767,
