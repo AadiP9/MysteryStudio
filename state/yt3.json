@@ -655,6 +655,21 @@
    "quality": 8.666666666666666,
    "privacy": "public",
    "url": "https://youtube.com/shorts/Sxe-v84lGAQ"
+  },
+  {
+   "date": "2026-12-18",
+   "slot": 1,
+   "title": "The Dial Rule - Part 4",
+   "topic": "The Dial Rule - Part 4",
+   "kind": "fiction",
+   "summary": "Toby uncovers the terrifying truth about the antique radio's numbers. But learning the rules might be too late.",
+   "ids": {
+    "youtube": "C76mLhMeFxI"
+   },
+   "review": false,
+   "quality": null,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/C76mLhMeFxI"
   }
  ],
  "used_topics": [
@@ -701,7 +716,8 @@
   "Sleepless Architectures",
   "The Escapement",
   "The Dial Rule - Part 3",
-  "The False Fit"
+  "The False Fit",
+  "The Dial Rule - Part 4"
  ],
  "topic_pool": [
   {
