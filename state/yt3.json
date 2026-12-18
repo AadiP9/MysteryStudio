@@ -670,6 +670,21 @@
    "quality": null,
    "privacy": "public",
    "url": "https://youtube.com/shorts/C76mLhMeFxI"
+  },
+  {
+   "date": "2026-12-19",
+   "slot": 2,
+   "title": "The Baker's Dozen Warning (Fiction)",
+   "topic": "Baker's Dozen",
+   "kind": "fiction",
+   "summary": "A coastal pastry chef relies on an antique cookbook whose pressure adjustments accurately predict severe storms. But when she tests the age of the margins, the truth turns deeply personal.",
+   "ids": {
+    "youtube": "kdtufGLa7rg"
+   },
+   "review": false,
+   "quality": 8.833333333333334,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/kdtufGLa7rg"
   }
  ],
  "used_topics": [
@@ -717,7 +732,8 @@
   "The Escapement",
   "The Dial Rule - Part 3",
   "The False Fit",
-  "The Dial Rule - Part 4"
+  "The Dial Rule - Part 4",
+  "Baker's Dozen"
  ],
  "topic_pool": [
   {
@@ -751,10 +767,6 @@
   {
    "title": "Off-Record Cadence",
    "premise": "A court stenographer reviewing high-profile murder trial transcripts notices a recurring rhythmic typo in her notes that spells out the layout of her childhood bedroom. Believing an outside party is hacking her machine's firmware, she brings the raw physical steno rolls to an independent technician. He reveals the transcript is from her own competency hearing, and the testimony she has been typing is the prosecution's case against her."
-  },
-  {
-   "title": "Baker's Dozen",
-   "premise": "A pastry chef finds meticulous pencil annotations inside an antique recipe book that accurately adjust baking temperatures based on sudden drops in local atmospheric pressure. The notes begin predicting catastrophic barometric shifts hours before severe weather strikes her coastal town. When she tests the paper's age, she finds the annotations were written on paper manufactured yesterday using her favorite discontinued ink."
   },
   {
    "title": "Interlock Safety",
