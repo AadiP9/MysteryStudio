@@ -188,9 +188,14 @@
      "n": 4,
      "title": "The Staged Trap",
      "summary": "Julian confronts Trent with the stolen investigation logs, only for Trent to reveal he orchestrated the locked-room scene to frame Julian for Vance's murder. As Trent gloats over his airtight frame-up, Julian spots a hidden receiver blinking in the chimney just before Vance's voice crackles over a ceiling speaker."
+    },
+    {
+     "n": 5,
+     "title": "The Final Recording",
+     "summary": "Vance transmits Trent's confession directly to dispatch, exposing that the locked room was a calculated illusion using a weighted wire and sub-floor hatch. As state police surround the cabin, Trent collapses in defeat, while Vance steps back inside carrying the stolen file."
     }
    ],
-   "done": false,
+   "done": true,
    "created": 1797185682
   }
  ]

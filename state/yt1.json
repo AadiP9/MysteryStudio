@@ -725,6 +725,21 @@
    "quality": 8.5,
    "privacy": "public",
    "url": "https://youtube.com/shorts/DdIZww3rkKA"
+  },
+  {
+   "date": "2026-12-19",
+   "slot": 1,
+   "title": "The Locked Door Cipher - Part 5",
+   "topic": "The Locked Door Cipher - Part 5",
+   "kind": "fiction",
+   "summary": "Vance's voice breaks through the silence, shattering Trent's calculated frame-up. As police sirens close in, the truth behind the locked door is finally revealed.",
+   "ids": {
+    "youtube": "MRPvVfHD_MU"
+   },
+   "review": false,
+   "quality": null,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/MRPvVfHD_MU"
   }
  ],
  "used_topics": [
@@ -783,7 +798,8 @@
   "Death of Kendrick Johnson",
   "The Locked Door Cipher - Part 4",
   "Kryptos",
-  "Disappearance of Dorothy Arnold"
+  "Disappearance of Dorothy Arnold",
+  "The Locked Door Cipher - Part 5"
  ],
  "topic_pool": [],
  "comments_done": {
@@ -972,6 +988,11 @@
    "ts": 1797589093,
    "stage": "quality",
    "msg": "Part 5 of 'The Locked Door Cipher' failed the quality gate: [\"Scene 16 repeats Scene 13 verbatim ('Vance enters through the unbolted porch...'), creating a glaring continuity glitch where Vance enters the room twice after already speaking to Julian.\", \"The actual climax/twist (Julian seeing his own dossier labeled 'Subject Two') happens in Scene 15, but gets deflated by the redundant Scene 16 outr"
+  },
+  {
+   "ts": 1797673207,
+   "stage": "quality",
+   "msg": "black frames 41.2-46.1s; black frames 55.0-59.3s"
   }
  ]
 }
