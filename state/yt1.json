@@ -740,6 +740,21 @@
    "quality": null,
    "privacy": "public",
    "url": "https://youtube.com/shorts/MRPvVfHD_MU"
+  },
+  {
+   "date": "2026-12-20",
+   "slot": 2,
+   "title": "The Ghost Ship With Meals Still Cooking",
+   "topic": "Carroll A. Deering",
+   "kind": "real",
+   "summary": "When the commercial schooner Carroll A. Deering ran aground in 1921 with its sails set and meals prepped, every crew member had vanished without a trace.",
+   "ids": {
+    "youtube": "GaWGAal8aK8"
+   },
+   "review": false,
+   "quality": 9.166666666666666,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/GaWGAal8aK8"
   }
  ],
  "used_topics": [
@@ -799,9 +814,126 @@
   "The Locked Door Cipher - Part 4",
   "Kryptos",
   "Disappearance of Dorothy Arnold",
-  "The Locked Door Cipher - Part 5"
+  "The Locked Door Cipher - Part 5",
+  "Carroll A. Deering"
  ],
- "topic_pool": [],
+ "topic_pool": [
+  {
+   "wiki_title": "MV Joyita",
+   "angle": "In 1955, a charter boat was found waterlogged and drifting in the South Pacific with its crew, passengers, and four tons of cargo completely gone, while blood-stained bandages and stalled clocks were left behind.",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "Flannan Isles Lighthouse",
+   "angle": "Three lighthouse keepers vanished without a trace from an isolated Scottish island, leaving behind untouched meals, an overturned chair, and a final cryptic log describing a ferocious storm that never occurred.",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "Peter Bergmann case",
+   "angle": "A man using a fake name arrived in an Irish seaside town, systematically disposed of his personal belongings in public blind spots to erase his identity, and washed ashore dead without a single record of who he was.",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "Flying Tiger Line Flight 739",
+   "angle": "A military charter carrying over 90 U.S. personnel vanished over the Pacific in broad daylight with no distress call, leaving behind only a passing oil tanker's report of a blinding explosion in the sky.",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "2003 Angola Boeing 727 disappearance",
+   "angle": "A massive commercial jetliner began taxiing without tower clearance in Luanda, took off into the sunset with its lights and transponder extinguished, and vanished off the face of the earth.",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "SS Baychimo",
+   "angle": "Trapped and abandoned in Arctic pack ice in 1931, an unmanned 1,300-ton cargo ship broke free and became an elusive phantom vessel, repeatedly sighted drifting across frozen seas for nearly forty years.",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "SS Waratah",
+   "angle": "Dubbed 'Australia's Titanic', a 500-foot passenger liner carrying 211 people steamed into rough seas off the coast of South Africa and evaporated into thin air without leaving a single piece of wreckage.",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "Disappearance of Ray Gricar",
+   "angle": "A veteran district attorney took an unannounced afternoon drive, leaving behind an abandoned car and a laptop dumped in a river with its hard drive intentionally destroyed with military-grade precision.",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "Disappearance of Sneha Anne Philip",
+   "angle": "Last recorded on department-store security cameras on the evening of September 10, 2001, a physician stepped out into Manhattan and vanished right before the chaos of 9/11 erupted blocks away.",
+   "status": "disputed"
+  },
+  {
+   "wiki_title": "Disappearance of Joan Risch",
+   "angle": "A suburban homemaker vanished from her Massachusetts home, leaving a trail of blood, an unplugged telephone receiver, and an eerie library card record showing she had recently borrowed books on missing persons.",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "Circleville letters",
+   "angle": "An entire Ohio town was terrorized for years by an anonymous stalker who mailed letters detailing deeply personal secrets, leading to a deadly car crash and a booby-trapped gun whose triggerer remains unknown.",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "Disappearance of Brandon Swanson",
+   "angle": "While on the phone with his parents attempting to guide them to his stranded vehicle in rural Minnesota, a college student suddenly blurted out an expletive and the line went permanently silent.",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "Disappearance of Trevor Deely",
+   "angle": "After leaving a Christmas party in Dublin, a young man was captured on CCTV walking through a lashing rainstorm, unaware that a shadowy figure in black was stalking just steps behind him before he vanished.",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "Disappearance of Suzy Lamplugh",
+   "angle": "An ambitious London estate agent went to show a home to an unknown client named 'Mr. Kipper', leaving her office door unlocked and her purse in her abandoned car, never to be seen again.",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "Disappearance of Rico Harris",
+   "angle": "A former Harlem Globetrotter vanished along a remote California highway, leaving behind his abandoned car and a cell phone that contained bizarre, disoriented video clips recorded shortly before he disappeared.",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "Disappearance of Harold Holt",
+   "angle": "A sitting Australian Prime Minister walked into the treacherous waters of Cheviot Beach for an afternoon swim and vanished instantly, sparking wild theories ranging from hidden currents to a foreign submarine abduction.",
+   "status": "disputed"
+  },
+  {
+   "wiki_title": "Zebrina (ship)",
+   "angle": "A flat-bottomed sailing schooner was found grounded on a French shoreline in pristine condition with its cargo intact and ship's log fresh, but entirely devoid of its six-man crew.",
+   "status": "unsolved"
+  },
+  {
+   "wiki_title": "Teignmouth Electron",
+   "angle": "An abandoned trimaran was discovered adrift in the Atlantic, containing fake navigational logs and a series of increasingly mad diary entries from an amateur sailor who had faked his round-the-world voyage.",
+   "status": "disputed"
+  },
+  {
+   "wiki_title": "Wow! signal",
+   "angle": "In 1977, an Ohio radio telescope captured a roaring 72-second signal from deep space that perfectly matched the profile of an extraterrestrial transmission, yet decades of listening have yielded only silence.",
+   "status": "disputed"
+  },
+  {
+   "wiki_title": "Bermeja",
+   "angle": "An island off the coast of the Yucatan Peninsula documented on official maritime maps for over three centuries suddenly vanished without a trace, sparking suspicions of deliberate covert cartographic erasure.",
+   "status": "disputed"
+  },
+  {
+   "wiki_title": "Man in the Iron Mask",
+   "angle": "For over thirty years, King Louis XIV kept a solitary prisoner locked away under threat of immediate execution if he ever removed his mask or spoke his true name, leaving historians debating his identity for centuries.",
+   "status": "disputed"
+  },
+  {
+   "wiki_title": "Tunguska event",
+   "angle": "A 1908 blast over Siberia flattened eighty million trees across hundreds of square miles with the force of a massive thermonuclear weapon, yet researchers have never discovered a definitive impact crater or fragment.",
+   "status": "disputed"
+  },
+  {
+   "wiki_title": "L-8 (airship)",
+   "angle": "During a routine wartime patrol off the coast of San Francisco, a naval blimp drifted ashore and crashed into a suburban street with working engines, radio intact, and both pilots completely gone.",
+   "status": "unsolved"
+  }
+ ],
  "comments_done": {
   "UgzlmwqSVJ9NU3e-NgZ4AaABAg": 1797140740,
   "UgzKrP-z1Mo3POm9HL14AaABAg": 1797140767,
@@ -993,6 +1125,11 @@
    "ts": 1797673207,
    "stage": "quality",
    "msg": "black frames 41.2-46.1s; black frames 55.0-59.3s"
+  },
+  {
+   "ts": 1797719511,
+   "stage": "quality",
+   "msg": "Script for 'Khamar-Daban incident' failed quality gate after 3 revisions. Last problems: [\"Accuracy / Overstated certainty in Scene 4: 'At 2,396 meters, the back hiker began screaming, bleeding from his eyes and ears while convulsing.' The source explicitly attributes this dramatic scene solely to survivor Valentina Utochenko's testimony and notes that traumatic memory distortion likely played a r"
   }
  ]
 }
