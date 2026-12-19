@@ -685,6 +685,21 @@
    "quality": 8.833333333333334,
    "privacy": "public",
    "url": "https://youtube.com/shorts/kdtufGLa7rg"
+  },
+  {
+   "date": "2026-12-19",
+   "slot": 1,
+   "title": "The Dial Rule - Part 5",
+   "topic": "The Dial Rule - Part 5",
+   "kind": "fiction",
+   "summary": "Surrounded by copies granted flesh by the radio, Toby makes a desperate bid to reset the counter. But resetting the count to zero carries a price neither of them understood.",
+   "ids": {
+    "youtube": "wLsMed38mD4"
+   },
+   "review": false,
+   "quality": null,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/wLsMed38mD4"
   }
  ],
  "used_topics": [
@@ -733,7 +748,8 @@
   "The Dial Rule - Part 3",
   "The False Fit",
   "The Dial Rule - Part 4",
-  "Baker's Dozen"
+  "Baker's Dozen",
+  "The Dial Rule - Part 5"
  ],
  "topic_pool": [
   {

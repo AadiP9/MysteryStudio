@@ -188,9 +188,14 @@
      "n": 4,
      "title": "The Count Increases",
      "summary": "Toby escapes the bedroom and finds Clara cornered by the porch with a tenant's notebook, revealing that the radio dials summon copies instead of protecting the house. Before they can escape, the radio clicks to four and two identical shadows appear."
+    },
+    {
+     "n": 5,
+     "title": "Zero Remaining",
+     "summary": "Toby realizes the radio's dial brought every replica into physical existence and rushes to turn it to zero. The copies dissolve into mist, but resetting the counter erases Clara as well—and Toby watches in horror as his own body dissolves into static."
     }
    ],
-   "done": false,
+   "done": true,
    "created": 1797105846
   }
  ]
