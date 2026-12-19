@@ -700,6 +700,21 @@
    "quality": null,
    "privacy": "public",
    "url": "https://youtube.com/shorts/wLsMed38mD4"
+  },
+  {
+   "date": "2026-12-20",
+   "slot": 2,
+   "title": "The Court Stenographer Who Decoded Her Own Trial (Fiction)",
+   "topic": "Off-Record Cadence",
+   "kind": "fiction",
+   "summary": "A court stenographer begins noticing that the keystroke errors in her trial transcripts form the floor plan of her childhood home. Seeking answers from a diagnostic technician, she uncovers the chilling reality behind the records.",
+   "ids": {
+    "youtube": "93LFiH9-1oI"
+   },
+   "review": false,
+   "quality": 8.833333333333334,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/93LFiH9-1oI"
   }
  ],
  "used_topics": [
@@ -749,7 +764,8 @@
   "The False Fit",
   "The Dial Rule - Part 4",
   "Baker's Dozen",
-  "The Dial Rule - Part 5"
+  "The Dial Rule - Part 5",
+  "Off-Record Cadence"
  ],
  "topic_pool": [
   {
@@ -779,10 +795,6 @@
   {
    "title": "Phototropism",
    "premise": "An urban botanist realizes the indoor houseplant in her windowless apartment is growing away from the high-powered grow lamp and twisting toward an empty corner of the ceiling. When time-lapse footage reveals the leaves actively breathing in sync with invisible exhalations, she inspects the plaster above the corner. She discovers the plant is sustained by carbon dioxide leaking through a hidden microphone vent connecting her flat to an observation room."
-  },
-  {
-   "title": "Off-Record Cadence",
-   "premise": "A court stenographer reviewing high-profile murder trial transcripts notices a recurring rhythmic typo in her notes that spells out the layout of her childhood bedroom. Believing an outside party is hacking her machine's firmware, she brings the raw physical steno rolls to an independent technician. He reveals the transcript is from her own competency hearing, and the testimony she has been typing is the prosecution's case against her."
   },
   {
    "title": "Interlock Safety",
