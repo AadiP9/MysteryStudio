@@ -755,6 +755,21 @@
    "quality": 9.166666666666666,
    "privacy": "public",
    "url": "https://youtube.com/shorts/GaWGAal8aK8"
+  },
+  {
+   "date": "2026-12-20",
+   "slot": 1,
+   "title": "The Missing Tenant's Phone - Part 1",
+   "topic": "The Missing Tenant's Phone - Part 1",
+   "kind": "fiction",
+   "summary": "Detective Cole investigates an impossible locked-room disappearance inside Julian's home. But the sealed floorboards hold an impossible secret.",
+   "ids": {
+    "youtube": "ULdTBDuCeB0"
+   },
+   "review": false,
+   "quality": null,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/ULdTBDuCeB0"
   }
  ],
  "used_topics": [
@@ -815,7 +830,8 @@
   "Kryptos",
   "Disappearance of Dorothy Arnold",
   "The Locked Door Cipher - Part 5",
-  "Carroll A. Deering"
+  "Carroll A. Deering",
+  "The Missing Tenant's Phone - Part 1"
  ],
  "topic_pool": [
   {

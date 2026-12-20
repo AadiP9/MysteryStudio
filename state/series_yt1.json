@@ -197,6 +197,178 @@
    ],
    "done": true,
    "created": 1797185682
+  },
+  {
+   "id": "f7cf1a94",
+   "bible": {
+    "series_title": "The Missing Tenant's Phone",
+    "logline": "A detective investigating an impossible locked-room disappearance receives a live phone call transmitting from underneath the floor.",
+    "place": "Julian's locked rental",
+    "rooms": [
+     "living_room",
+     "hallway",
+     "bedroom",
+     "porch"
+    ],
+    "mood": "cold",
+    "palette": {
+     "wall_a": "#2b303a",
+     "wall_b": "#1e2229",
+     "floor": "#3d3b3c",
+     "accent": "#d64045",
+     "wood": "#5a4635"
+    },
+    "characters": [
+     {
+      "id": "cole",
+      "name": "Cole",
+      "role": "Lead detective re-examining the sealed house",
+      "voice_style": "male",
+      "look": {
+       "hair": "short",
+       "glasses": false,
+       "outfit_color": "#34495e",
+       "accessory": "scarf"
+      },
+      "voice": [
+       "am_adam",
+       0.95,
+       "en-US-GuyNeural"
+      ],
+      "cap_color": "4DD8C4"
+     },
+     {
+      "id": "clara",
+      "name": "Clara",
+      "role": "The missing tenant's anxious sister",
+      "voice_style": "female",
+      "look": {
+       "hair": "bun",
+       "glasses": true,
+       "outfit_color": "#7f8c8d",
+       "accessory": "none"
+      },
+      "voice": [
+       "af_sarah",
+       0.97,
+       "en-US-AriaNeural"
+      ],
+      "cap_color": "FF7A7A"
+     },
+     {
+      "id": "julian",
+      "name": "Julian",
+      "role": "The missing tenant presumed dead",
+      "voice_style": "male",
+      "look": {
+       "hair": "spiky",
+       "glasses": false,
+       "outfit_color": "#2c3e50",
+       "accessory": "wristband"
+      },
+      "voice": [
+       "am_liam",
+       0.96,
+       "en-US-GuyNeural"
+      ],
+      "cap_color": "8AB4FF"
+     }
+    ],
+    "protagonist": "cole",
+    "twist": "Julian never vanished; he faked his abduction inside a hidden crawlspace to catch Clara breaking in for fraudulent insurance documents.",
+    "parts": [
+     {
+      "n": 1,
+      "title": "The Call Below",
+      "beats": [
+       "Cole inspects Julian's living room where every deadbolt was locked from within.",
+       "Clara insists Julian disappeared mid-sentence during a snowstorm three nights ago.",
+       "Cole spots Julian's handwritten rule pinned near the rug: never answer calls from this address.",
+       "A loud phone vibration begins rattling directly beneath the floorboards."
+      ],
+      "hook": "Julian vanished three days ago from this locked living room.",
+      "cliffhanger": "Julian's phone begins vibrating directly beneath our floorboards.",
+      "poll": {
+       "a": "Pry up the floorboards",
+       "b": "Answer the ringing phone"
+      }
+     },
+     {
+      "n": 2,
+      "title": "Footsteps in Mud",
+      "beats": [
+       "Cole pries up the board to find Julian's phone plugged into a hidden backup battery.",
+       "The caller ID shows the call is being made from the house's landline in the hallway.",
+       "The front door smart-lock disengages with a loud click despite no one being outside.",
+       "Cole turns toward the dark hallway and spots wet footprints leading outward."
+      ],
+      "hook": "The phone stopped ringing the second I touched the screen.",
+      "cliffhanger": "Fresh wet footprints lead out from the dark hallway closet.",
+      "poll": {
+       "a": "Inspect the closet",
+       "b": "Lock the front door"
+      }
+     },
+     {
+      "n": 3,
+      "title": "The Wiretap",
+      "beats": [
+       "Cole approaches the closet while Clara monitors the front door.",
+       "Inside, Cole finds Julian's damp jacket and an active baby monitor transmitting room audio.",
+       "Cole whispers into the mic and hears feedback coming through the bedroom vents.",
+       "The heavy hallway door suddenly slams shut, trapping Cole in total darkness."
+      ],
+      "hook": "The closet wasn't empty—it held an active audio transmitter.",
+      "cliffhanger": "The hallway door slams shut, separating me from Clara's footsteps.",
+      "poll": {
+       "a": "Force the door open",
+       "b": "Search the bedroom exit"
+      }
+     },
+     {
+      "n": 4,
+      "title": "The Second Key",
+      "beats": [
+       "Cole forces the door open to discover the living room empty.",
+       "Clara has vanished, leaving her handbag and unlocked smartphone on the floor.",
+       "A sent text on Clara's screen reads: 'Detective found the wire. End it now.'",
+       "A calm voice suddenly crackles through the hallway intercom system."
+      ],
+      "hook": "Clara was gone, leaving only her unlocked phone behind.",
+      "cliffhanger": "The intercom crackled: Julian's voice told me Clara lied about everything.",
+      "poll": {
+       "a": "Search Clara's bag",
+       "b": "Locate the intercom wire"
+      }
+     },
+     {
+      "n": 5,
+      "title": "The Man Behind the Wall",
+      "beats": [
+       "Cole opens Clara's purse, revealing a forged life insurance policy and duplicate house keys.",
+       "A concealed partition behind the living room bookshelf swings open smoothly.",
+       "Julian steps out unharmed, holding an audio recorder that captured Clara's confession.",
+       "Julian explains the locked-room disappearance was bait to prove Clara was plotting his demise."
+      ],
+      "hook": "Inside Clara's purse was a forged life insurance policy.",
+      "cliffhanger": "Julian stepped out from the bookcase, holding Clara's signed confession.",
+      "poll": {
+       "a": "Arrest Clara on sight",
+       "b": "Interrogate Julian now"
+      }
+     }
+    ],
+    "n_parts": 5
+   },
+   "parts_done": [
+    {
+     "n": 1,
+     "title": "The Call Below",
+     "summary": "Detective Cole and Clara inspect Julian's sealed living room, where all locks were secured from inside. After finding a strange handwritten note warning against answering calls from the house, a phone begins vibrating beneath the floor."
+    }
+   ],
+   "done": false,
+   "created": 1797759722
   }
  ]
 }
