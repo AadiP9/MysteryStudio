@@ -730,6 +730,21 @@
    "quality": null,
    "privacy": "public",
    "url": "https://youtube.com/shorts/jEg_4V5RsQs"
+  },
+  {
+   "date": "2026-12-21",
+   "slot": 2,
+   "title": "Platform Transfer (Fiction)",
+   "topic": "Platform Transfer",
+   "kind": "fiction",
+   "summary": "A daily commuter notices the automated voice on her morning train subtly mispronouncing station names, until the journey takes a terrifying medical turn.",
+   "ids": {
+    "youtube": "LJGKyoIq5Vw"
+   },
+   "review": false,
+   "quality": 8.166666666666666,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/LJGKyoIq5Vw"
   }
  ],
  "used_topics": [
@@ -781,7 +796,8 @@
   "Baker's Dozen",
   "The Dial Rule - Part 5",
   "Off-Record Cadence",
-  "The Door Latch Rule - Part 1"
+  "The Door Latch Rule - Part 1",
+  "Platform Transfer"
  ],
  "topic_pool": [
   {
@@ -791,10 +807,6 @@
   {
    "title": "The Survey Grid",
    "premise": "A municipal surveyor mapping expansion fissures along a quiet suburban cul-de-sac notices the numbered marker stakes shifting several inches closer to his front lawn every dawn. His panic escalates when the shrinking perimeter begins mirroring the blueprint of a maximum-security isolation cell. The final measurement confirms the road outside does not exist, and his entire domestic life is a sensory baseline test conducted in a containment facility."
-  },
-  {
-   "title": "Due Date Protocol",
-   "premise": "An archivist cataloging rare manuscripts in a private library discovers that the checkout slips inside several obscure volumes are signed with the names of people who vanished decades ago. When she cross-references the check-in timestamps with security logs, she realizes the handwriting on every slip belongs to her. The archive is not a repository of books, but a fabricated paper trail she compulsively creates to invent identities for the people she dreams about."
   },
   {
    "title": "Thermal Leak",
@@ -823,10 +835,6 @@
   {
    "title": "Hex Code Fading",
    "premise": "An interior decorator hired to repaint a reclusive client's windowless study is given precise instructions to match the walls to a paint chip labeled 'retinal grey.' As she applies the coats, the pigment seems to absorb room light, making the corners look completely flat and non-dimensional. When she reads the chemical label on the custom paint, she realizes it is a sensory-deprivation coating used to condition subjects who are about to lose their sight."
-  },
-  {
-   "title": "Platform Transfer",
-   "premise": "A daily commuter notices the automated voice on her morning train subtly mispronounces the stop names, twisting the phonemes closer to her childhood address with each passing station. When the train fails to stop at the central terminal and barrels into a darkened switchyard, the display boards light up with her personal medical chart. The train is an emergency mobile stroke evaluation unit, and the commute was a simulation to gauge her remaining verbal comprehension."
   }
  ],
  "comments_done": {
@@ -1015,6 +1023,11 @@
    "ts": 1797378275,
    "stage": "quality",
    "msg": "Part 2 of 'The Dial Rule' failed the quality gate: [\"graphic wording not allowed: ['suffocating']\"]"
+  },
+  {
+   "ts": 1797806895,
+   "stage": "quality",
+   "msg": "Script for 'Due Date Protocol' failed quality gate after 3 revisions. Last problems: [\"Internal contradiction between Scene 1 ('bore the name of someone who vanished decades ago') and Scene 3 ('names that existed nowhere in public records—only in my own restless memories'). If they vanished decades ago, their disappearances are on record; if they only exist in dreams, they never vanished.\", 'Major"
   }
  ]
 }
