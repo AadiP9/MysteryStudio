@@ -770,6 +770,21 @@
    "quality": null,
    "privacy": "public",
    "url": "https://youtube.com/shorts/ULdTBDuCeB0"
+  },
+  {
+   "date": "2026-12-21",
+   "slot": 2,
+   "title": "The Ghost Jetliner That Vanished Over the Atlantic",
+   "topic": "2003 Angola Boeing 727 disappearance",
+   "kind": "real",
+   "summary": "In May 2003, an unpainted Boeing 727 taxied onto an Angolan runway without clearance, took off into the sunset with its lights off, and vanished completely over the Atlantic.",
+   "ids": {
+    "youtube": "jtP--euVGuE"
+   },
+   "review": false,
+   "quality": 8.166666666666666,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/jtP--euVGuE"
   }
  ],
  "used_topics": [
@@ -831,7 +846,8 @@
   "Disappearance of Dorothy Arnold",
   "The Locked Door Cipher - Part 5",
   "Carroll A. Deering",
-  "The Missing Tenant's Phone - Part 1"
+  "The Missing Tenant's Phone - Part 1",
+  "2003 Angola Boeing 727 disappearance"
  ],
  "topic_pool": [
   {
@@ -852,11 +868,6 @@
   {
    "wiki_title": "Flying Tiger Line Flight 739",
    "angle": "A military charter carrying over 90 U.S. personnel vanished over the Pacific in broad daylight with no distress call, leaving behind only a passing oil tanker's report of a blinding explosion in the sky.",
-   "status": "unsolved"
-  },
-  {
-   "wiki_title": "2003 Angola Boeing 727 disappearance",
-   "angle": "A massive commercial jetliner began taxiing without tower clearance in Luanda, took off into the sunset with its lights and transponder extinguished, and vanished off the face of the earth.",
    "status": "unsolved"
   },
   {
