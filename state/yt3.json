@@ -715,6 +715,21 @@
    "quality": 8.833333333333334,
    "privacy": "public",
    "url": "https://youtube.com/shorts/93LFiH9-1oI"
+  },
+  {
+   "date": "2026-12-20",
+   "slot": 1,
+   "title": "The Door Latch Rule - Part 1",
+   "topic": "The Door Latch Rule - Part 1",
+   "kind": "fiction",
+   "summary": "House-sitting his sister's secluded home, Leo discovers an unsettling handwritten rule taped beside the door latch. Then, past midnight, the chime rings.",
+   "ids": {
+    "youtube": "jEg_4V5RsQs"
+   },
+   "review": false,
+   "quality": null,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/jEg_4V5RsQs"
   }
  ],
  "used_topics": [
@@ -765,7 +780,8 @@
   "The Dial Rule - Part 4",
   "Baker's Dozen",
   "The Dial Rule - Part 5",
-  "Off-Record Cadence"
+  "Off-Record Cadence",
+  "The Door Latch Rule - Part 1"
  ],
  "topic_pool": [
   {

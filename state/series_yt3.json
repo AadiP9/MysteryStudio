@@ -197,6 +197,178 @@
    ],
    "done": true,
    "created": 1797105846
+  },
+  {
+   "id": "86c4d6fd",
+   "bible": {
+    "series_title": "The Door Latch Rule",
+    "logline": "While house-sitting for his sister, Leo must follow an unsettling set of nighttime instructions whenever the porch chime rings.",
+    "place": "Sister's House",
+    "rooms": [
+     "hallway",
+     "living_room",
+     "porch",
+     "bedroom"
+    ],
+    "mood": "dread",
+    "palette": {
+     "wall_a": "#1b242a",
+     "wall_b": "#12181d",
+     "floor": "#2c2621",
+     "accent": "#d9534f",
+     "wood": "#3e2723"
+    },
+    "characters": [
+     {
+      "id": "leo",
+      "name": "Leo",
+      "role": "House-sitting younger brother",
+      "voice_style": "male",
+      "look": {
+       "hair": "short",
+       "glasses": false,
+       "outfit_color": "#4a6984",
+       "accessory": "wristband"
+      },
+      "voice": [
+       "am_adam",
+       0.95,
+       "en-US-GuyNeural"
+      ],
+      "cap_color": "4DD8C4"
+     },
+     {
+      "id": "maya",
+      "name": "Maya",
+      "role": "Leo's older sister traveling abroad",
+      "voice_style": "female",
+      "look": {
+       "hair": "bun",
+       "glasses": true,
+       "outfit_color": "#8c7b75",
+       "accessory": "scarf"
+      },
+      "voice": [
+       "af_sarah",
+       0.97,
+       "en-US-AriaNeural"
+      ],
+      "cap_color": "FF7A7A"
+     },
+     {
+      "id": "visitor",
+      "name": "The Mimic",
+      "role": "Entity imitating voices and forms outside the door",
+      "voice_style": "entity",
+      "look": {
+       "hair": "none",
+       "glasses": false,
+       "outfit_color": "#181a1b",
+       "accessory": "none"
+      },
+      "voice": [
+       "am_onyx",
+       0.85,
+       "en-US-ChristopherNeural"
+      ],
+      "cap_color": "8AB4FF"
+     }
+    ],
+    "protagonist": "leo",
+    "twist": "The handwritten rule was planted by the entity so the occupant would touch the latch and trade places with it.",
+    "parts": [
+     {
+      "n": 1,
+      "title": "The First Chime",
+      "beats": [
+       "Leo finds a note taped beside the front deadbolt outlining a strict midnight chime rule.",
+       "The rule says: if someone is visible on the camera, bolt the door; if the porch is empty, slide the latch open.",
+       "At 1:04 AM, the chime rings and the monitor shows Maya shivering outside, begging to be let in.",
+       "Leo knows Maya's flight departed hours ago, but her sobbing voice sounds painfully real."
+      ],
+      "hook": "My sister left one rule: never open if you see her.",
+      "cliffhanger": "His hand hovers over the lock as Maya weeps against the wood.",
+      "poll": {
+       "a": "Slide the deadbolt shut",
+       "b": "Open the door for Maya"
+      }
+     },
+     {
+      "n": 2,
+      "title": "The Empty Step",
+      "beats": [
+       "Leo slides the deadbolt shut, and the weeping on the porch cuts off instantly into silence.",
+       "His phone lights up with a real text message from Maya confirming she just landed overseas.",
+       "At 2:18 AM, the chime rings again, but the porch camera display shows complete empty darkness.",
+       "Following the note, Leo unhooks the chain latch, only to watch thin gray fingers curl over the door's lower frame."
+      ],
+      "hook": "The weeping stopped the instant the deadbolt clicked into place.",
+      "cliffhanger": "Pale fingers curl around the doorframe from an empty porch.",
+      "poll": {
+       "a": "Slam the door immediately",
+       "b": "Look under the doorframe"
+      }
+     },
+     {
+      "n": 3,
+      "title": "The Closet Chime",
+      "beats": [
+       "Leo slams the door shut and retreats into the hallway as soft tapping begins beneath the threshold.",
+       "An outside voice begins perfectly mimicking Leo's ragged breathing and nervous whispers.",
+       "Leo rushes to call Maya, but a muffled phone ringtone answers from inside the hallway coat closet.",
+       "Opening the closet reveals Maya's spare phone playing an audio recording of the rules being recited."
+      ],
+      "hook": "My own voice asked me to unlock the door from outside.",
+      "cliffhanger": "The closet phone was recording him from inside the walls.",
+      "poll": {
+       "a": "Smash the closet phone",
+       "b": "Search behind the coats"
+      }
+     },
+     {
+      "n": 4,
+      "title": "The Scratched Note",
+      "beats": [
+       "Pushing aside the coats, Leo uncovers frantic writing scratched directly into the drywall plaster.",
+       "The real message warns: the thing on the porch wrote the latch note to force contact with the brass handle.",
+       "The hallway air turns freezing cold as the door handle rattles in sync with Leo's heartbeat.",
+       "Leo looks at his right hand and sees the skin turning ash-gray where he gripped the brass latch."
+      ],
+      "hook": "The real note was scratched into the drywall behind the coats.",
+      "cliffhanger": "His fingertips were turning gray right where he touched the latch.",
+      "poll": {
+       "a": "Wrap hands in cloth",
+       "b": "Break through a window"
+      }
+     },
+     {
+      "n": 5,
+      "title": "The Outside View",
+      "beats": [
+       "Leo wraps his numb hands in his shirt to avoid touching any metal fixtures in the hallway.",
+       "The chime sounds continuously as the entity presses its face to the porch glass, identical to Leo.",
+       "The figure on the porch speaks without moving its mouth, thanking Leo for touching the latch.",
+       "The world blurs as the lock turns from inside; Leo blinks and finds himself standing outdoors in the cold night air."
+      ],
+      "hook": "The thing on the porch wore my exact face.",
+      "cliffhanger": "He looked down and realized he was standing outside in the cold.",
+      "poll": {
+       "a": "Knock on the glass",
+       "b": "Run into the dark"
+      }
+     }
+    ],
+    "n_parts": 5
+   },
+   "parts_done": [
+    {
+     "n": 1,
+     "title": "The First Chime",
+     "summary": "Leo finds a handwritten note by the front door with rules on how to respond to the midnight chime. At 1:04 AM, the chime sounds, and the porch camera shows his sister Maya sobbing to be let in, even though she is supposed to be abroad."
+    }
+   ],
+   "done": false,
+   "created": 1797759821
   }
  ]
 }
