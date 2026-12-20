@@ -829,7 +829,12 @@
    "premise": "A daily commuter notices the automated voice on her morning train subtly mispronounces the stop names, twisting the phonemes closer to her childhood address with each passing station. When the train fails to stop at the central terminal and barrels into a darkened switchyard, the display boards light up with her personal medical chart. The train is an emergency mobile stroke evaluation unit, and the commute was a simulation to gauge her remaining verbal comprehension."
   }
  ],
- "comments_done": {},
+ "comments_done": {
+  "Ugz17crO_RPz_kZX8GZ4AaABAg": 1797768461,
+  "UgyskGyOLZW7AjHJlel4AaABAg": 1797768461,
+  "UgyRebFKJTSvRn6oFOF4AaABAg": 1797768461,
+  "UgwDSZ6FEFbE9UXNzxF4AaABAg": 1797768461
+ },
  "failures": [
   {
    "ts": 1793995310,
