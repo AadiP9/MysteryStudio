@@ -800,6 +800,21 @@
    "quality": null,
    "privacy": "public",
    "url": "https://youtube.com/shorts/V5UyYLfFA48"
+  },
+  {
+   "date": "2026-12-22",
+   "slot": 2,
+   "title": "The Former Globetrotter Who Vanished Without a Trace",
+   "topic": "Rico Harris",
+   "kind": "real",
+   "summary": "In October 2014, former basketball standout Rico Harris vanished along a Northern California highway. Investigators recovered his abandoned vehicle and a mysterious cell phone video, but no trace of him has ever been found.",
+   "ids": {
+    "youtube": "_HYwZQYM9gc"
+   },
+   "review": false,
+   "quality": 8.333333333333334,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/_HYwZQYM9gc"
   }
  ],
  "used_topics": [
@@ -863,7 +878,8 @@
   "Carroll A. Deering",
   "The Missing Tenant's Phone - Part 1",
   "2003 Angola Boeing 727 disappearance",
-  "The Missing Tenant's Phone - Part 2"
+  "The Missing Tenant's Phone - Part 2",
+  "Rico Harris"
  ],
  "topic_pool": [
   {
@@ -929,11 +945,6 @@
   {
    "wiki_title": "Disappearance of Suzy Lamplugh",
    "angle": "An ambitious London estate agent went to show a home to an unknown client named 'Mr. Kipper', leaving her office door unlocked and her purse in her abandoned car, never to be seen again.",
-   "status": "unsolved"
-  },
-  {
-   "wiki_title": "Disappearance of Rico Harris",
-   "angle": "A former Harlem Globetrotter vanished along a remote California highway, leaving behind his abandoned car and a cell phone that contained bizarre, disoriented video clips recorded shortly before he disappeared.",
    "status": "unsolved"
   },
   {
