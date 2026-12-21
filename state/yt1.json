@@ -785,6 +785,21 @@
    "quality": 8.166666666666666,
    "privacy": "public",
    "url": "https://youtube.com/shorts/jtP--euVGuE"
+  },
+  {
+   "date": "2026-12-21",
+   "slot": 1,
+   "title": "The Missing Tenant's Phone - Part 2",
+   "topic": "The Missing Tenant's Phone - Part 2",
+   "kind": "fiction",
+   "summary": "Detective Cole uncovers a hidden phone wired beneath the sealed room's floorboards. But when the front door unlocks on its own, wet tracks emerge from the shadows.",
+   "ids": {
+    "youtube": "V5UyYLfFA48"
+   },
+   "review": false,
+   "quality": null,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/V5UyYLfFA48"
   }
  ],
  "used_topics": [
@@ -847,7 +862,8 @@
   "The Locked Door Cipher - Part 5",
   "Carroll A. Deering",
   "The Missing Tenant's Phone - Part 1",
-  "2003 Angola Boeing 727 disappearance"
+  "2003 Angola Boeing 727 disappearance",
+  "The Missing Tenant's Phone - Part 2"
  ],
  "topic_pool": [
   {
