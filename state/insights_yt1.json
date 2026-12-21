@@ -1,165 +1,165 @@
 {
  "working": [
-  "Focusing on real-world missing persons and high-tension vanishing cases (e.g., Amy Bradley, nursing student in snow)",
-  "Using clear, direct framing of the core anomaly in the opening seconds",
-  "Keeping video durations tightly bounded around 50 to 60 seconds",
-  "Covering classic, widely-known historical mysteries alongside lesser-known puzzles",
-  "Maintaining a grounded, suspenseful detective-style tone rather than leaning into the supernatural",
-  "Highlighting physical location details like balconies, snowstorms, and deep ocean anomalies"
+  "Focusing on real-life historical disappearances and unexplained local anomalies",
+  "Using numbers and precise details in titles (e.g., specific dates, unique objects like meals or snow)",
+  "Keeping duration tightly under 60 seconds to maintain high completion rates",
+  "Centering the hook on a bizarre contradiction or an impossible physical state",
+  "Highlighting physical evidence left behind, such as untouched items or odd notes",
+  "Structuring narratives around human tension rather than supernatural elements"
  ],
  "title_formulas": [
-  "The [Location/Context] Mystery of [Name/Subject] - e.g., The Cruise Ship Balcony Mystery of Amy Bradley",
-  "A [Profession/Subject] [Action/Event] and Vanished in [Timeframe] - e.g., A nursing student crashed in the snow and vanished in minutes",
-  "She Disappeared in [Year]... But [Anomalous Fact] - e.g., She Disappeared in 1991… But Her Name Was Still on the Attendance List",
-  "What Happened to [Famous Missing Object/Flight/Event]? - e.g., What Happened to Malaysia Flight 370?",
-  "The Unsolved Mystery of the [Subject] Found [Unusual Location] - e.g., The Unsolved Mystery of the Student Found Inside a Gym Mat"
+  "The [Object/Setting] That [Impossible/Bizarre Action]: The Ghost Ship With Meals Still Cooking",
+  "A [Profession/Role] Who [Routine Action] And Vanished In [Short Timeframe]: A nursing student crashed in the snow and vanished in minutes",
+  "She Disappeared in [Year]... But [Impossible Persistent Fact]: She Disappeared in 1991… But Her Name Was Still on the Attendance List",
+  "The Mystery of [Name] Who [Contradictory Action]: The Cruise Ship Balcony Mystery of Amy Bradley",
+  "An Unexplained [Event] In [Year] That Sparked [Theory Type]: The 1997 deep ocean sound that sparked monster theories"
  ],
  "themes_to_try": [
-  "Anomalous paper trails: people who vanished leaving active employment records, active school registers, or active attendance lists",
-  "Isolated transport vanishings: planes, ships, and vehicles disappearing mid-journey without a trace",
-  "Locked-room style physical disappearances where search perimeters were established immediately with zero exit found",
-  "Unusual modern communication artifacts: strange pre-disappearance messages, voicemails, or digital footprints",
-  "Confusing environmental timelines: sudden weather-related disappearances with contradictory physical evidence",
-  "Cryptic logistical anomalies: misplaced items, impossible timestamps, or impossible physical access routes"
+  "Anomalies found in everyday institutional records (attendance lists, logs, schedules)",
+  "Objects left behind in otherwise pristine, untouched environments",
+  "Bizarre physical evidence discovered long after a disappearance",
+  "Locked-room style puzzles involving vehicles, ships, or isolated structures",
+  "Unexpected clues revealed by ordinary items or mundane routine actions",
+  "Puzzling historical urban anomalies and missing persons with zero forced entry"
  ],
  "avoid": [
-  "Multi-part series formats (e.g., Part 1, Part 3) which suffer severe drop-offs in short-form discovery and retention",
-  "Exceeding 65-70 seconds, which dilutes pacing and harms audience retention metrics",
-  "Covering topics with excessively low search volume or overly obscure local cases without a universal hook",
-  "Slow narrative introductions that spend too much time on biographical background before hitting the central mystery",
-  "Relying on unverified paranormal explanations instead of grounded, investigative detective logic"
+  "Exceeding 60 seconds of runtime, which hurts algorithmic pacing and completion rate",
+  "Relying on supernatural or paranormal conclusions instead of grounded detective logic",
+  "Vague, generic titles that lack a specific hook, date, or strange detail",
+  "Over-serialized multi-part videos (e.g., Part 5) which suffer from severe drop-off",
+  "Topics lacking a central physical mystery or tangible piece of evidence"
  ],
  "ideal_length_seconds": [
-  45,
-  60
+  30,
+  55
  ],
  "our_learnings": [
-  "Our top-performing videos (Amy Bradley, nursing student in snow) hover around 50-63 seconds and feature immediate, high-stakes personal disappearances.",
-  "Multi-part videos ('The Locked Door Cipher - Part 1' and 'Part 3') perform significantly worse, showing that standalone episodic content is much stronger for Shorts discovery.",
-  "Videos under 45 seconds or over 65 seconds tend to underperform compared to our sweet spot of tight 50-second narratives.",
-  "Personalized disappearance and transport mysteries drive much higher daily views and engagement than abstract historical locations or architectural puzzles."
+  "Videos under 55 seconds with punchy pacing consistently outperform longer, slower explorations",
+  "Titles featuring a stark contradiction (e.g., meals still cooking, vanishing in minutes) generate higher initial CTR",
+  "Multi-part naming conventions (like Part 5) heavily underperform compared to standalone, self-contained mystery narratives",
+  "Strong emotional engagement and comments correlate directly with stories involving personal items or abrupt disappearances"
  ],
- "updated": "2026-12-17",
+ "updated": "2026-12-21",
  "own_top": [
   {
+   "title": "The Ghost Ship With Meals Still Cooking",
+   "views": 218,
+   "views_per_day": 158.9,
+   "likes": 6,
+   "comments": 0,
+   "secs": 48,
+   "age_days": 1.4
+  },
+  {
    "title": "The Cruise Ship Balcony Mystery of Amy Bradley",
-   "views": 1305,
-   "views_per_day": 125.4,
+   "views": 1307,
+   "views_per_day": 90.7,
    "likes": 12,
    "comments": 2,
    "secs": 63,
-   "age_days": 10.4
+   "age_days": 14.4
   },
   {
    "title": "A nursing student crashed in the snow and vanished in minutes",
    "views": 1428,
-   "views_per_day": 110.6,
+   "views_per_day": 84.4,
    "likes": 29,
    "comments": 0,
    "secs": 50,
-   "age_days": 12.9
+   "age_days": 16.9
   },
   {
    "title": "The 1997 deep ocean sound that sparked monster theories",
    "views": 1089,
-   "views_per_day": 100.9,
+   "views_per_day": 73.6,
    "likes": 22,
    "comments": 0,
    "secs": 53,
-   "age_days": 10.8
+   "age_days": 14.8
   },
   {
    "title": "The Boy in the Box: America's Unknown Child",
-   "views": 1181,
-   "views_per_day": 86.6,
+   "views": 1183,
+   "views_per_day": 67.1,
    "likes": 26,
    "comments": 0,
    "secs": 55,
-   "age_days": 13.6
-  },
-  {
-   "title": "Three children walked onto an Australian beach in 1966. Then they vanished.",
-   "views": 728,
-   "views_per_day": 74.9,
-   "likes": 10,
-   "comments": 0,
-   "secs": 43,
-   "age_days": 9.7
+   "age_days": 17.6
   }
  ],
  "niche_top": [
   {
    "title": "Niko Bellic's Mysterious Disappearance Before GTA 6",
-   "views": 900634,
-   "views_per_day": 33772.4,
-   "likes": 30594,
-   "comments": 437,
+   "views": 969187,
+   "views_per_day": 31602.1,
+   "likes": 32175,
+   "comments": 468,
    "secs": 53,
-   "age_days": 26.7
+   "age_days": 30.7
   },
   {
    "title": "The mysterious disappearance of Squishy #meoxanh #ohnoteam #cosplay",
-   "views": 645076,
-   "views_per_day": 29497.4,
-   "likes": 3080,
-   "comments": 12,
+   "views": 656352,
+   "views_per_day": 25371.5,
+   "likes": 3116,
+   "comments": 13,
    "secs": 27,
-   "age_days": 21.9
+   "age_days": 25.9
+  },
+  {
+   "title": "A Shark Vomited Up a Human Arm… And Exposed a Murder Mystery 😳",
+   "views": 119530,
+   "views_per_day": 21490.2,
+   "likes": 10042,
+   "comments": 635,
+   "secs": 40,
+   "age_days": 5.6
   },
   {
    "title": "I INVESTIGATED THE MYSTERIOUS DISAPPEARANCE OF FARM ANIMALS… BUT FOUND SOMETHING TERRIFYING!",
-   "views": 307435,
-   "views_per_day": 25252.3,
-   "likes": 2058,
+   "views": 313293,
+   "views_per_day": 19368.6,
+   "likes": 2081,
    "comments": 10,
    "secs": 19,
-   "age_days": 12.2
+   "age_days": 16.2
   },
   {
    "title": "She Disappeared in 1991… But Her Name Was Still on the Attendance List 😨#shorts",
-   "views": 219198,
-   "views_per_day": 23464.9,
-   "likes": 2930,
-   "comments": 102,
+   "views": 220587,
+   "views_per_day": 16533.0,
+   "likes": 2957,
+   "comments": 103,
    "secs": 67,
-   "age_days": 9.3
-  },
-  {
-   "title": "A Mysterious Disappearance Underwater!😱😭 #tocaboca #tocalifeworld #toca #shorts #gaming #tocalife",
-   "views": 89387,
-   "views_per_day": 23408.8,
-   "likes": 290,
-   "comments": 1,
-   "secs": 13,
-   "age_days": 3.8
+   "age_days": 13.3
   },
   {
    "title": "CASO DA MULHER QUE DESAPARECEU NA APARECIDA DO NORTE",
-   "views": 308985,
-   "views_per_day": 19934.7,
-   "likes": 5775,
+   "views": 309993,
+   "views_per_day": 15896.6,
+   "likes": 5789,
    "comments": 131,
    "secs": 60,
-   "age_days": 15.5
+   "age_days": 19.5
   },
   {
-   "title": "The SADDEST roblox player story😭 (Tiffany123maganda9) #roblox #shorts #sadkid246",
-   "views": 626213,
-   "views_per_day": 14166.8,
-   "likes": 16956,
-   "comments": 1989,
-   "secs": 48,
-   "age_days": 44.2
+   "title": "A Mysterious Disappearance Underwater!😱😭 #tocaboca #tocalifeworld #toca #shorts #gaming #tocalife",
+   "views": 105354,
+   "views_per_day": 13473.7,
+   "likes": 349,
+   "comments": 1,
+   "secs": 13,
+   "age_days": 7.8
   },
   {
-   "title": "The Mysterious Disappearance of Asha Degree 😨",
-   "views": 123690,
-   "views_per_day": 11711.5,
-   "likes": 13109,
-   "comments": 972,
-   "secs": 40,
-   "age_days": 10.6
+   "title": "Celebrities Who Went Missing and Were Never Found | Mysterious Disappearances That Remain Unsolved",
+   "views": 49534,
+   "views_per_day": 7995.5,
+   "likes": 671,
+   "comments": 12,
+   "secs": 65,
+   "age_days": 6.2
   }
  ],
- "own_total_views": 11112
+ "own_total_views": 11583
 }
