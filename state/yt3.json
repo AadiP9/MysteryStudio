@@ -745,6 +745,21 @@
    "quality": 8.166666666666666,
    "privacy": "public",
    "url": "https://youtube.com/shorts/LJGKyoIq5Vw"
+  },
+  {
+   "date": "2026-12-21",
+   "slot": 1,
+   "title": "The Door Latch Rule - Part 2",
+   "topic": "The Door Latch Rule - Part 2",
+   "kind": "fiction",
+   "summary": "Leo locks the door against the weeping voice on the porch, but another chime rings in the deep night. He follows the written rules, only to discover something waiting on the step.",
+   "ids": {
+    "youtube": "vc2QSWzv8B4"
+   },
+   "review": false,
+   "quality": null,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/vc2QSWzv8B4"
   }
  ],
  "used_topics": [
@@ -797,7 +812,8 @@
   "The Dial Rule - Part 5",
   "Off-Record Cadence",
   "The Door Latch Rule - Part 1",
-  "Platform Transfer"
+  "Platform Transfer",
+  "The Door Latch Rule - Part 2"
  ],
  "topic_pool": [
   {
