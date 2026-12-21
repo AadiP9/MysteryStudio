@@ -760,6 +760,21 @@
    "quality": null,
    "privacy": "public",
    "url": "https://youtube.com/shorts/vc2QSWzv8B4"
+  },
+  {
+   "date": "2026-12-22",
+   "slot": 2,
+   "title": "Dead Reckoning (Fiction)",
+   "topic": "Dead Reckoning",
+   "kind": "fiction",
+   "summary": "A late-night delivery driver relies on an obsolete GPS device when cell reception dies. But when the route leads down an unmapped dirt road, the destination unlocks a terrifying personal memory.",
+   "ids": {
+    "youtube": "VRNtvx4l5-Q"
+   },
+   "review": false,
+   "quality": 8.666666666666666,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/VRNtvx4l5-Q"
   }
  ],
  "used_topics": [
@@ -813,7 +828,8 @@
   "Off-Record Cadence",
   "The Door Latch Rule - Part 1",
   "Platform Transfer",
-  "The Door Latch Rule - Part 2"
+  "The Door Latch Rule - Part 2",
+  "Dead Reckoning"
  ],
  "topic_pool": [
   {
@@ -831,10 +847,6 @@
   {
    "title": "Lint Filter",
    "premise": "A woman living alone begins finding folded men's linen handkerchiefs trapped in her dryer drum after every wash cycle. As the pile of unfamiliar fabric grows and the scent of unfamiliar cologne fills her home, she installs a camera pointed at the laundry room to catch an intruder. The footage reveals she spends hours every night methodically pressing and folding the laundry of an imaginary spouse she invented to deter local census workers."
-  },
-  {
-   "title": "Dead Reckoning",
-   "premise": "A late-night delivery driver relies on an outdated offline GPS that repeatedly reroutes him down unpaved, unmarked roads omitted from modern maps. Following the persistent turn-by-turn directions into an overgrown quarry, the voice prompt announces he has reached his final destination. The coordinates mark the exact location where he hid a pedestrian he struck five years ago, programmed into the device by his own guilt-ridden subconscious."
   },
   {
    "title": "Phototropism",
