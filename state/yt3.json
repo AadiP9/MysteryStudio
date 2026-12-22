@@ -790,6 +790,21 @@
    "quality": null,
    "privacy": "public",
    "url": "https://youtube.com/shorts/2t67aj-GxXk"
+  },
+  {
+   "date": "2026-12-23",
+   "slot": 2,
+   "title": "The Surveyor Who Found Something Wrong With The Road (Fiction)",
+   "topic": "The Survey Grid",
+   "kind": "fiction",
+   "summary": "A municipal surveyor mapping everyday road fissures notices the marker pins encroaching on his yard each dawn. Found logs document the shrinking perimeter of an impossible cul-de-sac.",
+   "ids": {
+    "youtube": "mKRUGm41t5I"
+   },
+   "review": false,
+   "quality": 9.0,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/mKRUGm41t5I"
   }
  ],
  "used_topics": [
@@ -845,16 +860,13 @@
   "Platform Transfer",
   "The Door Latch Rule - Part 2",
   "Dead Reckoning",
-  "The Door Latch Rule - Part 3"
+  "The Door Latch Rule - Part 3",
+  "The Survey Grid"
  ],
  "topic_pool": [
   {
    "title": "Sleep Hygiene",
    "premise": "A freelance audio editor notices a rhythmic scratching buried beneath the standard white noise track he loops every night to treat his chronic insomnia. When he isolates and amplifies the frequency, he hears a calm voice dictating an itemized list of his daily actions hours before he performs them. The twist reveals the file is not a sleep aid, but the auditory programming log used by his clinical trial monitors to reset his memory each morning."
-  },
-  {
-   "title": "The Survey Grid",
-   "premise": "A municipal surveyor mapping expansion fissures along a quiet suburban cul-de-sac notices the numbered marker stakes shifting several inches closer to his front lawn every dawn. His panic escalates when the shrinking perimeter begins mirroring the blueprint of a maximum-security isolation cell. The final measurement confirms the road outside does not exist, and his entire domestic life is a sensory baseline test conducted in a containment facility."
   },
   {
    "title": "Thermal Leak",
