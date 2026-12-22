@@ -815,6 +815,21 @@
    "quality": 8.333333333333334,
    "privacy": "public",
    "url": "https://youtube.com/shorts/_HYwZQYM9gc"
+  },
+  {
+   "date": "2026-12-22",
+   "slot": 1,
+   "title": "The Missing Tenant's Phone - Part 3",
+   "topic": "The Missing Tenant's Phone - Part 3",
+   "kind": "fiction",
+   "summary": "Detective Cole investigates fresh wet footprints inside the sealed apartment. What he finds in the hallway closet changes everything.",
+   "ids": {
+    "youtube": "hbJSQxZoi5I"
+   },
+   "review": false,
+   "quality": null,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/hbJSQxZoi5I"
   }
  ],
  "used_topics": [
@@ -879,7 +894,8 @@
   "The Missing Tenant's Phone - Part 1",
   "2003 Angola Boeing 727 disappearance",
   "The Missing Tenant's Phone - Part 2",
-  "Rico Harris"
+  "Rico Harris",
+  "The Missing Tenant's Phone - Part 3"
  ],
  "topic_pool": [
   {
