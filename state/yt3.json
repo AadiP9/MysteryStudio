@@ -775,6 +775,21 @@
    "quality": 8.666666666666666,
    "privacy": "public",
    "url": "https://youtube.com/shorts/VRNtvx4l5-Q"
+  },
+  {
+   "date": "2026-12-22",
+   "slot": 1,
+   "title": "The Door Latch Rule - Part 3",
+   "topic": "The Door Latch Rule - Part 3",
+   "kind": "fiction",
+   "summary": "Leo locks out an entity mimicking his own ragged breathing, only to hear a ringtone echoing from inside the hallway coat closet.",
+   "ids": {
+    "youtube": "2t67aj-GxXk"
+   },
+   "review": false,
+   "quality": null,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/2t67aj-GxXk"
   }
  ],
  "used_topics": [
@@ -829,7 +844,8 @@
   "The Door Latch Rule - Part 1",
   "Platform Transfer",
   "The Door Latch Rule - Part 2",
-  "Dead Reckoning"
+  "Dead Reckoning",
+  "The Door Latch Rule - Part 3"
  ],
  "topic_pool": [
   {
