@@ -830,6 +830,21 @@
    "quality": null,
    "privacy": "public",
    "url": "https://youtube.com/shorts/hbJSQxZoi5I"
+  },
+  {
+   "date": "2026-12-23",
+   "slot": 2,
+   "title": "The 1942 Ghost Blimp That Landed Without Its Crew",
+   "topic": "L-8",
+   "kind": "real",
+   "summary": "In August 1942, a US Navy patrol blimp drifted back to the California coast and crash-landed on a residential street. While the engines were running and the doors were open, both pilots were completely gone. Even stranger, their life raft and every parachute were still secured inside.",
+   "ids": {
+    "youtube": "W_s0LYzuOTU"
+   },
+   "review": false,
+   "quality": 8.166666666666666,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/W_s0LYzuOTU"
   }
  ],
  "used_topics": [
@@ -895,7 +910,8 @@
   "2003 Angola Boeing 727 disappearance",
   "The Missing Tenant's Phone - Part 2",
   "Rico Harris",
-  "The Missing Tenant's Phone - Part 3"
+  "The Missing Tenant's Phone - Part 3",
+  "L-8"
  ],
  "topic_pool": [
   {
@@ -997,11 +1013,6 @@
    "wiki_title": "Tunguska event",
    "angle": "A 1908 blast over Siberia flattened eighty million trees across hundreds of square miles with the force of a massive thermonuclear weapon, yet researchers have never discovered a definitive impact crater or fragment.",
    "status": "disputed"
-  },
-  {
-   "wiki_title": "L-8 (airship)",
-   "angle": "During a routine wartime patrol off the coast of San Francisco, a naval blimp drifted ashore and crashed into a suburban street with working engines, radio intact, and both pilots completely gone.",
-   "status": "unsolved"
   }
  ],
  "comments_done": {
