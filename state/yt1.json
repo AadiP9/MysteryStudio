@@ -860,6 +860,21 @@
    "quality": null,
    "privacy": "public",
    "url": "https://youtube.com/shorts/Zu52J7qy4vs"
+  },
+  {
+   "date": "2026-12-24",
+   "slot": 2,
+   "title": "The 1908 Siberian Blast That Left Behind No Crater",
+   "topic": "Tunguska event",
+   "kind": "real",
+   "summary": "In 1908, a colossal explosion in Central Siberia flattened millions of trees over hundreds of square miles. Despite decades of expeditions and seismic evidence, researchers have never recovered a definitive fragment or confirmed crater.",
+   "ids": {
+    "youtube": "lvcQ4yGFFEk"
+   },
+   "review": false,
+   "quality": 8.0,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/lvcQ4yGFFEk"
   }
  ],
  "used_topics": [
@@ -927,7 +942,8 @@
   "Rico Harris",
   "The Missing Tenant's Phone - Part 3",
   "L-8",
-  "The Missing Tenant's Phone - Part 4"
+  "The Missing Tenant's Phone - Part 4",
+  "Tunguska event"
  ],
  "topic_pool": [
   {
@@ -1023,11 +1039,6 @@
   {
    "wiki_title": "Man in the Iron Mask",
    "angle": "For over thirty years, King Louis XIV kept a solitary prisoner locked away under threat of immediate execution if he ever removed his mask or spoke his true name, leaving historians debating his identity for centuries.",
-   "status": "disputed"
-  },
-  {
-   "wiki_title": "Tunguska event",
-   "angle": "A 1908 blast over Siberia flattened eighty million trees across hundreds of square miles with the force of a massive thermonuclear weapon, yet researchers have never discovered a definitive impact crater or fragment.",
    "status": "disputed"
   }
  ],
