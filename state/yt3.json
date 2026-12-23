@@ -820,6 +820,21 @@
    "quality": null,
    "privacy": "public",
    "url": "https://youtube.com/shorts/y6GMiZhydF0"
+  },
+  {
+   "date": "2026-12-24",
+   "slot": 2,
+   "title": "The Thermostat Rule - Part 1 (Fiction)",
+   "topic": "Thermal Leak",
+   "kind": "fiction",
+   "summary": "A retired engineer notices his smart thermostat logging an identical five-degree temperature drop every night at 3:17 AM. When he sets up an infrared camera to locate the cold air draft, the live monitor reveals an anomaly that defies physical laws.",
+   "ids": {
+    "youtube": "57PKG4OgLhU"
+   },
+   "review": false,
+   "quality": 8.666666666666666,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/57PKG4OgLhU"
   }
  ],
  "used_topics": [
@@ -877,7 +892,8 @@
   "Dead Reckoning",
   "The Door Latch Rule - Part 3",
   "The Survey Grid",
-  "The Door Latch Rule - Part 4"
+  "The Door Latch Rule - Part 4",
+  "Thermal Leak"
  ],
  "topic_pool": [
   {
@@ -885,16 +901,8 @@
    "premise": "A freelance audio editor notices a rhythmic scratching buried beneath the standard white noise track he loops every night to treat his chronic insomnia. When he isolates and amplifies the frequency, he hears a calm voice dictating an itemized list of his daily actions hours before he performs them. The twist reveals the file is not a sleep aid, but the auditory programming log used by his clinical trial monitors to reset his memory each morning."
   },
   {
-   "title": "Thermal Leak",
-   "premise": "A retired engineer monitors his smart thermostat, which consistently logs a sudden five-degree temperature drop in his hallway precisely at 3:17 AM. After mounting a thermal camera to locate the cold air draft, he captures an infrared human silhouette sitting motionless in his living room armchair. The feed reveals the silhouette matches his own thermal profile from ten minutes in the future, warning him that he is recording his own terminal hypothermia."
-  },
-  {
    "title": "Lint Filter",
    "premise": "A woman living alone begins finding folded men's linen handkerchiefs trapped in her dryer drum after every wash cycle. As the pile of unfamiliar fabric grows and the scent of unfamiliar cologne fills her home, she installs a camera pointed at the laundry room to catch an intruder. The footage reveals she spends hours every night methodically pressing and folding the laundry of an imaginary spouse she invented to deter local census workers."
-  },
-  {
-   "title": "Phototropism",
-   "premise": "An urban botanist realizes the indoor houseplant in her windowless apartment is growing away from the high-powered grow lamp and twisting toward an empty corner of the ceiling. When time-lapse footage reveals the leaves actively breathing in sync with invisible exhalations, she inspects the plaster above the corner. She discovers the plant is sustained by carbon dioxide leaking through a hidden microphone vent connecting her flat to an observation room."
   },
   {
    "title": "Interlock Safety",
@@ -1101,6 +1109,11 @@
    "ts": 1797806895,
    "stage": "quality",
    "msg": "Script for 'Due Date Protocol' failed quality gate after 3 revisions. Last problems: [\"Internal contradiction between Scene 1 ('bore the name of someone who vanished decades ago') and Scene 3 ('names that existed nowhere in public records—only in my own restless memories'). If they vanished decades ago, their disappearances are on record; if they only exist in dreams, they never vanished.\", 'Major"
+  },
+  {
+   "ts": 1798055055,
+   "stage": "quality",
+   "msg": "black frames 45.1-50.3s"
   }
  ]
 }
