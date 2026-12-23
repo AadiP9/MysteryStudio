@@ -805,6 +805,21 @@
    "quality": 9.0,
    "privacy": "public",
    "url": "https://youtube.com/shorts/mKRUGm41t5I"
+  },
+  {
+   "date": "2026-12-23",
+   "slot": 1,
+   "title": "The Door Latch Rule - Part 4",
+   "topic": "The Door Latch Rule - Part 4",
+   "kind": "fiction",
+   "summary": "Leo uncovers a disturbing warning hidden behind the coat closet wall. As the temperature drops, he makes a terrifying realization about the brass latch.",
+   "ids": {
+    "youtube": "y6GMiZhydF0"
+   },
+   "review": false,
+   "quality": null,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/y6GMiZhydF0"
   }
  ],
  "used_topics": [
@@ -861,7 +876,8 @@
   "The Door Latch Rule - Part 2",
   "Dead Reckoning",
   "The Door Latch Rule - Part 3",
-  "The Survey Grid"
+  "The Survey Grid",
+  "The Door Latch Rule - Part 4"
  ],
  "topic_pool": [
   {
