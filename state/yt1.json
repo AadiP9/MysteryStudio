@@ -845,6 +845,21 @@
    "quality": 8.166666666666666,
    "privacy": "public",
    "url": "https://youtube.com/shorts/W_s0LYzuOTU"
+  },
+  {
+   "date": "2026-12-23",
+   "slot": 1,
+   "title": "The Missing Tenant's Phone - Part 4",
+   "topic": "The Missing Tenant's Phone - Part 4",
+   "kind": "fiction",
+   "summary": "After breaking out of the closet, Cole finds the house deserted and Clara's phone abandoned on the floor. A chilling text message reveals that nothing about the case was an accident.",
+   "ids": {
+    "youtube": "Zu52J7qy4vs"
+   },
+   "review": false,
+   "quality": null,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/Zu52J7qy4vs"
   }
  ],
  "used_topics": [
@@ -911,7 +926,8 @@
   "The Missing Tenant's Phone - Part 2",
   "Rico Harris",
   "The Missing Tenant's Phone - Part 3",
-  "L-8"
+  "L-8",
+  "The Missing Tenant's Phone - Part 4"
  ],
  "topic_pool": [
   {
