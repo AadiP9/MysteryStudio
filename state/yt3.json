@@ -850,6 +850,21 @@
    "quality": null,
    "privacy": "public",
    "url": "https://youtube.com/shorts/UBar1Tgg4h0"
+  },
+  {
+   "date": "2026-12-25",
+   "slot": 2,
+   "title": "The Handkerchiefs in the Dryer Drum (Fiction)",
+   "topic": "Lint Filter",
+   "kind": "fiction",
+   "summary": "She lived completely alone, yet every wash cycle produced folded men's laundry. Installing a night camera revealed a truth far colder than an intruder.",
+   "ids": {
+    "youtube": "DBKdhxEaIEw"
+   },
+   "review": false,
+   "quality": 8.833333333333334,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/DBKdhxEaIEw"
   }
  ],
  "used_topics": [
@@ -909,20 +924,13 @@
   "The Survey Grid",
   "The Door Latch Rule - Part 4",
   "Thermal Leak",
-  "The Door Latch Rule - Part 5"
+  "The Door Latch Rule - Part 5",
+  "Lint Filter"
  ],
  "topic_pool": [
   {
    "title": "Sleep Hygiene",
    "premise": "A freelance audio editor notices a rhythmic scratching buried beneath the standard white noise track he loops every night to treat his chronic insomnia. When he isolates and amplifies the frequency, he hears a calm voice dictating an itemized list of his daily actions hours before he performs them. The twist reveals the file is not a sleep aid, but the auditory programming log used by his clinical trial monitors to reset his memory each morning."
-  },
-  {
-   "title": "Lint Filter",
-   "premise": "A woman living alone begins finding folded men's linen handkerchiefs trapped in her dryer drum after every wash cycle. As the pile of unfamiliar fabric grows and the scent of unfamiliar cologne fills her home, she installs a camera pointed at the laundry room to catch an intruder. The footage reveals she spends hours every night methodically pressing and folding the laundry of an imaginary spouse she invented to deter local census workers."
-  },
-  {
-   "title": "Interlock Safety",
-   "premise": "An overnight security guard in an empty office complex watches elevator cab three repeatedly register phantom weight and stop at a locked mechanical mezzanine. Forcing the doors open to confront what he assumes is a trespasser, he finds an empty, identical security desk with monitors running in real-time. The screen shows him standing at the mezzanine doors, but the figure on the display turns around while he remains facing forward."
   },
   {
    "title": "Motion Trigger",
@@ -1130,6 +1138,11 @@
    "ts": 1798055055,
    "stage": "quality",
    "msg": "black frames 45.1-50.3s"
+  },
+  {
+   "ts": 1798141531,
+   "stage": "quality",
+   "msg": "Script for 'Interlock Safety' failed quality gate after 3 revisions. Last problems: [\"Spatial disconnect between scenes 4 and 5: forcing open elevator hoistway doors should lead into either an elevator cab interior or an open vertical shaft, but scene 5 states 'Beyond the threshold lay an unfinished concrete chamber containing an identical security console', making the physical layout disorienting"
   }
  ]
 }
