@@ -875,6 +875,21 @@
    "quality": 8.0,
    "privacy": "public",
    "url": "https://youtube.com/shorts/lvcQ4yGFFEk"
+  },
+  {
+   "date": "2026-12-24",
+   "slot": 1,
+   "title": "The Missing Tenant's Phone - Part 5",
+   "topic": "The Missing Tenant's Phone - Part 5",
+   "kind": "fiction",
+   "summary": "Detective Cole uncovers Clara's true motives hidden inside her abandoned purse. As the living room walls shift, the truth behind the locked-room mystery finally steps into the light.",
+   "ids": {
+    "youtube": "6yq_CDV6OXk"
+   },
+   "review": false,
+   "quality": null,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/6yq_CDV6OXk"
   }
  ],
  "used_topics": [
@@ -943,7 +958,8 @@
   "The Missing Tenant's Phone - Part 3",
   "L-8",
   "The Missing Tenant's Phone - Part 4",
-  "Tunguska event"
+  "Tunguska event",
+  "The Missing Tenant's Phone - Part 5"
  ],
  "topic_pool": [
   {
