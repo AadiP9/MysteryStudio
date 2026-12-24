@@ -835,6 +835,21 @@
    "quality": 8.666666666666666,
    "privacy": "public",
    "url": "https://youtube.com/shorts/57PKG4OgLhU"
+  },
+  {
+   "date": "2026-12-24",
+   "slot": 1,
+   "title": "The Door Latch Rule - Part 5",
+   "topic": "The Door Latch Rule - Part 5",
+   "kind": "fiction",
+   "summary": "The true meaning behind the handwritten rules reveals itself at the porch door. Leo faces what has been waiting in the dark.",
+   "ids": {
+    "youtube": "UBar1Tgg4h0"
+   },
+   "review": false,
+   "quality": null,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/UBar1Tgg4h0"
   }
  ],
  "used_topics": [
@@ -893,7 +908,8 @@
   "The Door Latch Rule - Part 3",
   "The Survey Grid",
   "The Door Latch Rule - Part 4",
-  "Thermal Leak"
+  "Thermal Leak",
+  "The Door Latch Rule - Part 5"
  ],
  "topic_pool": [
   {
