@@ -890,6 +890,21 @@
    "quality": null,
    "privacy": "public",
    "url": "https://youtube.com/shorts/6yq_CDV6OXk"
+  },
+  {
+   "date": "2026-12-25",
+   "slot": 2,
+   "title": "A Man Walked Into a Dublin Storm in 2000... And Never Came Back",
+   "topic": "Disappearance of Trevor Deely",
+   "kind": "real",
+   "summary": "In December 2000, 22-year-old Trevor Deely vanished while walking home through a violent storm in Dublin. Security cameras captured an unidentified figure waiting outside his office minutes before he disappeared.",
+   "ids": {
+    "youtube": "5-R-7NoCNG4"
+   },
+   "review": false,
+   "quality": 8.0,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/5-R-7NoCNG4"
   }
  ],
  "used_topics": [
@@ -959,7 +974,8 @@
   "L-8",
   "The Missing Tenant's Phone - Part 4",
   "Tunguska event",
-  "The Missing Tenant's Phone - Part 5"
+  "The Missing Tenant's Phone - Part 5",
+  "Disappearance of Trevor Deely"
  ],
  "topic_pool": [
   {
@@ -1015,11 +1031,6 @@
   {
    "wiki_title": "Disappearance of Brandon Swanson",
    "angle": "While on the phone with his parents attempting to guide them to his stranded vehicle in rural Minnesota, a college student suddenly blurted out an expletive and the line went permanently silent.",
-   "status": "unsolved"
-  },
-  {
-   "wiki_title": "Disappearance of Trevor Deely",
-   "angle": "After leaving a Christmas party in Dublin, a young man was captured on CCTV walking through a lashing rainstorm, unaware that a shadowy figure in black was stalking just steps behind him before he vanished.",
    "status": "unsolved"
   },
   {
