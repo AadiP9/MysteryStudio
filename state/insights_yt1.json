@@ -1,165 +1,164 @@
 {
  "working": [
-  "Focusing on real-life historical disappearances and unexplained local anomalies",
-  "Using numbers and precise details in titles (e.g., specific dates, unique objects like meals or snow)",
-  "Keeping duration tightly under 60 seconds to maintain high completion rates",
-  "Centering the hook on a bizarre contradiction or an impossible physical state",
-  "Highlighting physical evidence left behind, such as untouched items or odd notes",
-  "Structuring narratives around human tension rather than supernatural elements"
+  "Focusing on historical or localized environmental puzzles (e.g., unexplained blasts, odd sounds, isolated disappearances) yields steady baseline views around 1K.",
+  "Using clear, curiosity-inducing narrative statements about high-profile missing persons or locked-room scenarios drives solid initial engagement.",
+  "Pacing stories around concrete timeline anomalies (e.g., 'vanished in minutes', 'landed without its crew') keeps retention stable.",
+  "Keeping runtime tightly capped under 60 seconds prevents drop-off compared to multi-part series.",
+  "Tying the mystery to a specific object or physical clue (a phone, a crater, an empty room) makes the hook instantly graspable."
  ],
  "title_formulas": [
-  "The [Object/Setting] That [Impossible/Bizarre Action]: The Ghost Ship With Meals Still Cooking",
-  "A [Profession/Role] Who [Routine Action] And Vanished In [Short Timeframe]: A nursing student crashed in the snow and vanished in minutes",
-  "She Disappeared in [Year]... But [Impossible Persistent Fact]: She Disappeared in 1991… But Her Name Was Still on the Attendance List",
-  "The Mystery of [Name] Who [Contradictory Action]: The Cruise Ship Balcony Mystery of Amy Bradley",
-  "An Unexplained [Event] In [Year] That Sparked [Theory Type]: The 1997 deep ocean sound that sparked monster theories"
+  "The [Year] [Event/Phenomenon] That Left Behind [Impossible Outcome] (e.g., The 1908 Siberian Blast That Left Behind No Crater)",
+  "A [Subject] Walked Into [Location] in [Year]... But Never Exited (e.g., A Diver Entered a Submerged Cave in 2010... But Never Exited)",
+  "The Mystery of [Famous Case] That Still Has No Answer (e.g., The Mystery of the Somerton Man That Still Has No Answer)",
+  "An Ordinary [Object/Item] That Revealed a Terrifying Secret (e.g., An Ordinary Phone Call That Revealed a Terrifying Secret)",
+  "The [Location/Vehicle] That Vanished Without a Trace (e.g., The Flight That Vanished Into Thin Air)"
  ],
  "themes_to_try": [
-  "Anomalies found in everyday institutional records (attendance lists, logs, schedules)",
-  "Objects left behind in otherwise pristine, untouched environments",
-  "Bizarre physical evidence discovered long after a disappearance",
-  "Locked-room style puzzles involving vehicles, ships, or isolated structures",
-  "Unexpected clues revealed by ordinary items or mundane routine actions",
-  "Puzzling historical urban anomalies and missing persons with zero forced entry"
+  "Bizarre physical evidence left behind at crime scenes (unexplained items, singular fingerprints, odd timestamps)",
+  "Unexplained urban anomalies and locked-room puzzles with zero signs of forced entry",
+  "Historical aviation and maritime mysteries involving empty vessels or craft landing unmanned",
+  "Isolated outdoor disappearances where subjects vanished within impossible timeframes",
+  "Cryptic digital or audio recordings that defied conventional explanation",
+  "Unexpected clues found in everyday items (passports, text messages, household objects)"
  ],
  "avoid": [
-  "Exceeding 60 seconds of runtime, which hurts algorithmic pacing and completion rate",
-  "Relying on supernatural or paranormal conclusions instead of grounded detective logic",
-  "Vague, generic titles that lack a specific hook, date, or strange detail",
-  "Over-serialized multi-part videos (e.g., Part 5) which suffer from severe drop-off",
-  "Topics lacking a central physical mystery or tangible piece of evidence"
+  "Multi-part series ('Part 2', 'Part 3') which suffer catastrophic drop-offs in view velocity after the initial entry",
+  "Extending video lengths past 65 seconds, which hurts average percentage viewed in fast-paced mystery niches",
+  "Vague, overly poetic titles that fail to establish a clear narrative puzzle right away",
+  "Relying on supernatural or paranormal framing when tense, clever, logic-based detective angles perform better",
+  "Slow, meandering introductions that take more than 5 seconds to reveal the core conflict"
  ],
  "ideal_length_seconds": [
-  30,
-  55
+  40,
+  58
  ],
  "our_learnings": [
-  "Videos under 55 seconds with punchy pacing consistently outperform longer, slower explorations",
-  "Titles featuring a stark contradiction (e.g., meals still cooking, vanishing in minutes) generate higher initial CTR",
-  "Multi-part naming conventions (like Part 5) heavily underperform compared to standalone, self-contained mystery narratives",
-  "Strong emotional engagement and comments correlate directly with stories involving personal items or abrupt disappearances"
+  "Single-part standalone videos significantly outperform serialized content like 'The Missing Tenant's Phone' parts 2 through 4.",
+  "Videos under 60 seconds consistently achieve higher total views and daily velocity than those stretching into the 70-80 second range.",
+  "Historical and environmental mysteries with definitive, visual anomalies (like missing craters or empty crews) pull much stronger engagement than conceptual or psychological mysteries.",
+  "Titles that emphasize a sharp contrast or temporal impossibility (e.g., vanishing in minutes or landing without a crew) drive higher initial click-through and viewer retention."
  ],
- "updated": "2026-12-21",
+ "updated": "2026-12-24",
  "own_top": [
   {
-   "title": "The Ghost Ship With Meals Still Cooking",
-   "views": 218,
-   "views_per_day": 158.9,
-   "likes": 6,
+   "title": "The 1908 Siberian Blast That Left Behind No Crater",
+   "views": 1021,
+   "views_per_day": 1021.0,
+   "likes": 9,
    "comments": 0,
-   "secs": 48,
-   "age_days": 1.4
+   "secs": 51,
+   "age_days": 1.0
+  },
+  {
+   "title": "The Missing Tenant's Phone - Part 3",
+   "views": 457,
+   "views_per_day": 245.1,
+   "likes": 5,
+   "comments": 0,
+   "secs": 74,
+   "age_days": 1.9
+  },
+  {
+   "title": "The 1942 Ghost Blimp That Landed Without Its Crew",
+   "views": 119,
+   "views_per_day": 80.4,
+   "likes": 1,
+   "comments": 0,
+   "secs": 50,
+   "age_days": 1.5
   },
   {
    "title": "The Cruise Ship Balcony Mystery of Amy Bradley",
    "views": 1307,
-   "views_per_day": 90.7,
-   "likes": 12,
+   "views_per_day": 75.1,
+   "likes": 11,
    "comments": 2,
    "secs": 63,
-   "age_days": 14.4
+   "age_days": 17.4
   },
   {
    "title": "A nursing student crashed in the snow and vanished in minutes",
    "views": 1428,
-   "views_per_day": 84.4,
+   "views_per_day": 71.7,
    "likes": 29,
    "comments": 0,
    "secs": 50,
-   "age_days": 16.9
-  },
-  {
-   "title": "The 1997 deep ocean sound that sparked monster theories",
-   "views": 1089,
-   "views_per_day": 73.6,
-   "likes": 22,
-   "comments": 0,
-   "secs": 53,
-   "age_days": 14.8
-  },
-  {
-   "title": "The Boy in the Box: America's Unknown Child",
-   "views": 1183,
-   "views_per_day": 67.1,
-   "likes": 26,
-   "comments": 0,
-   "secs": 55,
-   "age_days": 17.6
+   "age_days": 19.9
   }
  ],
  "niche_top": [
   {
+   "title": "راز عجیب هواپیمایی که عمداً به اعماق دریا فرستاده شد!",
+   "views": 150246,
+   "views_per_day": 54400.3,
+   "likes": 2716,
+   "comments": 38,
+   "secs": 60,
+   "age_days": 2.8
+  },
+  {
    "title": "Niko Bellic's Mysterious Disappearance Before GTA 6",
-   "views": 969187,
-   "views_per_day": 31602.1,
-   "likes": 32175,
-   "comments": 468,
+   "views": 1017920,
+   "views_per_day": 30230.1,
+   "likes": 33423,
+   "comments": 484,
    "secs": 53,
-   "age_days": 30.7
+   "age_days": 33.7
   },
   {
    "title": "The mysterious disappearance of Squishy #meoxanh #ohnoteam #cosplay",
-   "views": 656352,
-   "views_per_day": 25371.5,
-   "likes": 3116,
+   "views": 659476,
+   "views_per_day": 22840.1,
+   "likes": 3125,
    "comments": 13,
    "secs": 27,
-   "age_days": 25.9
-  },
-  {
-   "title": "A Shark Vomited Up a Human Arm… And Exposed a Murder Mystery 😳",
-   "views": 119530,
-   "views_per_day": 21490.2,
-   "likes": 10042,
-   "comments": 635,
-   "secs": 40,
-   "age_days": 5.6
+   "age_days": 28.9
   },
   {
    "title": "I INVESTIGATED THE MYSTERIOUS DISAPPEARANCE OF FARM ANIMALS… BUT FOUND SOMETHING TERRIFYING!",
-   "views": 313293,
-   "views_per_day": 19368.6,
-   "likes": 2081,
-   "comments": 10,
+   "views": 315553,
+   "views_per_day": 16452.8,
+   "likes": 2090,
+   "comments": 11,
    "secs": 19,
-   "age_days": 16.2
+   "age_days": 19.2
   },
   {
-   "title": "She Disappeared in 1991… But Her Name Was Still on the Attendance List 😨#shorts",
-   "views": 220587,
-   "views_per_day": 16533.0,
-   "likes": 2957,
-   "comments": 103,
-   "secs": 67,
-   "age_days": 13.3
-  },
-  {
-   "title": "CASO DA MULHER QUE DESAPARECEU NA APARECIDA DO NORTE",
-   "views": 309993,
-   "views_per_day": 15896.6,
-   "likes": 5789,
-   "comments": 131,
-   "secs": 60,
-   "age_days": 19.5
+   "title": "A Shark Vomited Up a Human Arm… And Exposed a Murder Mystery 😳",
+   "views": 121805,
+   "views_per_day": 14219.5,
+   "likes": 10269,
+   "comments": 649,
+   "secs": 40,
+   "age_days": 8.6
   },
   {
    "title": "A Mysterious Disappearance Underwater!😱😭 #tocaboca #tocalifeworld #toca #shorts #gaming #tocalife",
-   "views": 105354,
-   "views_per_day": 13473.7,
-   "likes": 349,
+   "views": 107091,
+   "views_per_day": 9894.6,
+   "likes": 358,
    "comments": 1,
    "secs": 13,
-   "age_days": 7.8
+   "age_days": 10.8
   },
   {
-   "title": "Celebrities Who Went Missing and Were Never Found | Mysterious Disappearances That Remain Unsolved",
-   "views": 49534,
-   "views_per_day": 7995.5,
-   "likes": 671,
-   "comments": 12,
-   "secs": 65,
-   "age_days": 6.2
+   "title": "He Disappeared During a 47-Minute Phone Call With His Parents #MysteryStories#RealLifeStories#Shorts",
+   "views": 7745,
+   "views_per_day": 7586.2,
+   "likes": 13,
+   "comments": 0,
+   "secs": 6,
+   "age_days": 1.0
+  },
+  {
+   "title": "Cô Gái Mất Tích Bí Ẩn Trong Khách Sạn",
+   "views": 44001,
+   "views_per_day": 5629.8,
+   "likes": 328,
+   "comments": 5,
+   "secs": 38,
+   "age_days": 7.8
   }
  ],
- "own_total_views": 11583
+ "own_total_views": 13425
 }
