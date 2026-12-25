@@ -920,6 +920,21 @@
    "quality": null,
    "privacy": "public",
    "url": "https://youtube.com/shorts/nD8D9m1wGSk"
+  },
+  {
+   "date": "2026-12-26",
+   "slot": 2,
+   "title": "The District Attorney Who Vanished After One Phone Call",
+   "topic": "Ray Gricar",
+   "kind": "real",
+   "summary": "When a veteran Pennsylvania district attorney left his car behind and vanished in 2005, investigators uncovered a trail of deleted data and unsettling parallels.",
+   "ids": {
+    "youtube": "un6mrYweffU"
+   },
+   "review": false,
+   "quality": 8.666666666666666,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/un6mrYweffU"
   }
  ],
  "used_topics": [
@@ -991,7 +1006,8 @@
   "Tunguska event",
   "The Missing Tenant's Phone - Part 5",
   "Disappearance of Trevor Deely",
-  "The Sealed Room Log - Part 1"
+  "The Sealed Room Log - Part 1",
+  "Ray Gricar"
  ],
  "topic_pool": [
   {
@@ -1022,11 +1038,6 @@
   {
    "wiki_title": "SS Waratah",
    "angle": "Dubbed 'Australia's Titanic', a 500-foot passenger liner carrying 211 people steamed into rough seas off the coast of South Africa and evaporated into thin air without leaving a single piece of wreckage.",
-   "status": "unsolved"
-  },
-  {
-   "wiki_title": "Disappearance of Ray Gricar",
-   "angle": "A veteran district attorney took an unannounced afternoon drive, leaving behind an abandoned car and a laptop dumped in a river with its hard drive intentionally destroyed with military-grade precision.",
    "status": "unsolved"
   },
   {
