@@ -880,6 +880,21 @@
    "quality": null,
    "privacy": "public",
    "url": "https://youtube.com/shorts/4UW84hKymbI"
+  },
+  {
+   "date": "2026-12-26",
+   "slot": 2,
+   "title": "His Sleep Track Logged His Day Before He Woke Up (Fiction)",
+   "topic": "Sleep Hygiene",
+   "kind": "fiction",
+   "summary": "A freelance audio editor relies on a nightly white noise track to cure his chronic insomnia. When an unusual frequency emerges from the background static, he discovers the sound was never meant for sleep.",
+   "ids": {
+    "youtube": "Gf7jpyTTt_w"
+   },
+   "review": false,
+   "quality": 8.833333333333334,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/Gf7jpyTTt_w"
   }
  ],
  "used_topics": [
@@ -941,13 +956,10 @@
   "Thermal Leak",
   "The Door Latch Rule - Part 5",
   "Lint Filter",
-  "The Floorboard Routine - Part 1"
+  "The Floorboard Routine - Part 1",
+  "Sleep Hygiene"
  ],
  "topic_pool": [
-  {
-   "title": "Sleep Hygiene",
-   "premise": "A freelance audio editor notices a rhythmic scratching buried beneath the standard white noise track he loops every night to treat his chronic insomnia. When he isolates and amplifies the frequency, he hears a calm voice dictating an itemized list of his daily actions hours before he performs them. The twist reveals the file is not a sleep aid, but the auditory programming log used by his clinical trial monitors to reset his memory each morning."
-  },
   {
    "title": "Motion Trigger",
    "premise": "A remote worker receives motion-activated notifications from his front porch camera showing empty street footage in the dead of night. After inspecting the video's underlying metadata, he notices the background clouds and streetlamp flickers are identical five-second loops running on a server. His front porch does not face a street; his entire home is an enclosed stage set, and the notifications are automated pings to keep him from opening the door."
