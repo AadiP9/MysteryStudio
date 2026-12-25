@@ -865,6 +865,21 @@
    "quality": 8.833333333333334,
    "privacy": "public",
    "url": "https://youtube.com/shorts/DBKdhxEaIEw"
+  },
+  {
+   "date": "2026-12-25",
+   "slot": 1,
+   "title": "The Floorboard Routine - Part 1",
+   "topic": "The Floorboard Routine - Part 1",
+   "kind": "fiction",
+   "summary": "Mara knows the rules of Apartment 4B by heart, especially the one about the hallway. But tonight, something under the warped oak knocks back.",
+   "ids": {
+    "youtube": "4UW84hKymbI"
+   },
+   "review": false,
+   "quality": null,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/4UW84hKymbI"
   }
  ],
  "used_topics": [
@@ -925,7 +940,8 @@
   "The Door Latch Rule - Part 4",
   "Thermal Leak",
   "The Door Latch Rule - Part 5",
-  "Lint Filter"
+  "Lint Filter",
+  "The Floorboard Routine - Part 1"
  ],
  "topic_pool": [
   {

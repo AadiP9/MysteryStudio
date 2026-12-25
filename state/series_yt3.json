@@ -389,6 +389,172 @@
    ],
    "done": true,
    "created": 1797759821
+  },
+  {
+   "id": "83179237",
+   "bible": {
+    "series_title": "The Floorboard Routine",
+    "logline": "A woman living alone must never step on the third warped floorboard, until a muffled knock from underneath demands she test the rule.",
+    "place": "Apartment 4B",
+    "rooms": [
+     "bedroom",
+     "hallway",
+     "living_room"
+    ],
+    "mood": "dread",
+    "palette": {
+     "wall_a": "#e2ded9",
+     "wall_b": "#d0cbc5",
+     "floor": "#8c6f56",
+     "accent": "#4a525a",
+     "wood": "#6b523c"
+    },
+    "characters": [
+     {
+      "id": "mara",
+      "name": "Mara",
+      "role": "Tenant trying to ignore the sounds",
+      "voice_style": "female",
+      "look": {
+       "hair": "bun",
+       "glasses": false,
+       "outfit_color": "#36454f",
+       "accessory": "none"
+      },
+      "voice": [
+       "af_bella",
+       0.98,
+       "en-US-JennyNeural"
+      ],
+      "cap_color": "4DD8C4"
+     },
+     {
+      "id": "leo",
+      "name": "Leo",
+      "role": "Neighbor across the hall",
+      "voice_style": "male",
+      "look": {
+       "hair": "short",
+       "glasses": true,
+       "outfit_color": "#2c3539",
+       "accessory": "none"
+      },
+      "voice": [
+       "bm_george",
+       0.95,
+       "en-GB-RyanNeural"
+      ],
+      "cap_color": "FF7A7A"
+     },
+     {
+      "id": "underneath",
+      "name": "The Guest",
+      "role": "Entity beneath the floor",
+      "voice_style": "entity",
+      "look": {
+       "hair": "none",
+       "glasses": false,
+       "outfit_color": "#000000",
+       "accessory": "none"
+      },
+      "voice": [
+       "am_onyx",
+       0.85,
+       "en-US-ChristopherNeural"
+      ],
+      "cap_color": "8AB4FF"
+     }
+    ],
+    "protagonist": "mara",
+    "twist": "The apartment has no downstairs; Mara has been living inside a sealed hollow space the entire time.",
+    "parts": [
+     {
+      "n": 1,
+      "title": "Part One: The Third Board",
+      "beats": [
+       "Mara writes down the evening safety rule in her ledger",
+       "She carefully steps over the raised third floorboard in the hallway",
+       "A soft tapping sound echoes precisely from beneath her left foot"
+      ],
+      "hook": "Never place weight on the warped oak near the coat rack.",
+      "cliffhanger": "The tap beneath the floor mimics the exact rhythm of Mara's heartbeat.",
+      "poll": {
+       "a": "Step on the board",
+       "b": "Leave the apartment"
+      }
+     },
+     {
+      "n": 2,
+      "title": "Part Two: Neighborly Advice",
+      "beats": [
+       "Mara knocks on Leo's door to ask about the floor sounds",
+       "Leo refuses to open fully, whispering through a narrow crack",
+       "Leo claims nobody has lived in Apartment 4B for ten years"
+      ],
+      "hook": "He wouldn't open his door all the way.",
+      "cliffhanger": "Leo's voice suddenly comes from behind Mara in the empty hallway.",
+      "poll": {
+       "a": "Trust hallway Leo",
+       "b": "Run back inside"
+      }
+     },
+     {
+      "n": 3,
+      "title": "Part Three: The Scraped Paint",
+      "beats": [
+       "Mara returns inside and finds scratch marks along the baseboards",
+       "The marks form letters spelling out her exact childhood address",
+       "The third floorboard begins to slowly lift upward by itself"
+      ],
+      "hook": "The wood is peeling back like dried skin.",
+      "cliffhanger": "A pale hand reaches up from the dark gap, holding her dropped ledger.",
+      "poll": {
+       "a": "Grab the ledger",
+       "b": "Slam the board down"
+      }
+     },
+     {
+      "n": 4,
+      "title": "Part Four: The Missing Door",
+      "beats": [
+       "Mara panics and runs toward the main exit door to escape",
+       "She finds solid wallpaper covering where the front door used to be",
+       "Leo's voice calls her name from the speakers of her dead phone"
+      ],
+      "hook": "The exit is gone and the walls are closing in.",
+      "cliffhanger": "All the floorboards across the apartment simultaneously snap open.",
+      "poll": {
+       "a": "Hide in the bedroom",
+       "b": "Peer into the gaps"
+      }
+     },
+     {
+      "n": 5,
+      "title": "Part Five: The Foundation",
+      "beats": [
+       "Mara stands in the center as the room tilts downward",
+       "The ceiling lights flicker out to reveal open night sky above",
+       "She looks down and sees miles of empty air beneath her home"
+      ],
+      "hook": "There was never a building underneath us.",
+      "cliffhanger": "The apartment folds shut like a cardboard box in the dark.",
+      "poll": {
+       "a": "Watch the replay",
+       "b": "Share the warning"
+      }
+     }
+    ],
+    "n_parts": 5
+   },
+   "parts_done": [
+    {
+     "n": 1,
+     "title": "Part One: The Third Board",
+     "summary": "Mara records her daily safety rules in her ledger before navigating the apartment hallway late at night. As she carefully steps over the warped third floorboard, a muffled knock from underneath matches her pulse."
+    }
+   ],
+   "done": false,
+   "created": 1798196503
   }
  ]
 }
