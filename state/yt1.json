@@ -905,6 +905,21 @@
    "quality": 8.0,
    "privacy": "public",
    "url": "https://youtube.com/shorts/5-R-7NoCNG4"
+  },
+  {
+   "date": "2026-12-25",
+   "slot": 1,
+   "title": "The Sealed Room Log - Part 1",
+   "topic": "The Sealed Room Log - Part 1",
+   "kind": "fiction",
+   "summary": "An auditor enters Detective Miller's sealed apartment after forty-eight hours of silence. Then, a disconnected thermal printer clicks to life.",
+   "ids": {
+    "youtube": "nD8D9m1wGSk"
+   },
+   "review": false,
+   "quality": null,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/nD8D9m1wGSk"
   }
  ],
  "used_topics": [
@@ -975,7 +990,8 @@
   "The Missing Tenant's Phone - Part 4",
   "Tunguska event",
   "The Missing Tenant's Phone - Part 5",
-  "Disappearance of Trevor Deely"
+  "Disappearance of Trevor Deely",
+  "The Sealed Room Log - Part 1"
  ],
  "topic_pool": [
   {

@@ -389,6 +389,177 @@
    ],
    "done": true,
    "created": 1797759722
+  },
+  {
+   "id": "fdb7ef71",
+   "bible": {
+    "series_title": "The Sealed Room Log",
+    "logline": "An investigator auditing a vanished detective's deadbolted apartment receives real-time messages revealing someone is watching from inside the walls.",
+    "place": "Miller's Sealed Flat",
+    "rooms": [
+     "living_room",
+     "hallway",
+     "bedroom"
+    ],
+    "mood": "tense",
+    "palette": {
+     "wall_a": "#1f2421",
+     "wall_b": "#2d3732",
+     "floor": "#141715",
+     "accent": "#d97736",
+     "wood": "#3a2e2b"
+    },
+    "characters": [
+     {
+      "id": "julian",
+      "name": "Julian",
+      "role": "Junior investigator auditing the locked scene",
+      "voice_style": "male",
+      "look": {
+       "hair": "short",
+       "glasses": true,
+       "outfit_color": "#3b4d61",
+       "accessory": "none"
+      },
+      "voice": [
+       "am_adam",
+       0.95,
+       "en-US-GuyNeural"
+      ],
+      "cap_color": "4DD8C4"
+     },
+     {
+      "id": "vance",
+      "name": "Vance",
+      "role": "Precinct supervisor monitoring via landline",
+      "voice_style": "old_male",
+      "look": {
+       "hair": "cap",
+       "glasses": false,
+       "outfit_color": "#2c302e",
+       "accessory": "scarf"
+      },
+      "voice": [
+       "bm_fable",
+       0.9,
+       "en-GB-RyanNeural"
+      ],
+      "cap_color": "FF7A7A"
+     },
+     {
+      "id": "elena",
+      "name": "Elena",
+      "role": "Superintendent holding the building logbook",
+      "voice_style": "female",
+      "look": {
+       "hair": "bun",
+       "glasses": false,
+       "outfit_color": "#5c4a3e",
+       "accessory": "wristband"
+      },
+      "voice": [
+       "af_heart",
+       0.97,
+       "en-US-JennyNeural"
+      ],
+      "cap_color": "8AB4FF"
+     }
+    ],
+    "protagonist": "julian",
+    "twist": "Detective Miller staged his own disappearance to lure his corrupt supervisor Vance into an inescapable forensic trap.",
+    "parts": [
+     {
+      "n": 1,
+      "title": "The Printed Slip",
+      "beats": [
+       "Julian enters the apartment where Detective Miller vanished behind bolted doors 48 hours ago.",
+       "Elena confirms nobody has entered or exited through the single monitored hallway.",
+       "On Miller's desk, an automated thermal printer suddenly clicks and feeds paper.",
+       "A handwritten note beside it warns: 'Never read incoming transmissions while standing alone.'"
+      ],
+      "hook": "Detective Miller vanished from this apartment without unlocking a single bolt.",
+      "cliffhanger": "The printed slip names the exact color of the folder under my arm.",
+      "poll": {
+       "a": "Burn the printout",
+       "b": "Read the full note"
+      }
+     },
+     {
+      "n": 2,
+      "title": "Under the Floorboard",
+      "beats": [
+       "Julian reads the rest of the slip, which points directly to a loose bedroom floorboard.",
+       "He calls Vance on the desk landline to report the anomaly.",
+       "Vance orders him to freeze and wait outside in the hallway until he arrives.",
+       "Julian spots fresh tool scratches on the bedroom floor and decides to pry the board loose."
+      ],
+      "hook": "The printout predicted my next move before I even took a step.",
+      "cliffhanger": "The cassette tape hidden inside the floorboard was still warm to the touch.",
+      "poll": {
+       "a": "Play the tape now",
+       "b": "Wait for backup"
+      }
+     },
+     {
+      "n": 3,
+      "title": "The Dual Chime",
+      "beats": [
+       "Julian inserts the cassette into Miller's bedside player.",
+       "Miller's recorded voice claims someone inside headquarters has been selling out safehouses.",
+       "In the tape's background audio, an antique grandfather clock strikes three muffled tones.",
+       "Julian realizes the exact same three tones are echoing through Vance's open landline call."
+      ],
+      "hook": "Miller’s recorded voice whispered from the speaker with desperate urgency.",
+      "cliffhanger": "The grandfather clock chiming on tape echoed directly through Vance's telephone receiver.",
+      "poll": {
+       "a": "Hang up immediately",
+       "b": "Keep Vance talking"
+      }
+     },
+     {
+      "n": 4,
+      "title": "The Pinhole Wall",
+      "beats": [
+       "Julian stays on the line, casually asking Vance about his location.",
+       "Vance claims he is stuck at precinct headquarters across town, confirming the lie.",
+       "Julian traces a thin wire from the thermal printer into a hollow ventilation shaft.",
+       "Heavy footsteps echo down the apartment's private outer hallway."
+      ],
+      "hook": "Vance claimed he was at headquarters, but the background noise proved otherwise.",
+      "cliffhanger": "A key scraped against the front deadbolt and slowly began to turn.",
+      "poll": {
+       "a": "Barricade the entryway",
+       "b": "Hide in the bedroom"
+      }
+     },
+     {
+      "n": 5,
+      "title": "The Locked Trap",
+      "beats": [
+       "Julian retreats into the dark bedroom as the front door creaks open.",
+       "Vance enters, clutching a master key and looking for the hidden floorboard cassette.",
+       "Julian triggers the automated security latch Miller rigged to the bedroom frame.",
+       "Steel shutters slam down across the windows, sealing Vance inside as police sirens wail outside."
+      ],
+      "hook": "The front door swung inward, revealing the man who sent me here.",
+      "cliffhanger": "The deadbolt snapped shut from outside, locking Vance inside Miller's inescapable trap.",
+      "poll": {
+       "a": "Wait for backup sirens",
+       "b": "Interrogate Vance now"
+      }
+     }
+    ],
+    "n_parts": 5
+   },
+   "parts_done": [
+    {
+     "n": 1,
+     "title": "The Printed Slip",
+     "summary": "Julian enters Detective Miller's deadbolted apartment to conduct a forensic audit after the detective vanishes without a trace. Superintendent Elena confirms the hallway has been under constant observation. Inside the silent flat, an automated thermal printer suddenly activates and produces a chilling note that proves someone is watching."
+    }
+   ],
+   "done": false,
+   "created": 1798196322
   }
  ]
 }
