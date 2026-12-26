@@ -950,6 +950,21 @@
    "quality": null,
    "privacy": "public",
    "url": "https://youtube.com/shorts/kWIn1G91gOU"
+  },
+  {
+   "date": "2026-12-27",
+   "slot": 2,
+   "title": "The Man Who Methodically Erased His Identity",
+   "topic": "Peter Bergmann case",
+   "kind": "real",
+   "summary": "In June 2009, a man using the alias Peter Bergmann arrived in an Irish town and systematically disposed of his belongings in surveillance blind spots. Over a decade later, his true identity remains completely unknown.",
+   "ids": {
+    "youtube": "OSLBdn-QQgQ"
+   },
+   "review": false,
+   "quality": 8.666666666666666,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/OSLBdn-QQgQ"
   }
  ],
  "used_topics": [
@@ -1023,7 +1038,8 @@
   "Disappearance of Trevor Deely",
   "The Sealed Room Log - Part 1",
   "Ray Gricar",
-  "The Sealed Room Log - Part 2"
+  "The Sealed Room Log - Part 2",
+  "Peter Bergmann case"
  ],
  "topic_pool": [
   {
@@ -1034,11 +1050,6 @@
   {
    "wiki_title": "Flannan Isles Lighthouse",
    "angle": "Three lighthouse keepers vanished without a trace from an isolated Scottish island, leaving behind untouched meals, an overturned chair, and a final cryptic log describing a ferocious storm that never occurred.",
-   "status": "unsolved"
-  },
-  {
-   "wiki_title": "Peter Bergmann case",
-   "angle": "A man using a fake name arrived in an Irish seaside town, systematically disposed of his personal belongings in public blind spots to erase his identity, and washed ashore dead without a single record of who he was.",
    "status": "unsolved"
   },
   {
@@ -1085,11 +1096,6 @@
    "wiki_title": "Disappearance of Harold Holt",
    "angle": "A sitting Australian Prime Minister walked into the treacherous waters of Cheviot Beach for an afternoon swim and vanished instantly, sparking wild theories ranging from hidden currents to a foreign submarine abduction.",
    "status": "disputed"
-  },
-  {
-   "wiki_title": "Zebrina (ship)",
-   "angle": "A flat-bottomed sailing schooner was found grounded on a French shoreline in pristine condition with its cargo intact and ship's log fresh, but entirely devoid of its six-man crew.",
-   "status": "unsolved"
   },
   {
    "wiki_title": "Teignmouth Electron",
