@@ -910,6 +910,21 @@
    "quality": null,
    "privacy": "public",
    "url": "https://youtube.com/shorts/s-g5IwXGl6Q"
+  },
+  {
+   "date": "2026-12-27",
+   "slot": 2,
+   "title": "The Paint Chip Labeled Retinal Grey (Fiction)",
+   "topic": "Hex Code Fading",
+   "kind": "fiction",
+   "summary": "An interior decorator accepts an unusual commission to repaint a windowless room for a reclusive client. But as the dark pigment dries, the room's geometry begins to unravel.",
+   "ids": {
+    "youtube": "Sal_x_fW7Gg"
+   },
+   "review": false,
+   "quality": 8.333333333333334,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/Sal_x_fW7Gg"
   }
  ],
  "used_topics": [
@@ -973,16 +988,13 @@
   "Lint Filter",
   "The Floorboard Routine - Part 1",
   "Sleep Hygiene",
-  "The Floorboard Routine - Part 2"
+  "The Floorboard Routine - Part 2",
+  "Hex Code Fading"
  ],
  "topic_pool": [
   {
    "title": "Motion Trigger",
    "premise": "A remote worker receives motion-activated notifications from his front porch camera showing empty street footage in the dead of night. After inspecting the video's underlying metadata, he notices the background clouds and streetlamp flickers are identical five-second loops running on a server. His front porch does not face a street; his entire home is an enclosed stage set, and the notifications are automated pings to keep him from opening the door."
-  },
-  {
-   "title": "Hex Code Fading",
-   "premise": "An interior decorator hired to repaint a reclusive client's windowless study is given precise instructions to match the walls to a paint chip labeled 'retinal grey.' As she applies the coats, the pigment seems to absorb room light, making the corners look completely flat and non-dimensional. When she reads the chemical label on the custom paint, she realizes it is a sensory-deprivation coating used to condition subjects who are about to lose their sight."
   }
  ],
  "comments_done": {
