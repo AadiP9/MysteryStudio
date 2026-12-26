@@ -895,6 +895,21 @@
    "quality": 8.833333333333334,
    "privacy": "public",
    "url": "https://youtube.com/shorts/Gf7jpyTTt_w"
+  },
+  {
+   "date": "2026-12-26",
+   "slot": 1,
+   "title": "The Floorboard Routine - Part 2",
+   "topic": "The Floorboard Routine - Part 2",
+   "kind": "fiction",
+   "summary": "Mara seeks answers from her neighbor across the hall. But his warning shatters everything she thought she knew.",
+   "ids": {
+    "youtube": "s-g5IwXGl6Q"
+   },
+   "review": false,
+   "quality": null,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/s-g5IwXGl6Q"
   }
  ],
  "used_topics": [
@@ -957,7 +972,8 @@
   "The Door Latch Rule - Part 5",
   "Lint Filter",
   "The Floorboard Routine - Part 1",
-  "Sleep Hygiene"
+  "Sleep Hygiene",
+  "The Floorboard Routine - Part 2"
  ],
  "topic_pool": [
   {
@@ -1171,6 +1187,11 @@
    "ts": 1798141531,
    "stage": "quality",
    "msg": "Script for 'Interlock Safety' failed quality gate after 3 revisions. Last problems: [\"Spatial disconnect between scenes 4 and 5: forcing open elevator hoistway doors should lead into either an elevator cab interior or an open vertical shaft, but scene 5 states 'Beyond the threshold lay an unfinished concrete chamber containing an identical security console', making the physical layout disorienting"
+  },
+  {
+   "ts": 1798281748,
+   "stage": "quality",
+   "msg": "Part 2 of 'The Floorboard Routine' failed the quality gate: [\"The final line in scene 15 lazily copies the plan beat verbatim ('Leo's voice suddenly comes from behind Mara in the empty hallway') rather than dramatizing the scare with actual dialogue or sensory punch.\", \"The 'nobody has lived in 4B for ten years / apartment doesn't exist' reveal is a tired creepypasta cliché that undercuts the uniq"
   }
  ]
 }
