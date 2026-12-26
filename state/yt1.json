@@ -935,6 +935,21 @@
    "quality": 8.666666666666666,
    "privacy": "public",
    "url": "https://youtube.com/shorts/un6mrYweffU"
+  },
+  {
+   "date": "2026-12-26",
+   "slot": 1,
+   "title": "The Sealed Room Log - Part 2",
+   "topic": "The Sealed Room Log - Part 2",
+   "kind": "fiction",
+   "summary": "Julian discovers a cryptic message directing him to a hidden space in the bedroom. Despite urgent orders to evacuate, a disturbing clue beneath the floorboards changes everything.",
+   "ids": {
+    "youtube": "kWIn1G91gOU"
+   },
+   "review": false,
+   "quality": null,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/kWIn1G91gOU"
   }
  ],
  "used_topics": [
@@ -1007,7 +1022,8 @@
   "The Missing Tenant's Phone - Part 5",
   "Disappearance of Trevor Deely",
   "The Sealed Room Log - Part 1",
-  "Ray Gricar"
+  "Ray Gricar",
+  "The Sealed Room Log - Part 2"
  ],
  "topic_pool": [
   {
