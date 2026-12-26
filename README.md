@@ -39,6 +39,47 @@ mysterystudio/
   render.py       camera moves, grade, text cards, crossfades -> ffmpeg
   captions.py     word-highlight ASS captions
   qc.py           resolution, duration, black frames, silence, loudness, blank-frame checks
+
+
+  # Contributing
+
+Contributions are welcome. Bug reports, fixes, tests and documentation all help.
+
+## Set up
+
+You need Python 3.11 and FFmpeg.
+
+```bash
+git clone https://github.com/AadiP9/MysteryStudio.git
+cd MysteryStudio
+pip install -r requirements.txt
+sudo apt install ffmpeg        # Windows: choco install ffmpeg
+```
+
+## Run the tests
+
+No API keys are needed. The tests render real videos, so allow several minutes.
+
+```bash
+python tests/test_run_mock.py
+python tests/test_serial_mock.py
+```
+
+## Good places to help
+
+- Fact-checking accuracy
+- Error handling for free-tier limits and outages
+- Test coverage
+- Setup documentation
+
+## Pull requests
+
+1. Open an issue first for large changes.
+2. Keep each pull request to one change.
+3. Run both tests before submitting.
+4. Never commit API keys, tokens or `.env` files.
+
+By contributing, you agree that your contributions are licensed under the MIT License.
   publish_*.py    YouTube Data API / Instagram + Facebook Reels
   comments.py     triage + replies, flags sensitive comments for you
   cli.py          run | comments | check | report
