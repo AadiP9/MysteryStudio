@@ -980,6 +980,21 @@
    "quality": null,
    "privacy": "public",
    "url": "https://youtube.com/shorts/vlH9FCL5SI4"
+  },
+  {
+   "date": "2026-12-28",
+   "slot": 2,
+   "title": "The 1909 Luxury Liner That Evaporated Without a Trace",
+   "topic": "SS Waratah",
+   "kind": "real",
+   "summary": "In 1909, a massive luxury liner vanished off the coast of South Africa with 211 people on board. Despite extensive searches, not a single piece of wreckage was ever recovered.",
+   "ids": {
+    "youtube": "bUKuWCcx0u8"
+   },
+   "review": false,
+   "quality": 8.333333333333334,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/bUKuWCcx0u8"
   }
  ],
  "used_topics": [
@@ -1055,7 +1070,8 @@
   "Ray Gricar",
   "The Sealed Room Log - Part 2",
   "Peter Bergmann case",
-  "The Sealed Room Log - Part 3"
+  "The Sealed Room Log - Part 3",
+  "SS Waratah"
  ],
  "topic_pool": [
   {
@@ -1076,11 +1092,6 @@
   {
    "wiki_title": "SS Baychimo",
    "angle": "Trapped and abandoned in Arctic pack ice in 1931, an unmanned 1,300-ton cargo ship broke free and became an elusive phantom vessel, repeatedly sighted drifting across frozen seas for nearly forty years.",
-   "status": "unsolved"
-  },
-  {
-   "wiki_title": "SS Waratah",
-   "angle": "Dubbed 'Australia's Titanic', a 500-foot passenger liner carrying 211 people steamed into rough seas off the coast of South Africa and evaporated into thin air without leaving a single piece of wreckage.",
    "status": "unsolved"
   },
   {
