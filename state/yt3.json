@@ -940,6 +940,21 @@
    "quality": null,
    "privacy": "public",
    "url": "https://youtube.com/shorts/3gL6X-dpXrM"
+  },
+  {
+   "date": "2026-12-28",
+   "slot": 2,
+   "title": "The Porch Camera Logged 47 Alerts In Complete Silence (Fiction)",
+   "topic": "Motion Trigger",
+   "kind": "fiction",
+   "summary": "A remote worker receives repetitive motion alerts from his porch camera at night. Examining the metadata reveals a chilling truth about his home.",
+   "ids": {
+    "youtube": "5UCvfBU2Qg8"
+   },
+   "review": false,
+   "quality": 9.0,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/5UCvfBU2Qg8"
   }
  ],
  "used_topics": [
@@ -1005,14 +1020,10 @@
   "Sleep Hygiene",
   "The Floorboard Routine - Part 2",
   "Hex Code Fading",
-  "The Floorboard Routine - Part 3"
+  "The Floorboard Routine - Part 3",
+  "Motion Trigger"
  ],
- "topic_pool": [
-  {
-   "title": "Motion Trigger",
-   "premise": "A remote worker receives motion-activated notifications from his front porch camera showing empty street footage in the dead of night. After inspecting the video's underlying metadata, he notices the background clouds and streetlamp flickers are identical five-second loops running on a server. His front porch does not face a street; his entire home is an enclosed stage set, and the notifications are automated pings to keep him from opening the door."
-  }
- ],
+ "topic_pool": [],
  "comments_done": {
   "Ugz17crO_RPz_kZX8GZ4AaABAg": 1797768461,
   "UgyskGyOLZW7AjHJlel4AaABAg": 1797768461,
