@@ -925,6 +925,21 @@
    "quality": 8.333333333333334,
    "privacy": "public",
    "url": "https://youtube.com/shorts/Sal_x_fW7Gg"
+  },
+  {
+   "date": "2026-12-27",
+   "slot": 1,
+   "title": "The Floorboard Routine - Part 3",
+   "topic": "The Floorboard Routine - Part 3",
+   "kind": "fiction",
+   "summary": "Mara discovers impossible messages carved into her baseboards. Then, the forbidden floorboard begins to move on its own.",
+   "ids": {
+    "youtube": "3gL6X-dpXrM"
+   },
+   "review": false,
+   "quality": null,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/3gL6X-dpXrM"
   }
  ],
  "used_topics": [
@@ -989,7 +1004,8 @@
   "The Floorboard Routine - Part 1",
   "Sleep Hygiene",
   "The Floorboard Routine - Part 2",
-  "Hex Code Fading"
+  "Hex Code Fading",
+  "The Floorboard Routine - Part 3"
  ],
  "topic_pool": [
   {
