@@ -1124,11 +1124,6 @@
    "status": "disputed"
   },
   {
-   "wiki_title": "Bermeja",
-   "angle": "An island off the coast of the Yucatan Peninsula documented on official maritime maps for over three centuries suddenly vanished without a trace, sparking suspicions of deliberate covert cartographic erasure.",
-   "status": "disputed"
-  },
-  {
    "wiki_title": "Man in the Iron Mask",
    "angle": "For over thirty years, King Louis XIV kept a solitary prisoner locked away under threat of immediate execution if he ever removed his mask or spoke his true name, leaving historians debating his identity for centuries.",
    "status": "disputed"
@@ -1331,6 +1326,11 @@
    "ts": 1797719511,
    "stage": "quality",
    "msg": "Script for 'Khamar-Daban incident' failed quality gate after 3 revisions. Last problems: [\"Accuracy / Overstated certainty in Scene 4: 'At 2,396 meters, the back hiker began screaming, bleeding from his eyes and ears while convulsing.' The source explicitly attributes this dramatic scene solely to survivor Valentina Utochenko's testimony and notes that traumatic memory distortion likely played a r"
+  },
+  {
+   "ts": 1798396359,
+   "stage": "production",
+   "msg": "py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 429 Client Error: Too Many Requests for url: https://en.wikipedia.org/w/api.php?action=query&format=json&prop=extracts&explaintext=1&redirects=1&titles=Bermeja&exsectionformat=plain\n"
   }
  ]
 }
