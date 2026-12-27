@@ -965,6 +965,21 @@
    "quality": 8.666666666666666,
    "privacy": "public",
    "url": "https://youtube.com/shorts/OSLBdn-QQgQ"
+  },
+  {
+   "date": "2026-12-27",
+   "slot": 1,
+   "title": "The Sealed Room Log - Part 3",
+   "topic": "The Sealed Room Log - Part 3",
+   "kind": "fiction",
+   "summary": "Julian plays the recovered cassette tape in Detective Miller's deadbolted apartment. A hidden warning reveals deep corruption within the precinct.",
+   "ids": {
+    "youtube": "vlH9FCL5SI4"
+   },
+   "review": false,
+   "quality": null,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/vlH9FCL5SI4"
   }
  ],
  "used_topics": [
@@ -1039,7 +1054,8 @@
   "The Sealed Room Log - Part 1",
   "Ray Gricar",
   "The Sealed Room Log - Part 2",
-  "Peter Bergmann case"
+  "Peter Bergmann case",
+  "The Sealed Room Log - Part 3"
  ],
  "topic_pool": [
   {
