@@ -1,165 +1,164 @@
 {
  "working": [
-  "Episodic series structures like multi-part rules create immediate viewer familiarity and encourage binge-watching across parts",
-  "Focusing on everyday objects acting incorrectly (doors, dials, thermostats) hooks viewers through relatable physical spaces",
-  "Shorts under 50 seconds outperform longer 70+ second formats in audience retention and view velocity",
-  "Creating high-tension mysteries around uncanny domestic anomalies drives strong initial curiosity",
-  "Using clear, rule-based psychological setups builds instant anticipation for what happens when a rule is broken",
-  "Simple, grounded premises based on mundane anomalies keep cognitive load low and pacing fast"
+  "Episodic series format (e.g., Part 1, Part 2) keeps viewers engaged and looking for consecutive videos",
+  "Rule-based horror titles (e.g., 'The Door Latch Rule') create an immediate sense of mystery and structure",
+  "Anomalous everyday object concepts (watches logging steps, unusual floorboards) ground horror in reality",
+  "Descriptive, uncanny premises that disrupt normalcy immediately capture viewer curiosity",
+  "Mid-length storytelling around 40-50 seconds performs efficiently for psychological concepts"
  ],
  "title_formulas": [
   "The [Noun] Rule - Part [Number]",
-  "Her [Object/Action] Logged [Number] [Unit] Before She Woke Up",
-  "The [Profession] Who Found Something Wrong With The [Location]",
-  "They aren't [Common Phenomenon] (Fiction)",
-  "The [Noun] on My [Location] (Fiction)"
+  "Her/His [Everyday Object] Logged [Impossible Event] (Fiction)",
+  "True Horror Story | [Character/Location] | [Horror Subtype]",
+  "The [Household Item] Routine - Part [Number]",
+  "[Uncanny Event Description] #shorts"
  ],
  "themes_to_try": [
-  "Uncanny glitches in modern smart home devices and appliances",
-  "Rules for surviving mundane nocturnal routines in isolated houses",
-  "Unexplained biological anomalies disguised as normal bodily functions",
-  "Subtle workplace horror involving hidden rules in repetitive jobs",
-  "Geographical displacement where familiar local routes change subtly",
-  "Audio-based anomalies involving unusual sounds from adjacent apartments"
+  "Uncanny domestic phenomena and objects that behave incorrectly",
+  "Stolen or replicated identities inside familiar household spaces",
+  "Impossible sensory inputs or tracking metrics (sleep, steps, audio)",
+  "Strict survival rules for ordinary rooms or mundane tasks",
+  "Altered architecture and rooms that do not map correctly",
+  "Unseen entities interacting through walls or routine actions"
  ],
  "avoid": [
-  "Stretching psychological horror narratives past 70 seconds, which tanks view velocity",
-  "Single standalone concepts without serial or episodic framing",
-  "Overly complex narrative setups that delay the core uncanny premise",
-  "Abstract or purely philosophical horror without a grounded physical anchor",
-  "Inconsistent upload pacing for multi-part narrative series"
+  "Excessively long runtimes past 75 seconds which drastically drop completion rates",
+  "One-off standalone concepts without series potential or clear numbering",
+  "Vague titles that fail to highlight a specific rule, anomaly, or object",
+  "Heavy reliance on overly saturated terms without a unique psychological hook",
+  "Lack of immediate stakes within the first five seconds"
  ],
  "ideal_length_seconds": [
-  35,
-  55
+  40,
+  60
  ],
  "our_learnings": [
-  "Multi-part series formats like 'The Door Latch Rule' and 'The Dial Rule' generated our highest view counts and sustained better daily averages",
-  "Videos exceeding 70 seconds suffered from steep drop-offs and low daily view velocity compared to shorter formats",
-  "Standalone fiction concepts under 55 seconds performed noticeably better than our long-form scripted experiments",
-  "Explicitly labeling fiction in titles may slightly suppress curiosity clicks compared to immersive rule-based framing"
+  "Our 'Door Latch Rule' series significantly outperforms standalone fiction pieces, showing audience preference for structured rule-based continuity",
+  "Videos exceeding 70-75 seconds suffer from a sharp decline in daily views and engagement velocity",
+  "Standalone fiction titles without a serialized part identifier struggle to gain algorithmic traction past initial testing",
+  "Shorter narrative hooks under 50 seconds yield better average views per day than longer exposition-heavy scripts"
  ],
- "updated": "2026-12-24",
+ "updated": "2026-12-28",
  "own_top": [
   {
    "title": "The Door Latch Rule - Part 1",
-   "views": 913,
-   "views_per_day": 233.6,
+   "views": 914,
+   "views_per_day": 115.1,
    "likes": 16,
    "comments": 5,
    "secs": 79,
-   "age_days": 3.9
+   "age_days": 7.9
   },
   {
    "title": "The Door Latch Rule - Part 2",
-   "views": 485,
-   "views_per_day": 170.3,
+   "views": 486,
+   "views_per_day": 70.6,
    "likes": 13,
    "comments": 2,
    "secs": 73,
-   "age_days": 2.8
-  },
-  {
-   "title": "The Door Latch Rule - Part 4",
-   "views": 62,
-   "views_per_day": 62.0,
-   "likes": 1,
-   "comments": 0,
-   "secs": 73,
-   "age_days": 1.0
+   "age_days": 6.9
   },
   {
    "title": "The Dial Rule - Part 5",
-   "views": 216,
-   "views_per_day": 44.0,
+   "views": 218,
+   "views_per_day": 24.4,
    "likes": 3,
    "comments": 0,
    "secs": 84,
-   "age_days": 4.9
+   "age_days": 8.9
   },
   {
-   "title": "The Dial Rule - Part 3",
-   "views": 132,
-   "views_per_day": 19.2,
+   "title": "The Floorboard Routine - Part 2",
+   "views": 36,
+   "views_per_day": 18.9,
    "likes": 2,
    "comments": 0,
-   "secs": 76,
-   "age_days": 6.9
+   "secs": 69,
+   "age_days": 1.9
+  },
+  {
+   "title": "The Door Latch Rule - Part 4",
+   "views": 70,
+   "views_per_day": 14.3,
+   "likes": 1,
+   "comments": 0,
+   "secs": 73,
+   "age_days": 4.9
   }
  ],
  "niche_top": [
   {
-   "title": "I Thought You Were Pulling Against Me 🪢",
-   "views": 2678204,
-   "views_per_day": 580528.4,
-   "likes": 26294,
-   "comments": 75,
-   "secs": 60,
-   "age_days": 4.6
+   "title": "Don't Dig More Holes. Dig Deeper 💧 | Motivational Story #shorts",
+   "views": 2593778,
+   "views_per_day": 517306.7,
+   "likes": 24846,
+   "comments": 31,
+   "secs": 57,
+   "age_days": 5.0
   },
   {
    "title": "Bhutiya Bell🔕Bhoot Wala👹 #shorts #bhoot #bhootwala #bhootwalacartoon #youtubeshorts #ytshorts",
-   "views": 14893617,
-   "views_per_day": 537165.6,
-   "likes": 74536,
+   "views": 15673259,
+   "views_per_day": 493467.7,
+   "likes": 77870,
    "comments": 45,
    "secs": 13,
-   "age_days": 27.7
+   "age_days": 31.8
   },
   {
-   "title": "Bhutiya Grandmother | Horror Stories In Hindi | Khooni Monday | Scary Pumpkin | Horrorstories",
-   "views": 18200453,
-   "views_per_day": 406281.4,
-   "likes": 169378,
-   "comments": 718,
-   "secs": 42,
-   "age_days": 44.8
+   "title": "I Thought You Were Pulling Against Me 🪢",
+   "views": 4010986,
+   "views_per_day": 463775.4,
+   "likes": 41941,
+   "comments": 150,
+   "secs": 60,
+   "age_days": 8.6
   },
   {
    "title": "Bhutiya Raja🤴Bhoot Wala Video👻#shorts #bhoot #bhootwala #bhootwalacartoon #youtubeshorts",
-   "views": 6869659,
-   "views_per_day": 404659.4,
-   "likes": 37164,
-   "comments": 23,
+   "views": 8750548,
+   "views_per_day": 416463.5,
+   "likes": 46704,
+   "comments": 27,
    "secs": 16,
-   "age_days": 17.0
+   "age_days": 21.0
   },
   {
    "title": "Ghost Video Bhoot #bhoot bhoot wala cartoon 👹 bhoot vala video #bhoot #shorts #bhootwala #bhootbhoot",
-   "views": 11469543,
-   "views_per_day": 373057.5,
-   "likes": 45406,
-   "comments": 61,
+   "views": 13346340,
+   "views_per_day": 383737.5,
+   "likes": 52286,
+   "comments": 71,
    "secs": 6,
-   "age_days": 30.7
+   "age_days": 34.8
+  },
+  {
+   "title": "Bhutiya Bhoot Wala Amavas ki Raat👻#shorts #bhoot #bhootwala #bhootwalacartoon #youtubeshorts",
+   "views": 3741995,
+   "views_per_day": 219966.2,
+   "likes": 17705,
+   "comments": 18,
+   "secs": 12,
+   "age_days": 17.0
   },
   {
    "title": "Haunted Pita Ke Roop Me Bhoot Haunted Story Horror Story Bhoot Wali Kahani",
-   "views": 6902405,
-   "views_per_day": 193036.9,
-   "likes": 54661,
+   "views": 6905651,
+   "views_per_day": 173543.3,
+   "likes": 54594,
    "comments": 22,
    "secs": 49,
-   "age_days": 35.8
+   "age_days": 39.8
   },
   {
-   "title": "Bhutiya Raat😱Bhoot a wala Video👻 #shorts #bhoot #bhootwala #bhootwalacartoon #youtubeshorts",
-   "views": 2978799,
-   "views_per_day": 186448.7,
-   "likes": 21842,
-   "comments": 31,
+   "title": "Bhoot Wala Video👹#shorts #bhoot #bhootwala #bhootwalacartoon #youtubeshorts #ytshorts #shortsfeed",
+   "views": 5271481,
+   "views_per_day": 160890.2,
+   "likes": 26076,
+   "comments": 19,
    "secs": 16,
-   "age_days": 16.0
-  },
-  {
-   "title": "The CREEPIEST Secret in GTA 6! (Snake Secret)",
-   "views": 6113408,
-   "views_per_day": 184292.1,
-   "likes": 111978,
-   "comments": 385,
-   "secs": 44,
-   "age_days": 33.2
+   "age_days": 32.8
   }
  ],
- "own_total_views": 2722
+ "own_total_views": 2855
 }
