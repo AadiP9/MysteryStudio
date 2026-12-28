@@ -995,6 +995,21 @@
    "quality": 8.333333333333334,
    "privacy": "public",
    "url": "https://youtube.com/shorts/bUKuWCcx0u8"
+  },
+  {
+   "date": "2026-12-28",
+   "slot": 1,
+   "title": "The Sealed Room Log - Part 4",
+   "topic": "The Sealed Room Log - Part 4",
+   "kind": "fiction",
+   "summary": "Julian traps his corrupt supervisor in a lie over the phone line. Meanwhile, someone starts unlocking the front door.",
+   "ids": {
+    "youtube": "0niVVTaGm5o"
+   },
+   "review": false,
+   "quality": null,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/0niVVTaGm5o"
   }
  ],
  "used_topics": [
@@ -1071,7 +1086,8 @@
   "The Sealed Room Log - Part 2",
   "Peter Bergmann case",
   "The Sealed Room Log - Part 3",
-  "SS Waratah"
+  "SS Waratah",
+  "The Sealed Room Log - Part 4"
  ],
  "topic_pool": [
   {
