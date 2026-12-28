@@ -955,6 +955,21 @@
    "quality": 9.0,
    "privacy": "public",
    "url": "https://youtube.com/shorts/5UCvfBU2Qg8"
+  },
+  {
+   "date": "2026-12-28",
+   "slot": 1,
+   "title": "The Floorboard Routine - Part 4",
+   "topic": "The Floorboard Routine - Part 4",
+   "kind": "fiction",
+   "summary": "Mara tries to escape her apartment only to discover that the exit has vanished completely. Trapped inside the shifting walls, she hears a familiar voice calling from an impossible place.",
+   "ids": {
+    "youtube": "iqm68VEWpw8"
+   },
+   "review": false,
+   "quality": null,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/iqm68VEWpw8"
   }
  ],
  "used_topics": [
@@ -1021,7 +1036,8 @@
   "The Floorboard Routine - Part 2",
   "Hex Code Fading",
   "The Floorboard Routine - Part 3",
-  "Motion Trigger"
+  "Motion Trigger",
+  "The Floorboard Routine - Part 4"
  ],
  "topic_pool": [],
  "comments_done": {
