@@ -970,6 +970,21 @@
    "quality": null,
    "privacy": "public",
    "url": "https://youtube.com/shorts/iqm68VEWpw8"
+  },
+  {
+   "date": "2026-12-29",
+   "slot": 2,
+   "title": "Why Were the Dandelions Tracking His Footsteps? (Fiction)",
+   "topic": "Indexing the Lawn",
+   "kind": "fiction",
+   "summary": "A retired botanist notices the weeds in his suburban yard folding in unnatural rhythms. When he investigates, he uncovers an unsettling domestic truth hidden right beneath his feet.",
+   "ids": {
+    "youtube": "V8NgyP9fZIE"
+   },
+   "review": false,
+   "quality": 8.666666666666666,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/V8NgyP9fZIE"
   }
  ],
  "used_topics": [
@@ -1037,9 +1052,67 @@
   "Hex Code Fading",
   "The Floorboard Routine - Part 3",
   "Motion Trigger",
-  "The Floorboard Routine - Part 4"
+  "The Floorboard Routine - Part 4",
+  "Indexing the Lawn"
  ],
- "topic_pool": [],
+ "topic_pool": [
+  {
+   "title": "The Calibration Log",
+   "premise": "An acoustic surveyor is hired to test the ambient noise levels in a newly renovated, windowless luxury flat. Each night, his decibel meter registers the distinct rhythm of shallow breathing precisely half an inch behind his left ear whenever he turns toward the exit. The twist is that the readings aren't detecting an intruder, but his own vitals being captured and rebroadcast by micro-haptic walls—the test isn't for the apartment, but to measure whether his sensory processing has stabilized enough to be released from psychiatric observation."
+  },
+  {
+   "title": "Peripheral Drift",
+   "premise": "A night-shift digital proofreader notices the kerning in mundane corporate manuals subtly shifts to spell out his room number across several paragraphs. Convinced a coworker is using network exploits to harass him, he follows the linguistic pattern to an encrypted company directory file. The twist is that the text is an automated cognitive-stability test run by his telemetry implant, and the anomalies only exist because his optic nerve is failing to decode basic digital fonts."
+  },
+  {
+   "title": "The Hemline Rule",
+   "premise": "An alteration tailor receives the same wool overcoat on consecutive Mondays, each time with instructions to raise the hem by precisely two millimeters. While unpicking the latest seam, she discovers the interior basting thread is made of braided human hair that perfectly matches her own. The twist is that the garment is her own childhood coat, which she has been obsessively altering and re-tailoring in a dissociative loop to avoid acknowledging the eviction notice pinned to her shop door."
+  },
+  {
+   "title": "Sounding Depth",
+   "premise": "A municipal inspector uses an acoustic listening stick to trace an unmapped pipe vibrating beneath a deserted suburban cul-de-sac. The subterranean tapping slowly syncs into a rhythmic cadence that mirrors the exact irregular heartbeat he has felt in his chest since a childhood surgery. The twist is that the pipe is completely dry; the acoustic stick is transmitting the mechanical echo of his own artificial valve through his hands, revealing his escalating tactile hallucinations."
+  },
+  {
+   "title": "The Leftover Cup",
+   "premise": "A solitary barista opening a locked cafe finds a ceramic mug filled with tea dregs smelling of cloves left on the counter every morning. Surveillance footage shows the counter remaining entirely empty throughout the night, yet the liquid and its scent are physically real at dawn. The twist is that the clove aroma is the warning additive mixed into the building's utility gas supply, and his routine of 'opening the shop' is a hallucination masking the fact that he fell unconscious by the leak hours ago."
+  },
+  {
+   "title": "The Sub-Basement Ledger",
+   "premise": "An archivist cataloging old blueprints for a corporate tower notices the central utility shaft appears to shrink by two inches in every decade's revised plans. Searching behind a drywall panel in his basement office, he uncovers a narrow crawlspace stocked with freshly manufactured stationery bearing tomorrow's date. The twist is that the building isn't shrinking; management has been slowly moving the modular partitions inward week by week to manipulate him into resigning under the weight of claustrophobia."
+  },
+  {
+   "title": "The Courtesy Shuttle",
+   "premise": "A commuter boards an airport parking shuttle in heavy midnight fog, only to find the vehicle driving in an identical four-block circuit without stopping. When he steps forward to confront the silent driver, the dashboard navigation system displays his childhood home address as the final destination. The twist is that the shuttle is an autonomous memory-care transit loop designed to keep wandering residents calm until their nighttime sedation takes effect."
+  },
+  {
+   "title": "The Sump Pump Count",
+   "premise": "During a torrential week, a homeowner realizes his basement sump pump triggers its noisy drain cycle only when he sits down on his living room sofa. Suspicious of unauthorized plumbing tie-ins from next door, he digs down to the underground discharge line and finds it capped with hardened cement. The twist is that the pump was removed years ago, and the thrumming vibration is the life-support equipment running next door through the shared foundation."
+  },
+  {
+   "title": "The Specimen Jar",
+   "premise": "A biology teacher finds an unlabeled jar in a disused storeroom containing an organic specimen that appears to reorient itself toward him whenever his back is turned. He takes meticulous measurements over several weeks, charting tiny angle changes that correspond to the movement of footsteps in the room above. The twist is that the jar contains a standard inert wax model; the building's shifting foundation has been warping the old wooden floorboards, tilting the shelf under his own shifting weight."
+  },
+  {
+   "title": "The Window Washer's Harness",
+   "premise": "A high-rise window cleaner notices that the one-way mirrored glass on the 38th floor displays an impeccably furnished, active office that completely vanishes when he looks through a non-tinted pane beside it. Determined to inspect the discrepancy, he presses his face against the reflective glass, only to see his harness hanging empty from the crane above. The twist is that he is an aerospace trainee inside a high-altitude visual simulator designed to measure spatial disorientation."
+  },
+  {
+   "title": "Micro-Fissure",
+   "premise": "A home inspector tracks a network of hairline ceiling cracks across three disconnected rooms, noticing they form identical branch angles down to the millimeter. When he traces the pattern's epicentre in the attic, he discovers the fissures aren't caused by structural settling, but by deliberate precision incisions. The twist is that the previous homeowner cut the micro-grooves into the plaster to map out the exact blind spots of the surveillance lenses hidden in the ventilation grates."
+  },
+  {
+   "title": "The Voicemail Timestamp",
+   "premise": "A freelance designer receives daily voicemails that consist of empty room tone, but every incoming message is timestamped exactly four minutes in the future. She stays on the line during the next scheduled call to catch the transmission in real time, listening to faint breathing that mimics her own. The twist is that the voicemails are delayed automated buffer recordings from her own computer's voice assistant, caused by a failing internal clock that has been desyncing her perception of time."
+  },
+  {
+   "title": "The Catalog Return",
+   "premise": "A warehouse clerk processes returned parcels from nonexistent shipping addresses, each package containing vintage personal items belonging to her estranged family. Inside the latest box, she finds a hand-knitted blanket she recognizes from her childhood bedroom before an estate sale stripped the house. The twist is that the returns are automatic rejections from an online liquidation algorithm she configured herself years ago, which has begun defaulting undeliverable lots back to her employee ID."
+  },
+  {
+   "title": "The Threshold Gauge",
+   "premise": "A paranoid apartment tenant slides a metal ruler beneath his front door every night, noticing the gap steadily shrinks by half a millimeter each morning. Convinced someone is wedging shims under the doorframe from the common hallway, he tears up the interior entryway molding to find the source. The twist is that the door hasn't moved; the landlord has been repeatedly layering adhesive soundproofing carpet outside the room to insulate the rest of the building from the tenant's nocturnal shouting."
+  }
+ ],
  "comments_done": {
   "Ugz17crO_RPz_kZX8GZ4AaABAg": 1797768461,
   "UgyskGyOLZW7AjHJlel4AaABAg": 1797768461,
