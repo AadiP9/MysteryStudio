@@ -985,6 +985,21 @@
    "quality": 8.666666666666666,
    "privacy": "public",
    "url": "https://youtube.com/shorts/V8NgyP9fZIE"
+  },
+  {
+   "date": "2026-12-29",
+   "slot": 1,
+   "title": "The Floorboard Routine - Part 5",
+   "topic": "The Floorboard Routine - Part 5",
+   "kind": "fiction",
+   "summary": "With the exit gone and the apartment tilting into space, Mara finally looks beneath the floorboards. What lies under Apartment 4B changes everything she believed about her home.",
+   "ids": {
+    "youtube": "lHqOx8-zuFQ"
+   },
+   "review": false,
+   "quality": null,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/lHqOx8-zuFQ"
   }
  ],
  "used_topics": [
@@ -1053,7 +1068,8 @@
   "The Floorboard Routine - Part 3",
   "Motion Trigger",
   "The Floorboard Routine - Part 4",
-  "Indexing the Lawn"
+  "Indexing the Lawn",
+  "The Floorboard Routine - Part 5"
  ],
  "topic_pool": [
   {
