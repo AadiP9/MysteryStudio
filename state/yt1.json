@@ -1025,6 +1025,21 @@
    "quality": 8.0,
    "privacy": "public",
    "url": "https://youtube.com/shorts/n163f-tvCbE"
+  },
+  {
+   "date": "2026-12-29",
+   "slot": 1,
+   "title": "The Sealed Room Log - Part 5",
+   "topic": "The Sealed Room Log - Part 5",
+   "kind": "fiction",
+   "summary": "Julian confronts the final truth in Miller's sealed flat as the trap snaps shut. The ultimate audit reveals who was really watching all along.",
+   "ids": {
+    "youtube": "Qu7XERk1vIY"
+   },
+   "review": false,
+   "quality": null,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/Qu7XERk1vIY"
   }
  ],
  "used_topics": [
@@ -1104,7 +1119,8 @@
   "SS Waratah",
   "The Sealed Room Log - Part 4",
   "Disappearance of Suzy Lamplugh",
-  "Disappearance of Harold Holt"
+  "Disappearance of Harold Holt",
+  "The Sealed Room Log - Part 5"
  ],
  "topic_pool": [
   {

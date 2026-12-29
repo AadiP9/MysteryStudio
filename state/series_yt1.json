@@ -571,9 +571,14 @@
      "n": 4,
      "title": "The Pinhole Wall",
      "summary": "Julian confronts Vance about his whereabouts and catches him lying through audio background clues. Tracing a hidden wire to a ventilation shaft, Julian hears footsteps approach the deadbolted front door as a key begins to turn."
+    },
+    {
+     "n": 5,
+     "title": "The Locked Trap",
+     "summary": "Julian hides in the bedroom as Supervisor Vance enters the flat with a master key. Julian triggers Miller's automated security system, sealing the windows and trapping Vance inside as police sirens approach."
     }
    ],
-   "done": false,
+   "done": true,
    "created": 1798196322
   }
  ]
