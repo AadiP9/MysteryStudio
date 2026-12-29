@@ -1040,6 +1040,21 @@
    "quality": null,
    "privacy": "public",
    "url": "https://youtube.com/shorts/Qu7XERk1vIY"
+  },
+  {
+   "date": "2026-12-30",
+   "slot": 2,
+   "title": "A Stranded Driver Vanished Mid-Call in Minnesota",
+   "topic": "Disappearance of Brandon Swanson",
+   "kind": "real",
+   "summary": "In 2008, 19-year-old Brandon Swanson vanished in rural Minnesota while on the phone with his parents. After 47 minutes of conversation, a sudden expletive preceded total silence, leaving behind an unsolved mystery spanning miles of open farmland.",
+   "ids": {
+    "youtube": "-T_QRWLDwbw"
+   },
+   "review": false,
+   "quality": 8.5,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/-T_QRWLDwbw"
   }
  ],
  "used_topics": [
@@ -1120,7 +1135,8 @@
   "The Sealed Room Log - Part 4",
   "Disappearance of Suzy Lamplugh",
   "Disappearance of Harold Holt",
-  "The Sealed Room Log - Part 5"
+  "The Sealed Room Log - Part 5",
+  "Disappearance of Brandon Swanson"
  ],
  "topic_pool": [
   {
@@ -1156,11 +1172,6 @@
   {
    "wiki_title": "Circleville letters",
    "angle": "An entire Ohio town was terrorized for years by an anonymous stalker who mailed letters detailing deeply personal secrets, leading to a deadly car crash and a booby-trapped gun whose triggerer remains unknown.",
-   "status": "unsolved"
-  },
-  {
-   "wiki_title": "Disappearance of Brandon Swanson",
-   "angle": "While on the phone with his parents attempting to guide them to his stranded vehicle in rural Minnesota, a college student suddenly blurted out an expletive and the line went permanently silent.",
    "status": "unsolved"
   },
   {
