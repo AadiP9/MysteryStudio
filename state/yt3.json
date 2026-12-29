@@ -1000,6 +1000,21 @@
    "quality": null,
    "privacy": "public",
    "url": "https://youtube.com/shorts/lHqOx8-zuFQ"
+  },
+  {
+   "date": "2026-12-30",
+   "slot": 2,
+   "title": "The Ceiling Crack Blind Spot (Fiction)",
+   "topic": "Micro-Fissure",
+   "kind": "fiction",
+   "summary": "A routine home inspection turns deeply unsettling when identical ceiling cracks appear across multiple rooms. Investigating the ductwork reveals why the previous homeowner carved them.",
+   "ids": {
+    "youtube": "ZYrADFFct8k"
+   },
+   "review": false,
+   "quality": 8.0,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/ZYrADFFct8k"
   }
  ],
  "used_topics": [
@@ -1069,7 +1084,8 @@
   "Motion Trigger",
   "The Floorboard Routine - Part 4",
   "Indexing the Lawn",
-  "The Floorboard Routine - Part 5"
+  "The Floorboard Routine - Part 5",
+  "Micro-Fissure"
  ],
  "topic_pool": [
   {
@@ -1111,10 +1127,6 @@
   {
    "title": "The Window Washer's Harness",
    "premise": "A high-rise window cleaner notices that the one-way mirrored glass on the 38th floor displays an impeccably furnished, active office that completely vanishes when he looks through a non-tinted pane beside it. Determined to inspect the discrepancy, he presses his face against the reflective glass, only to see his harness hanging empty from the crane above. The twist is that he is an aerospace trainee inside a high-altitude visual simulator designed to measure spatial disorientation."
-  },
-  {
-   "title": "Micro-Fissure",
-   "premise": "A home inspector tracks a network of hairline ceiling cracks across three disconnected rooms, noticing they form identical branch angles down to the millimeter. When he traces the pattern's epicentre in the attic, he discovers the fissures aren't caused by structural settling, but by deliberate precision incisions. The twist is that the previous homeowner cut the micro-grooves into the plaster to map out the exact blind spots of the surveillance lenses hidden in the ventilation grates."
   },
   {
    "title": "The Voicemail Timestamp",
