@@ -1030,6 +1030,21 @@
    "quality": null,
    "privacy": "public",
    "url": "https://youtube.com/shorts/Lz2bKLFHBwo"
+  },
+  {
+   "date": "2026-12-31",
+   "slot": 2,
+   "title": "The Window Washer's Harness (Fiction)",
+   "topic": "The Window Washer's Harness",
+   "kind": "fiction",
+   "summary": "A window cleaner spots a fully furnished office behind a mirrored skyscraper pane that vanishes through the next window. What he finds when he presses against the glass changes everything.",
+   "ids": {
+    "youtube": "GQeJZU79Bdg"
+   },
+   "review": false,
+   "quality": 8.666666666666666,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/GQeJZU79Bdg"
   }
  ],
  "used_topics": [
@@ -1101,7 +1116,8 @@
   "Indexing the Lawn",
   "The Floorboard Routine - Part 5",
   "Micro-Fissure",
-  "The Kitchen Light Rule - Part 1"
+  "The Kitchen Light Rule - Part 1",
+  "The Window Washer's Harness"
  ],
  "topic_pool": [
   {
@@ -1139,10 +1155,6 @@
   {
    "title": "The Specimen Jar",
    "premise": "A biology teacher finds an unlabeled jar in a disused storeroom containing an organic specimen that appears to reorient itself toward him whenever his back is turned. He takes meticulous measurements over several weeks, charting tiny angle changes that correspond to the movement of footsteps in the room above. The twist is that the jar contains a standard inert wax model; the building's shifting foundation has been warping the old wooden floorboards, tilting the shelf under his own shifting weight."
-  },
-  {
-   "title": "The Window Washer's Harness",
-   "premise": "A high-rise window cleaner notices that the one-way mirrored glass on the 38th floor displays an impeccably furnished, active office that completely vanishes when he looks through a non-tinted pane beside it. Determined to inspect the discrepancy, he presses his face against the reflective glass, only to see his harness hanging empty from the crane above. The twist is that he is an aerospace trainee inside a high-altitude visual simulator designed to measure spatial disorientation."
   },
   {
    "title": "The Voicemail Timestamp",
