@@ -1055,6 +1055,21 @@
    "quality": 8.5,
    "privacy": "public",
    "url": "https://youtube.com/shorts/-T_QRWLDwbw"
+  },
+  {
+   "date": "2026-12-30",
+   "slot": 1,
+   "title": "The 11PM Intercom Log - Part 1",
+   "topic": "The 11PM Intercom Log - Part 1",
+   "kind": "fiction",
+   "summary": "Detective Cole and Mara force their way into locked Apartment 4B to find a missing agent. Inside the empty room, an ancient intercom turns on with a terrifying prediction.",
+   "ids": {
+    "youtube": "Aw7gTD7amqQ"
+   },
+   "review": false,
+   "quality": null,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/Aw7gTD7amqQ"
   }
  ],
  "used_topics": [
@@ -1136,7 +1151,8 @@
   "Disappearance of Suzy Lamplugh",
   "Disappearance of Harold Holt",
   "The Sealed Room Log - Part 5",
-  "Disappearance of Brandon Swanson"
+  "Disappearance of Brandon Swanson",
+  "The 11PM Intercom Log - Part 1"
  ],
  "topic_pool": [
   {

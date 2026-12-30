@@ -580,6 +580,178 @@
    ],
    "done": true,
    "created": 1798196322
+  },
+  {
+   "id": "be51c81c",
+   "bible": {
+    "series_title": "The 11PM Intercom Log",
+    "logline": "A detective investigating a missing agent in a locked apartment receives intercom recordings predicting his every move.",
+    "place": "Apartment 4B",
+    "rooms": [
+     "bedroom",
+     "hallway",
+     "living_room",
+     "porch"
+    ],
+    "mood": "tense",
+    "palette": {
+     "wall_a": "#1f2421",
+     "wall_b": "#21292b",
+     "floor": "#111413",
+     "accent": "#c93b2b",
+     "wood": "#3d2b1f"
+    },
+    "characters": [
+     {
+      "id": "cole",
+      "name": "Cole",
+      "role": "Lead Detective",
+      "voice_style": "male",
+      "look": {
+       "hair": "short",
+       "glasses": false,
+       "outfit_color": "#2b3a4a",
+       "accessory": "none"
+      },
+      "voice": [
+       "am_adam",
+       0.95,
+       "en-US-GuyNeural"
+      ],
+      "cap_color": "4DD8C4"
+     },
+     {
+      "id": "mara",
+      "name": "Mara",
+      "role": "Forensic Specialist",
+      "voice_style": "female",
+      "look": {
+       "hair": "bun",
+       "glasses": true,
+       "outfit_color": "#4a4a4a",
+       "accessory": "wristband"
+      },
+      "voice": [
+       "af_sarah",
+       0.97,
+       "en-US-AriaNeural"
+      ],
+      "cap_color": "FF7A7A"
+     },
+     {
+      "id": "dispatcher",
+      "name": "Dispatcher",
+      "role": "Recorded Intercom Voice",
+      "voice_style": "entity",
+      "look": {
+       "hair": "none",
+       "glasses": false,
+       "outfit_color": "#000000",
+       "accessory": "none"
+      },
+      "voice": [
+       "am_onyx",
+       0.85,
+       "en-US-ChristopherNeural"
+      ],
+      "cap_color": "8AB4FF"
+     }
+    ],
+    "protagonist": "cole",
+    "twist": "Cole is the missing suspect who staged the crime scene during an amnesic episode, and Mara is internal affairs recovering his memory.",
+    "parts": [
+     {
+      "n": 1,
+      "title": "The Deadbolt",
+      "beats": [
+       "Cole and Mara force entry into Apartment 4B to find missing agent Jonas.",
+       "The front door was deadbolted from inside, but the apartment is totally empty.",
+       "An ancient intercom speaker clicks on and plays an automated message.",
+       "The recorded voice states Mara is hiding Jonas's confidential logbook in her jacket."
+      ],
+      "hook": "The door was deadbolted from inside, yet the apartment is empty.",
+      "cliffhanger": "The tape declares Mara will destroy the logbook in less than two minutes.",
+      "poll": {
+       "a": "Demand Mara hand it over",
+       "b": "Search the room yourself"
+      }
+     },
+     {
+      "n": 2,
+      "title": "His Handwriting",
+      "beats": [
+       "Cole demands Mara hand over her coat, revealing a hidden leather notebook.",
+       "They open the book and find detailed entries written in Cole's own handwriting.",
+       "Cole insists he has never visited this building prior to tonight.",
+       "The intercom clicks back on, broadcasting their exact conversation in real time."
+      ],
+      "hook": "That is my handwriting, but I have never set foot here.",
+      "cliffhanger": "The intercom voice finishes Cole's thought before he can even speak it.",
+      "poll": {
+       "a": "Smash the intercom speaker",
+       "b": "Listen to the next line"
+      }
+     },
+     {
+      "n": 3,
+      "title": "False Wall",
+      "beats": [
+       "Cole smashes the intercom, revealing audio wires running deep behind the plaster.",
+       "Mara measures the living room and realizes the interior walls are four feet short.",
+       "They pull open the bedroom closet to discover a hidden concrete corridor.",
+       "At the end of the corridor sits a fresh cup of steaming hot coffee."
+      ],
+      "hook": "This wall is four feet thicker than the outer building frame.",
+      "cliffhanger": "A fresh cup of steaming coffee sits on a desk inside the wall.",
+      "poll": {
+       "a": "Drink the coffee",
+       "b": "Check the desk drawer"
+      }
+     },
+     {
+      "n": 4,
+      "title": "The Security Feed",
+      "beats": [
+       "Cole searches the hidden desk and finds live closed-circuit camera monitors.",
+       "One screen displays the outer hallway leading straight to Apartment 4B.",
+       "They watch a figure in Cole's exact trench coat approach the door outside.",
+       "The doorknob to their locked room begins turning from the outer hallway side."
+      ],
+      "hook": "The monitor is showing someone coming up the hallway right now.",
+      "cliffhanger": "The doorknob of their locked room begins to slowly turn from outside.",
+      "poll": {
+       "a": "Draw weapon and hold door",
+       "b": "Hide in the corridor"
+      }
+     },
+     {
+      "n": 5,
+      "title": "Case Closed",
+      "beats": [
+       "The door swings open, exposing Mara's internal affairs team pointing lights at Cole.",
+       "Mara steps back, drawing her badge and reading Cole his rights.",
+       "She explains Cole went missing three days ago and set up this room himself.",
+       "Cole looks at the logbook photos and sees his own face labeled as Jonas."
+      ],
+      "hook": "Drop your weapon, Cole. The three-day search ends right now.",
+      "cliffhanger": "Cole looks at his own hands and realizes he was Jonas all along.",
+      "poll": {
+       "a": "Accept the truth",
+       "b": "Demand to see the file"
+      }
+     }
+    ],
+    "n_parts": 5
+   },
+   "parts_done": [
+    {
+     "n": 1,
+     "title": "The Deadbolt",
+     "summary": "Cole and Mara break into a locked, empty apartment investigating agent Jonas's disappearance. An intercom speaker suddenly plays a message claiming Mara is hiding crucial evidence in her jacket."
+    }
+   ],
+   "done": false,
+   "created": 1798628990
   }
  ]
 }
