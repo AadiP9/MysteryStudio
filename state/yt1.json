@@ -1070,6 +1070,21 @@
    "quality": null,
    "privacy": "public",
    "url": "https://youtube.com/shorts/Aw7gTD7amqQ"
+  },
+  {
+   "date": "2026-12-31",
+   "slot": 2,
+   "title": "The Ghost Ship Found Drifting With 25 People Gone",
+   "topic": "MV Joyita",
+   "kind": "real",
+   "summary": "In 1955, the merchant vessel MV Joyita was found adrift in the South Pacific with 25 people missing, a silent radio, and strange evidence left behind.",
+   "ids": {
+    "youtube": "QU3OYoK3sKY"
+   },
+   "review": false,
+   "quality": 8.5,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/QU3OYoK3sKY"
   }
  ],
  "used_topics": [
@@ -1152,14 +1167,10 @@
   "Disappearance of Harold Holt",
   "The Sealed Room Log - Part 5",
   "Disappearance of Brandon Swanson",
-  "The 11PM Intercom Log - Part 1"
+  "The 11PM Intercom Log - Part 1",
+  "MV Joyita"
  ],
  "topic_pool": [
-  {
-   "wiki_title": "MV Joyita",
-   "angle": "In 1955, a charter boat was found waterlogged and drifting in the South Pacific with its crew, passengers, and four tons of cargo completely gone, while blood-stained bandages and stalled clocks were left behind.",
-   "status": "unsolved"
-  },
   {
    "wiki_title": "Flannan Isles Lighthouse",
    "angle": "Three lighthouse keepers vanished without a trace from an isolated Scottish island, leaving behind untouched meals, an overturned chair, and a final cryptic log describing a ferocious storm that never occurred.",
