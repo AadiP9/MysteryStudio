@@ -1015,6 +1015,21 @@
    "quality": 8.0,
    "privacy": "public",
    "url": "https://youtube.com/shorts/ZYrADFFct8k"
+  },
+  {
+   "date": "2026-12-30",
+   "slot": 1,
+   "title": "The Kitchen Light Rule - Part 1",
+   "topic": "The Kitchen Light Rule - Part 1",
+   "kind": "fiction",
+   "summary": "Never touch the kitchen switch after midnight in Apartment 4B. Tonight, the apartment decides to break its own rule.",
+   "ids": {
+    "youtube": "Lz2bKLFHBwo"
+   },
+   "review": false,
+   "quality": null,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/Lz2bKLFHBwo"
   }
  ],
  "used_topics": [
@@ -1085,7 +1100,8 @@
   "The Floorboard Routine - Part 4",
   "Indexing the Lawn",
   "The Floorboard Routine - Part 5",
-  "Micro-Fissure"
+  "Micro-Fissure",
+  "The Kitchen Light Rule - Part 1"
  ],
  "topic_pool": [
   {

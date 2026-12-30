@@ -575,6 +575,172 @@
    ],
    "done": true,
    "created": 1798196503
+  },
+  {
+   "id": "deaffc9f",
+   "bible": {
+    "series_title": "The Kitchen Light Rule",
+    "logline": "Two roommates must never flip the kitchen switch after midnight, until one hears their own voice calling from the dark.",
+    "place": "Apartment 4B Kitchen",
+    "rooms": [
+     "kitchen",
+     "hallway",
+     "living_room"
+    ],
+    "mood": "dread",
+    "palette": {
+     "wall_a": "#e5e5e5",
+     "wall_b": "#cccccc",
+     "floor": "#4a3525",
+     "accent": "#ffcc00",
+     "wood": "#5c4033"
+    },
+    "characters": [
+     {
+      "id": "leo",
+      "name": "Leo",
+      "role": "The cautious roommate keeping the schedule",
+      "voice_style": "male",
+      "look": {
+       "hair": "short",
+       "glasses": false,
+       "outfit_color": "#2b4c7e",
+       "accessory": "none"
+      },
+      "voice": [
+       "am_adam",
+       0.95,
+       "en-US-GuyNeural"
+      ],
+      "cap_color": "4DD8C4"
+     },
+     {
+      "id": "maya",
+      "name": "Maya",
+      "role": "The curious roommate who starts testing boundaries",
+      "voice_style": "female",
+      "look": {
+       "hair": "bun",
+       "glasses": true,
+       "outfit_color": "#7e2b2b",
+       "accessory": "wristband"
+      },
+      "voice": [
+       "af_sarah",
+       0.97,
+       "en-US-AriaNeural"
+      ],
+      "cap_color": "FF7A7A"
+     },
+     {
+      "id": "entity",
+      "name": "The Mimic",
+      "role": "The unseen presence in the wiring",
+      "voice_style": "entity",
+      "look": {
+       "hair": "none",
+       "glasses": false,
+       "outfit_color": "#000000",
+       "accessory": "none"
+      },
+      "voice": [
+       "am_onyx",
+       0.85,
+       "en-US-ChristopherNeural"
+      ],
+      "cap_color": "8AB4FF"
+     }
+    ],
+    "protagonist": "leo",
+    "twist": "The apartment is not a home, but a closed circuit recording their voices to lure whoever is outside.",
+    "parts": [
+     {
+      "n": 1,
+      "title": "The Kitchen Light Rule - Part 1",
+      "beats": [
+       "Leo reminds Maya about the midnight light rule.",
+       "The clock clicks 12:00 exactly.",
+       "A soft click sounds from the switch without anyone touching it."
+      ],
+      "hook": "Never touch the switch after midnight.",
+      "cliffhanger": "The light switch flips upward by itself while both stand completely still.",
+      "poll": {
+       "a": "Flip it back down",
+       "b": "Leave the room immediately"
+      }
+     },
+     {
+      "n": 2,
+      "title": "The Kitchen Light Rule - Part 2",
+      "beats": [
+       "Leo refuses to enter the kitchen, but Maya investigates.",
+       "Maya finds the lightbulbs unscrewed and neatly lined up on the counter.",
+       "A voice identical to Leo's speaks from inside the empty refrigerator."
+      ],
+      "hook": "Who is talking from inside the empty fridge?",
+      "cliffhanger": "The fridge door opens slowly, revealing pitch darkness instead of shelves.",
+      "poll": {
+       "a": "Close the fridge door",
+       "b": "Call out Leo's name"
+      }
+     },
+     {
+      "n": 3,
+      "title": "The Kitchen Light Rule - Part 3",
+      "beats": [
+       "Maya steps back as Leo enters from the hallway, looking confused.",
+       "Leo claims he was asleep in his room the entire time.",
+       "Scratches begin mapping out words on the kitchen wallpaper."
+      ],
+      "hook": "If Leo was asleep, whose voice was in the kitchen?",
+      "cliffhanger": "The wallpaper peels back to reveal exposed wires breathing like lungs.",
+      "poll": {
+       "a": "Run to the front door",
+       "b": "Check the hallway windows"
+      }
+     },
+     {
+      "n": 4,
+      "title": "The Kitchen Light Rule - Part 4",
+      "beats": [
+       "The front door is locked from the outside with heavy chains.",
+       "Every light in the apartment turns on simultaneously despite missing bulbs.",
+       "A message scrolls across the kitchen floor tiles in chalk."
+      ],
+      "hook": "The exit is gone and every bulb is glowing.",
+      "cliffhanger": "The chalk message reads: ONE OF YOU HAS ALWAYS BEEN THE SWITCH.",
+      "poll": {
+       "a": "Trust Leo",
+       "b": "Don't trust anyone"
+      }
+     },
+     {
+      "n": 5,
+      "title": "The Kitchen Light Rule - Part 5",
+      "beats": [
+       "Leo stands frozen by the counter as his outline begins to flicker.",
+       "Maya realizes her own shadow is moving independently on the wall.",
+       "The power cuts out completely as a heavy knock echoes from the hall."
+      ],
+      "hook": "The shadows no longer match the people.",
+      "cliffhanger": "A voice outside the locked door says: You forgot to turn off the dark.",
+      "poll": {
+       "a": "Open the door",
+       "b": "Keep it shut"
+      }
+     }
+    ],
+    "n_parts": 5
+   },
+   "parts_done": [
+    {
+     "n": 1,
+     "title": "The Kitchen Light Rule - Part 1",
+     "summary": "Leo reminds Maya of the strict midnight lighting rule just as the clock hits twelve. Without anyone touching it, the kitchen light switch audibly clicks and moves on its own."
+    }
+   ],
+   "done": false,
+   "created": 1798628851
   }
  ]
 }
