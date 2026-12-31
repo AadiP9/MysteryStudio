@@ -1060,6 +1060,21 @@
    "quality": null,
    "privacy": "public",
    "url": "https://youtube.com/shorts/k76gvhoRzaA"
+  },
+  {
+   "date": "2027-01-01",
+   "slot": 2,
+   "title": "The Courtesy Shuttle That Never Stops (Fiction)",
+   "topic": "The Courtesy Shuttle",
+   "kind": "fiction",
+   "summary": "A late-night airport commuter steps onto a quiet shuttle in heavy fog, only to realize the vehicle is driving in an unbroken four-block circle. When he approaches the front to speak with the driver, the route reveals an unsettling truth.",
+   "ids": {
+    "youtube": "8cGfryvdAlw"
+   },
+   "review": false,
+   "quality": 8.5,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/8cGfryvdAlw"
   }
  ],
  "used_topics": [
@@ -1133,7 +1148,8 @@
   "Micro-Fissure",
   "The Kitchen Light Rule - Part 1",
   "The Window Washer's Harness",
-  "The Kitchen Light Rule - Part 2"
+  "The Kitchen Light Rule - Part 2",
+  "The Courtesy Shuttle"
  ],
  "topic_pool": [
   {
@@ -1159,10 +1175,6 @@
   {
    "title": "The Sub-Basement Ledger",
    "premise": "An archivist cataloging old blueprints for a corporate tower notices the central utility shaft appears to shrink by two inches in every decade's revised plans. Searching behind a drywall panel in his basement office, he uncovers a narrow crawlspace stocked with freshly manufactured stationery bearing tomorrow's date. The twist is that the building isn't shrinking; management has been slowly moving the modular partitions inward week by week to manipulate him into resigning under the weight of claustrophobia."
-  },
-  {
-   "title": "The Courtesy Shuttle",
-   "premise": "A commuter boards an airport parking shuttle in heavy midnight fog, only to find the vehicle driving in an identical four-block circuit without stopping. When he steps forward to confront the silent driver, the dashboard navigation system displays his childhood home address as the final destination. The twist is that the shuttle is an autonomous memory-care transit loop designed to keep wandering residents calm until their nighttime sedation takes effect."
   },
   {
    "title": "The Sump Pump Count",
