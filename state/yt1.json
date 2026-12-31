@@ -1085,6 +1085,21 @@
    "quality": 8.5,
    "privacy": "public",
    "url": "https://youtube.com/shorts/QU3OYoK3sKY"
+  },
+  {
+   "date": "2026-12-31",
+   "slot": 1,
+   "title": "The 11PM Intercom Log - Part 2",
+   "topic": "The 11PM Intercom Log - Part 2",
+   "kind": "fiction",
+   "summary": "Cole corners Mara about the secret hidden in her coat, only to uncover a journal written in his own handwriting. But when the intercom begins echoing their words in real time, the truth turns terrifying.",
+   "ids": {
+    "youtube": "RXQjaYf0Lck"
+   },
+   "review": false,
+   "quality": null,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/RXQjaYf0Lck"
   }
  ],
  "used_topics": [
@@ -1168,7 +1183,8 @@
   "The Sealed Room Log - Part 5",
   "Disappearance of Brandon Swanson",
   "The 11PM Intercom Log - Part 1",
-  "MV Joyita"
+  "MV Joyita",
+  "The 11PM Intercom Log - Part 2"
  ],
  "topic_pool": [
   {
