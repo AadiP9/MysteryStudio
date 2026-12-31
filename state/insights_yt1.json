@@ -1,164 +1,163 @@
 {
  "working": [
-  "Focusing on high-stakes missing person cases and sudden disappearances (e.g., Amy Bradley, nursing student in snow) yielding higher relative views per day.",
-  "Using concise, concrete spatial and temporal details in titles rather than vague identifiers.",
-  "Structuring narratives around anomalous physical anomalies (e.g., Siberian blast, missing crater) to hook curious viewers immediately.",
-  "Keeping core run times tight between 45 and 55 seconds to maintain high viewer retention.",
-  "Selecting singular, isolated historical or modern mysteries with rapid pacing over sprawling multi-part deep dives."
+  "Focusing on anomalous historical events and environmental puzzles with tangible physical clues (e.g., craters, sound anomalies, missing luxury liners)",
+  "Keeping duration tightly bounded around 45 to 65 seconds for complex stories rather than rushing under 30 seconds",
+  "Using specific dates, locations, and quantifiable anomalies in titles to create immediate intellectual curiosity",
+  "Selecting singular, isolated mysterious incidents rather than broad biographical true crime overviews"
  ],
  "title_formulas": [
-  "The [Year] [Object/Event] That Left Behind No [Trace/Crater/Evidence]",
-  "A [Subject] Crashed in [Location] and Vanished in [Timeframe]",
-  "The Mysterious Disappearance of [Name/Subject]",
-  "The [Location] Mystery of [Name]",
-  "The [Adjective] [Object] That Evaporated Without a Trace"
+  "The [Year] [Object/Event] That Left Behind No [Expected Evidence] (e.g., The 1908 Siberian Blast That Left Behind No Crater)",
+  "The [Adjective] [Noun] That Evaporated Without a Trace (e.g., The 1909 Luxury Liner That Evaporated Without a Trace)",
+  "The Unsolved Mystery of the [Iconic Case Name] (e.g., The Unsolved Mystery of the Somerton Man)",
+  "She Disappeared in [Year]... But Her Name Was Found in [Year] (e.g., She Disappeared in 1994… But Her Name Was Found in 1968)",
+  "How Did [Name] Leave This [Location]? (e.g., How Did Brian Shaffer Leave This Bar?)"
  ],
  "themes_to_try": [
-  "Unexplained disappearances occurring within narrow timeframes in isolated environments",
-  "Locked-room style physical anomalies where entry or exit was mathematically impossible",
-  "Unusual automated or recorded messages, phone activity, or final digital footprints left behind",
-  "Historical logistical puzzles involving transport, ships, or aircraft vanishing mid-route without wreckage",
-  "Physical forensic breakthroughs from cold cases sitting dormant for decades",
-  "Bizarre environmental phenomena mimicking human intervention"
+  "Temporal anomalies and items appearing in timelines before they should exist",
+  "Closed-environment transport disappearances (cruises, trains, planes) with intact interiors",
+  "Unexplained historical audio phenomena and strange deep-ocean signals",
+  "Unsolved cipher, code, and locked-room physical layout puzzles",
+  "Last-known digital footprints (recovered texts, search histories, active phones left behind)",
+  "Anomalous physical evidence left at historical disaster sites"
  ],
  "avoid": [
-  "Multi-part series (e.g., Part 3, Part 4) which drastically underperform compared to standalone videos",
-  "Run times exceeding 65 seconds, which hurt completion rates for narrative pacing",
-  "Vague or purely atmospheric titles lacking a specific hook, date, or noun",
-  "Overly supernatural explanations that dilute the grounded, tense detective fiction vibe",
-  "Slow, meandering introductions that take more than 5 seconds to establish the primary mystery"
+  "Multi-part serial numbered series (e.g., Part 3, Part 5) which suffer severe drop-offs after Part 1",
+  "Extremely long formats exceeding 75 seconds where audience retention typically degrades in this niche",
+  "Vague or purely emotional titles lacking concrete chronological or spatial hooks",
+  "Over-saturated mainstream modern cases without a unique angle or newly surfaced detail",
+  "Relying on supernatural or paranormal explanations instead of grounded investigative puzzles"
  ],
  "ideal_length_seconds": [
   45,
-  55
+  65
  ],
  "our_learnings": [
-  "Standalone videos consistently outperform serialized content (Parts 1-4 format gets negligible views and engagement).",
-  "Shorter scripts around 50 seconds achieve significantly higher daily velocity than slower-paced 70+ second cuts.",
-  "Cases involving unexpected human vanishings in harsh environments (snow, ocean, isolated areas) drive the highest engagement and like ratios.",
-  "Titles emphasizing a sharp contradiction (e.g., leaving no crater, evaporating without a trace) immediately grab initial viewer interest."
+  "Standalone historical mystery videos perform significantly better and maintain steadier daily views than multi-part serialized entries like 'The Missing Tenant's Phone' or 'The Sealed Room Log'.",
+  "Shorter, punchier historical anomalies (around 50-53 seconds) generate higher daily velocity than overly detailed narratives pushing past 75 seconds.",
+  "Titles featuring precise years and stark, unbelievable physical contradictions (like a massive blast with no crater) drive the strongest initial click-through rates.",
+  "Videos with zero comments still achieve healthy view counts if the topic and title present a compelling intellectual puzzle, though engagement loops can be improved."
  ],
- "updated": "2026-12-28",
+ "updated": "2026-12-31",
  "own_top": [
   {
    "title": "The 1908 Siberian Blast That Left Behind No Crater",
-   "views": 1029,
-   "views_per_day": 227.1,
-   "likes": 9,
+   "views": 1030,
+   "views_per_day": 137.0,
+   "likes": 10,
    "comments": 0,
    "secs": 51,
-   "age_days": 4.5
+   "age_days": 7.5
   },
   {
    "title": "The Missing Tenant's Phone - Part 3",
-   "views": 474,
-   "views_per_day": 80.3,
+   "views": 477,
+   "views_per_day": 53.7,
    "likes": 5,
    "comments": 0,
    "secs": 74,
-   "age_days": 5.9
-  },
-  {
-   "title": "The 1909 Luxury Liner That Evaporated Without a Trace",
-   "views": 78,
-   "views_per_day": 78.0,
-   "likes": 3,
-   "comments": 0,
-   "secs": 53,
-   "age_days": 1.0
+   "age_days": 8.9
   },
   {
    "title": "The Cruise Ship Balcony Mystery of Amy Bradley",
-   "views": 1307,
-   "views_per_day": 60.9,
+   "views": 1308,
+   "views_per_day": 53.5,
    "likes": 11,
    "comments": 2,
    "secs": 63,
-   "age_days": 21.4
+   "age_days": 24.4
   },
   {
-   "title": "A nursing student crashed in the snow and vanished in minutes",
-   "views": 1428,
-   "views_per_day": 59.6,
-   "likes": 29,
+   "title": "The 1997 deep ocean sound that sparked monster theories",
+   "views": 1092,
+   "views_per_day": 44.0,
+   "likes": 22,
    "comments": 0,
-   "secs": 50,
-   "age_days": 24.0
+   "secs": 53,
+   "age_days": 24.8
+  },
+  {
+   "title": "The 1909 Luxury Liner That Evaporated Without a Trace",
+   "views": 126,
+   "views_per_day": 37.3,
+   "likes": 6,
+   "comments": 0,
+   "secs": 53,
+   "age_days": 3.4
   }
  ],
  "niche_top": [
   {
    "title": "Niko Bellic's Mysterious Disappearance Before GTA 6",
-   "views": 1070565,
-   "views_per_day": 28391.2,
-   "likes": 34731,
-   "comments": 498,
+   "views": 1105064,
+   "views_per_day": 27154.4,
+   "likes": 35528,
+   "comments": 513,
    "secs": 53,
-   "age_days": 37.7
-  },
-  {
-   "title": "راز عجیب هواپیمایی که عمداً به اعماق دریا فرستاده شد!",
-   "views": 178634,
-   "views_per_day": 26280.9,
-   "likes": 3242,
-   "comments": 40,
-   "secs": 60,
-   "age_days": 6.8
+   "age_days": 40.7
   },
   {
    "title": "The mysterious disappearance of Squishy #meoxanh #ohnoteam #cosplay",
-   "views": 662994,
-   "views_per_day": 20146.4,
-   "likes": 3129,
+   "views": 663342,
+   "views_per_day": 18479.2,
+   "likes": 3128,
    "comments": 13,
    "secs": 27,
-   "age_days": 32.9
+   "age_days": 35.9
   },
   {
    "title": "I INVESTIGATED THE MYSTERIOUS DISAPPEARANCE OF FARM ANIMALS… BUT FOUND SOMETHING TERRIFYING!",
-   "views": 317947,
-   "views_per_day": 13696.1,
-   "likes": 2103,
+   "views": 319851,
+   "views_per_day": 12206.9,
+   "likes": 2110,
    "comments": 11,
    "secs": 19,
-   "age_days": 23.2
+   "age_days": 26.2
+  },
+  {
+   "title": "✨ A Mysterious Disappearance in the Cave",
+   "views": 34085,
+   "views_per_day": 8353.2,
+   "likes": 147,
+   "comments": 1,
+   "secs": 11,
+   "age_days": 4.1
   },
   {
    "title": "A Mysterious Disappearance Underwater!😱😭 #tocaboca #tocalifeworld #toca #shorts #gaming #tocalife",
-   "views": 107942,
-   "views_per_day": 7264.7,
-   "likes": 365,
+   "views": 108611,
+   "views_per_day": 6085.9,
+   "likes": 369,
    "comments": 1,
    "secs": 13,
-   "age_days": 14.9
+   "age_days": 17.8
   },
   {
-   "title": "🍉 The Mysterious Disappearance of Auntie's Giant Watermelon! 👻😂 #shorts",
-   "views": 33959,
-   "views_per_day": 5112.4,
-   "likes": 0,
-   "comments": 1,
-   "secs": 19,
-   "age_days": 6.6
+   "title": "People before and after going missing part 2 😱😱 #Mystery #MissingPeople #Shorts",
+   "views": 19646,
+   "views_per_day": 5531.4,
+   "likes": 26,
+   "comments": 0,
+   "secs": 12,
+   "age_days": 3.6
   },
   {
    "title": "Cô Gái Mất Tích Bí Ẩn Trong Khách Sạn",
-   "views": 44699,
-   "views_per_day": 3771.7,
-   "likes": 335,
+   "views": 44781,
+   "views_per_day": 3017.8,
+   "likes": 336,
    "comments": 5,
    "secs": 38,
-   "age_days": 11.9
+   "age_days": 14.8
   },
   {
    "title": "Таинственное исчезновение героя Сергея Юрского.",
-   "views": 62504,
-   "views_per_day": 2321.5,
-   "likes": 916,
+   "views": 62627,
+   "views_per_day": 2093.7,
+   "likes": 917,
    "comments": 26,
    "secs": 31,
-   "age_days": 26.9
+   "age_days": 29.9
   }
  ],
- "own_total_views": 10554
+ "own_total_views": 7012
 }
