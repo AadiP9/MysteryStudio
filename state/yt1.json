@@ -1100,6 +1100,21 @@
    "quality": null,
    "privacy": "public",
    "url": "https://youtube.com/shorts/RXQjaYf0Lck"
+  },
+  {
+   "date": "2027-01-01",
+   "slot": 2,
+   "title": "The Vanishing of the Flannan Isles Keepers",
+   "topic": "Flannan Isles Lighthouse",
+   "kind": "real",
+   "summary": "In December 1900, three keepers vanished from Eilean Mòr's lighthouse in Scotland's Outer Hebrides. Behind closed doors and unwound clocks lay an enduring maritime mystery.",
+   "ids": {
+    "youtube": "oo8iNZenqs0"
+   },
+   "review": false,
+   "quality": 8.833333333333334,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/oo8iNZenqs0"
   }
  ],
  "used_topics": [
@@ -1184,14 +1199,10 @@
   "Disappearance of Brandon Swanson",
   "The 11PM Intercom Log - Part 1",
   "MV Joyita",
-  "The 11PM Intercom Log - Part 2"
+  "The 11PM Intercom Log - Part 2",
+  "Flannan Isles Lighthouse"
  ],
  "topic_pool": [
-  {
-   "wiki_title": "Flannan Isles Lighthouse",
-   "angle": "Three lighthouse keepers vanished without a trace from an isolated Scottish island, leaving behind untouched meals, an overturned chair, and a final cryptic log describing a ferocious storm that never occurred.",
-   "status": "unsolved"
-  },
   {
    "wiki_title": "Flying Tiger Line Flight 739",
    "angle": "A military charter carrying over 90 U.S. personnel vanished over the Pacific in broad daylight with no distress call, leaving behind only a passing oil tanker's report of a blinding explosion in the sky.",
