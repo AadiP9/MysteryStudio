@@ -1045,6 +1045,21 @@
    "quality": 8.666666666666666,
    "privacy": "public",
    "url": "https://youtube.com/shorts/GQeJZU79Bdg"
+  },
+  {
+   "date": "2026-12-31",
+   "slot": 1,
+   "title": "The Kitchen Light Rule - Part 2",
+   "topic": "The Kitchen Light Rule - Part 2",
+   "kind": "fiction",
+   "summary": "The switch flipped on its own, but the kitchen stayed completely dark. When Maya steps past the threshold, she uncovers something far worse than bad wiring.",
+   "ids": {
+    "youtube": "k76gvhoRzaA"
+   },
+   "review": false,
+   "quality": null,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/k76gvhoRzaA"
   }
  ],
  "used_topics": [
@@ -1117,7 +1132,8 @@
   "The Floorboard Routine - Part 5",
   "Micro-Fissure",
   "The Kitchen Light Rule - Part 1",
-  "The Window Washer's Harness"
+  "The Window Washer's Harness",
+  "The Kitchen Light Rule - Part 2"
  ],
  "topic_pool": [
   {
