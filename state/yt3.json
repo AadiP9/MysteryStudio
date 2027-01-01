@@ -1090,6 +1090,21 @@
    "quality": null,
    "privacy": "public",
    "url": "https://youtube.com/shorts/1mPYJx6nlc0"
+  },
+  {
+   "date": "2027-01-02",
+   "slot": 2,
+   "title": "The Clove Rule - Part 1 (Fiction)",
+   "topic": "The Leftover Cup",
+   "kind": "fiction",
+   "summary": "Every dawn, a solitary barista unlocks the cafe to find a warm ceramic mug smelling of cloves on the counter. Security footage proves the room was empty all night.",
+   "ids": {
+    "youtube": "CTwVNY9QKQw"
+   },
+   "review": false,
+   "quality": 9.0,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/CTwVNY9QKQw"
   }
  ],
  "used_topics": [
@@ -1165,7 +1180,8 @@
   "The Window Washer's Harness",
   "The Kitchen Light Rule - Part 2",
   "The Courtesy Shuttle",
-  "The Kitchen Light Rule - Part 3"
+  "The Kitchen Light Rule - Part 3",
+  "The Leftover Cup"
  ],
  "topic_pool": [
   {
@@ -1183,10 +1199,6 @@
   {
    "title": "Sounding Depth",
    "premise": "A municipal inspector uses an acoustic listening stick to trace an unmapped pipe vibrating beneath a deserted suburban cul-de-sac. The subterranean tapping slowly syncs into a rhythmic cadence that mirrors the exact irregular heartbeat he has felt in his chest since a childhood surgery. The twist is that the pipe is completely dry; the acoustic stick is transmitting the mechanical echo of his own artificial valve through his hands, revealing his escalating tactile hallucinations."
-  },
-  {
-   "title": "The Leftover Cup",
-   "premise": "A solitary barista opening a locked cafe finds a ceramic mug filled with tea dregs smelling of cloves left on the counter every morning. Surveillance footage shows the counter remaining entirely empty throughout the night, yet the liquid and its scent are physically real at dawn. The twist is that the clove aroma is the warning additive mixed into the building's utility gas supply, and his routine of 'opening the shop' is a hallucination masking the fact that he fell unconscious by the leak hours ago."
   },
   {
    "title": "The Sub-Basement Ledger",
