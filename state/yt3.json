@@ -1075,6 +1075,21 @@
    "quality": 8.5,
    "privacy": "public",
    "url": "https://youtube.com/shorts/8cGfryvdAlw"
+  },
+  {
+   "date": "2027-01-01",
+   "slot": 1,
+   "title": "The Kitchen Light Rule - Part 3",
+   "topic": "The Kitchen Light Rule - Part 3",
+   "kind": "fiction",
+   "summary": "Leo insists he never left his bed, leaving Maya to question who spoke from the fridge. Then the kitchen wallpaper begins to move on its own.",
+   "ids": {
+    "youtube": "1mPYJx6nlc0"
+   },
+   "review": false,
+   "quality": null,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/1mPYJx6nlc0"
   }
  ],
  "used_topics": [
@@ -1149,7 +1164,8 @@
   "The Kitchen Light Rule - Part 1",
   "The Window Washer's Harness",
   "The Kitchen Light Rule - Part 2",
-  "The Courtesy Shuttle"
+  "The Courtesy Shuttle",
+  "The Kitchen Light Rule - Part 3"
  ],
  "topic_pool": [
   {
