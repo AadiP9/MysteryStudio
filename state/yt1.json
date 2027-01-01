@@ -1115,6 +1115,21 @@
    "quality": 8.833333333333334,
    "privacy": "public",
    "url": "https://youtube.com/shorts/oo8iNZenqs0"
+  },
+  {
+   "date": "2027-01-01",
+   "slot": 1,
+   "title": "The 11PM Intercom Log - Part 3",
+   "topic": "The 11PM Intercom Log - Part 3",
+   "kind": "fiction",
+   "summary": "Detective Cole and forensic specialist Mara uncover a chilling spatial impossibility inside Apartment 4B. A hidden corridor leads to a room that shouldn't exist.",
+   "ids": {
+    "youtube": "5juiP3nxHfI"
+   },
+   "review": false,
+   "quality": null,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/5juiP3nxHfI"
   }
  ],
  "used_topics": [
@@ -1200,7 +1215,8 @@
   "The 11PM Intercom Log - Part 1",
   "MV Joyita",
   "The 11PM Intercom Log - Part 2",
-  "Flannan Isles Lighthouse"
+  "Flannan Isles Lighthouse",
+  "The 11PM Intercom Log - Part 3"
  ],
  "topic_pool": [
   {
