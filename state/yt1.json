@@ -1130,6 +1130,21 @@
    "quality": null,
    "privacy": "public",
    "url": "https://youtube.com/shorts/5juiP3nxHfI"
+  },
+  {
+   "date": "2027-01-02",
+   "slot": 2,
+   "title": "The 1669 Secret Prisoner Kept Behind a Mask for 34 Years",
+   "topic": "Man in the Iron Mask",
+   "kind": "real",
+   "summary": "For 34 years, King Louis XIV kept a solitary prisoner confined under threat of immediate death if he spoke about his past. Transported behind a mask of black velvet, his real name was erased from history.",
+   "ids": {
+    "youtube": "1H3dVnFvgL8"
+   },
+   "review": false,
+   "quality": 8.5,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/1H3dVnFvgL8"
   }
  ],
  "used_topics": [
@@ -1216,7 +1231,8 @@
   "MV Joyita",
   "The 11PM Intercom Log - Part 2",
   "Flannan Isles Lighthouse",
-  "The 11PM Intercom Log - Part 3"
+  "The 11PM Intercom Log - Part 3",
+  "Man in the Iron Mask"
  ],
  "topic_pool": [
   {
@@ -1247,11 +1263,6 @@
   {
    "wiki_title": "Teignmouth Electron",
    "angle": "An abandoned trimaran was discovered adrift in the Atlantic, containing fake navigational logs and a series of increasingly mad diary entries from an amateur sailor who had faked his round-the-world voyage.",
-   "status": "disputed"
-  },
-  {
-   "wiki_title": "Man in the Iron Mask",
-   "angle": "For over thirty years, King Louis XIV kept a solitary prisoner locked away under threat of immediate execution if he ever removed his mask or spoke his true name, leaving historians debating his identity for centuries.",
    "status": "disputed"
   }
  ],
