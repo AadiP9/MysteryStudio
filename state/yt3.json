@@ -1105,6 +1105,21 @@
    "quality": 9.0,
    "privacy": "public",
    "url": "https://youtube.com/shorts/CTwVNY9QKQw"
+  },
+  {
+   "date": "2027-01-02",
+   "slot": 1,
+   "title": "The Kitchen Light Rule - Part 4",
+   "topic": "The Kitchen Light Rule - Part 4",
+   "kind": "fiction",
+   "summary": "Trapped inside Apartment 4B, Leo and Maya discover the front door has been chained shut from the outside. Then, every light fixture flares to life without any bulbs.",
+   "ids": {
+    "youtube": "Amk50LTNWMo"
+   },
+   "review": false,
+   "quality": null,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/Amk50LTNWMo"
   }
  ],
  "used_topics": [
@@ -1181,7 +1196,8 @@
   "The Kitchen Light Rule - Part 2",
   "The Courtesy Shuttle",
   "The Kitchen Light Rule - Part 3",
-  "The Leftover Cup"
+  "The Leftover Cup",
+  "The Kitchen Light Rule - Part 4"
  ],
  "topic_pool": [
   {
