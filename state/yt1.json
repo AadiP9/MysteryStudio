@@ -1145,6 +1145,21 @@
    "quality": 8.5,
    "privacy": "public",
    "url": "https://youtube.com/shorts/1H3dVnFvgL8"
+  },
+  {
+   "date": "2027-01-02",
+   "slot": 1,
+   "title": "The 11PM Intercom Log - Part 4",
+   "topic": "The 11PM Intercom Log - Part 4",
+   "kind": "fiction",
+   "summary": "Inside the hidden concrete cavity, Cole and Mara uncover live surveillance monitors tracking the building. Terror strikes when the screen shows someone familiar walking down the corridor toward them.",
+   "ids": {
+    "youtube": "GO93LW-Bq8s"
+   },
+   "review": false,
+   "quality": null,
+   "privacy": "public",
+   "url": "https://youtube.com/shorts/GO93LW-Bq8s"
   }
  ],
  "used_topics": [
@@ -1232,7 +1247,8 @@
   "The 11PM Intercom Log - Part 2",
   "Flannan Isles Lighthouse",
   "The 11PM Intercom Log - Part 3",
-  "Man in the Iron Mask"
+  "Man in the Iron Mask",
+  "The 11PM Intercom Log - Part 4"
  ],
  "topic_pool": [
   {
